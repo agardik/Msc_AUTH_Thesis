@@ -1,0 +1,74 @@
+
+\chapter{Monte Carlo Simulation and Geant4}
+\label{Ch:Geant4}
+
+The response of a detector to radiation is determined by a large number of random processes: where a particle interacts, which reaction takes place, how much energy is transferred and in which direction the secondary particles travel. For realistic geometries these processes cannot be treated analytically, and the standard tool is Monte Carlo simulation. This chapter introduces the Monte Carlo method and the Geant4 toolkit, which is used for the simulations in this thesis.
+
+%==================================================================
+\section{The Monte Carlo method}
+\label{sec:mc_method}
+
+The Monte Carlo method estimates a quantity by repeating a random experiment many times and averaging the outcomes~\cite{Metropolis1949,James1980}. Its simplest use is the numerical evaluation of an integral. If $x_1,\ldots,x_N$ are random numbers drawn uniformly from the interval $[a,b]$, then
+\begin{equation}
+  \int_a^b f(x)\,dx\;\approx\;\frac{b-a}{N}\sum_{i=1}^{N}f(x_i),
+  \qquad
+  \sigma_N=\frac{(b-a)\,\sigma_f}{\sqrt N},
+  \label{eq:mc_integral}
+\end{equation}
+where $\sigma_f$ is the standard deviation of $f$ over the interval and $\sigma_N$ the statistical uncertainty of the estimate. The uncertainty falls as $1/\sqrt N$, independently of the number of dimensions of the integral. This property makes the method the standard choice for high-dimensional problems, where grid-based numerical integration becomes impractical.
+
+The determination of a detection efficiency is such a problem. It is an integral over all possible final states of a reaction, weighted with the probability that a given final state is detected, and the integrand does not exist in analytic form~\cite[Sec.~3.7]{KolanoskiWermes2020}. In a Monte Carlo simulation, final states are generated at random, the particles are followed through the detector, and it is decided for each event whether it satisfies the detection criteria. The efficiency is estimated as the fraction $\hat\epsilon=k/N$ of $k$ accepted events out of $N$ generated ones. Since the number of accepted events follows a binomial distribution, the statistical uncertainty is
+\begin{equation}
+  \sigma_{\hat\epsilon}=\sqrt{\frac{\hat\epsilon\,(1-\hat\epsilon)}{N}} .
+  \label{eq:mc_eff}
+\end{equation}
+For small efficiencies this means that many events must be simulated, because the relative uncertainty is approximately $1/\sqrt k$ and is therefore determined by the number of accepted events.
+
+\subsection{Random numbers and sampling}
+
+A computer cannot produce truly random numbers, so simulations use pseudo-random number generators, which produce a deterministic sequence of numbers that behave statistically like independent uniform random numbers. A practical consequence is that a simulation can be reproduced exactly by starting the generator with the same seed, and that independent runs must be started with different seeds.
+
+Random numbers $u$ uniform in $[0,1)$ are transformed into numbers with a desired probability density $p(x)$ by sampling methods. In the \emph{inverse transform method}, $x=F^{-1}(u)$, where $F$ is the cumulative distribution of $p$. In the \emph{rejection method}, which can be used when $F$ cannot be inverted, a candidate $x$ is drawn from a simple distribution and accepted with a probability proportional to $p(x)$. A central example for particle transport is the distance a particle travels before an interaction. For the exponential absorption law of Eq.~\eqref{eq:m_abs}, with the interaction probability $\mu$ per unit path length, the inverse transform gives
+\begin{equation}
+  s=-\frac{1}{\mu}\ln u .
+  \label{eq:mc_freepath}
+\end{equation}
+If several processes $i$ with coefficients $\mu_i$ compete, the total coefficient is $\mu=\sum_i\mu_i$, and the process that takes place at the end of the path is chosen with probability $\mu_i/\mu$.
+
+\subsection{Particle transport}
+
+In a transport simulation these steps are combined. A primary particle is generated with a given position, direction and energy, and it is followed in steps through the geometry. At each step, the distance to the next interaction is sampled for every process (Eq.~\eqref{eq:mc_freepath}), the shortest distance is taken, or the step is ended earlier at a volume boundary, and the process at the end of the step is simulated, which may change the energy and direction of the particle and create secondary particles. The secondaries are followed in the same way, and the history ends when the particle leaves the geometry or is absorbed, or when its energy falls below a threshold and the remaining energy is deposited locally~\cite[Sec.~3.7]{KolanoskiWermes2020}. The quantity of interest, for example the energy deposited in a volume or the position of the first interaction, is recorded for each event and analysed statistically afterwards.
+
+Processes with very many small interactions, such as the ionisation energy loss and the multiple scattering of charged particles (Chapter~\ref{Ch:Matter}), would require an impractical number of steps if every collision were simulated. They are therefore treated in a condensed way, where the combined effect of many collisions over a step is sampled from the appropriate distribution, while rare collisions with large energy transfer are simulated individually above a threshold.
+
+The central trade-off is between accuracy and computing time. The step sizes and the energy thresholds must be chosen according to the problem, and in general it is not possible to simulate everything on a micro-physical level~\cite[Sec.~3.7]{KolanoskiWermes2020}. When the efficiency of a process is very small, variance reduction techniques can be used, which modify the sampling, for example by increasing the probability of a rare process and compensating with a statistical weight, so that the same precision is reached with fewer events.
+
+%==================================================================
+\section{The Geant4 toolkit}
+\label{sec:mc_geant4}
+
+Geant4 is an object-oriented C++ toolkit for the simulation of the passage of particles through matter~\cite{Agostinelli2003,Allison2006,Allison2016}. It was developed by an international collaboration as the successor of the Fortran-based GEANT3, and it is used in high-energy and nuclear physics, in space science and in medical physics. It does not provide a ready-made simulation of a given detector. Instead it provides the components, which the user combines into an application:
+\begin{itemize}
+  \item \emph{Geometry and materials.} The detector is described as a hierarchy of volumes, each with a shape, a position and a material. Geometries can be built in C++ or imported from files, for example in the GDML format, which also allows a geometry created in CAD software to be used.
+  \item \emph{Physics.} The processes that particles can undergo are collected in a \emph{physics list}. Geant4 provides a set of reference physics lists and a modular structure, in which electromagnetic, hadronic and decay physics can be chosen separately.
+  \item \emph{Primary particles.} A particle generator defines the type, energy, position and direction of the primary particles of each event.
+  \item \emph{Tracking and scoring.} The simulation is organised hierarchically into runs, events, tracks and steps. Information is extracted from the simulation by user actions at each of these levels, and by sensitive detectors, which record the energy deposits and the interactions in the volumes of interest.
+  \item \emph{Output and visualisation.} The recorded quantities are written to files, commonly with analysis tools such as ROOT~\cite{Brun1997}, and the geometry and the particle tracks can be displayed with the built-in visualisation.
+\end{itemize}
+The simulation is steered by commands, which can be given interactively or in macro files. This makes it possible to repeat a simulation for different parameters, such as the thickness of a layer, without recompiling the program.
+
+\subsection{Physics lists and models}
+
+The accuracy of a Geant4 simulation depends on the physics models that the physics list selects. The electromagnetic processes of Section~\ref{sec:mat_photons} and the energy loss processes of Chapter~\ref{Ch:Matter} are available in several implementations, which differ in precision and speed. Hadronic interactions are described by a combination of models that are valid in different energy ranges. For neutrons below about 20~MeV, physics lists with high-precision neutron models (the ``HP'' lists, for example QGSP\_BIC\_HP) use evaluated nuclear data libraries instead of theoretical models, which is important for the simulation of neutron capture and scattering. The treatment of the scattering of slow neutrons in bound materials depends on the version and physics list and has to be checked for the application. No single physics list is optimal for all problems, and the choice must be justified for the energy range and particles of the simulation.
+
+\subsection{Production cuts and step limits}
+
+Two settings control the compromise between accuracy and computing time. The \emph{production cut} is specified as a range in each material and is converted by Geant4 into an energy threshold for each particle type. Secondary particles whose range would be shorter than the cut are not produced, and the corresponding energy is deposited at the point of the interaction. The default value is typically 0.7~mm. A production cut therefore limits the number of secondaries and not the length of the step, and for a thin sensitive volume, such as a thin layer of gas, it can be too coarse and has to be reduced. A \emph{step limit} instead restricts the maximum length of a step in a given volume. This forces a particle to be tracked in short steps, so that its energy loss along a track is sampled finely inside thin volumes, at the cost of computing time. In Geant4 the step limit is set per volume through user limits and requires the step limiter process to be registered in the physics list.
+
+%==================================================================
+\section{Validity and limitations}
+\label{sec:mc_limits}
+
+The results of a simulation are only as good as its inputs. The statistical uncertainty can be reduced by simulating more events (Eqs.~\eqref{eq:mc_integral} and~\eqref{eq:mc_eff}), but systematic uncertainties remain, which come from the geometry and material description, the cross sections and models of the physics list, and the choice of cuts and step limits. They are not reduced by more statistics. A simulation should therefore be checked against measurements or against known analytic results, and the sensitivity of the result to the physics list, the cuts and the step limits should be studied. The simulation also reports the energy that is deposited in a volume, and not the signal of the real detector. Gas amplification, charge collection and the response of the readout electronics are not part of this energy deposition and must be added by a separate model if the signal is needed.
+
+%==================================================================

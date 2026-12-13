@@ -1,0 +1,92 @@
+\chapter{Neutron Beam Monitors}
+\label{methodology}
+
+Neutron scattering experiments measure how many neutrons reach the detector as a function of the scattering angle and the neutron wavelength. To interpret such a measurement, the number of neutrons that arrive at the sample must be known. This is the task of neutron beam monitors: detectors that are placed in the neutron beam and measure its intensity, and in some cases its position, profile and timing, without disturbing the experiment. This chapter explains why such monitors are needed at the European Spallation Source (ESS)~\cite{Garoby2018}, which requirements they must fulfil, and which detector technologies are used or developed for them. It ends with the two monitors studied in this thesis.
+
+%==================================================================
+\section{The role of beam monitors at a spallation source}
+\label{sec:bm_role}
+
+ESS is a long-pulse spallation source. The proton accelerator delivers pulses of 2.86~ms length at a repetition rate of 14~Hz~\cite{Issa2017}, which strike a tungsten target and produce neutrons that are moderated and guided to the instruments. Most instruments are time-of-flight instruments: the neutron wavelength is not selected with a crystal but is deduced from the time $t$ a neutron needs to travel a flight path $L$ from the source to the detector,
+\begin{equation}
+  \lambda=\frac{h\,t}{m_nL},
+  \label{eq:bm_tof}
+\end{equation}
+with $h$ the Planck constant and $m_n$ the neutron mass. A beam monitor therefore has to resolve the time structure of the pulse, not only count neutrons.
+
+Beam monitors serve several purposes along the beamline:
+\begin{itemize}
+  \item \emph{Normalisation.} The measured scattering is divided by the incident neutron flux, as a function of wavelength, to obtain the cross section. This requires a monitor before the sample (incident monitor).
+  \item \emph{Transmission.} A monitor behind the sample measures how much of the beam passes through, which gives the attenuation of the sample.
+  \item \emph{Verification of the beam.} Monitors confirm that the flux, the beam distribution and the pulse timing correspond to the instrument design~\cite{Issa2017}, and they are used during commissioning and for alignment.
+  \item \emph{Long-term stability.} Changes in the source or in the neutron optics become visible as changes in the monitor rate.
+\end{itemize}
+Monitors that measure only the integrated rate are called \emph{flux monitors}, and those that also resolve the position of the neutrons in one or two dimensions are called \emph{position-sensitive monitors} or beam profile monitors.
+
+\subsection*{Requirements}
+
+A beam monitor is a compromise between measuring and disturbing the beam. The main requirements are:
+\begin{itemize}
+  \item \emph{Low efficiency and low attenuation.} Only a small fraction of the beam is detected, and the monitor must not remove or scatter a significant part of the beam, since the experiment behind it depends on it. The detection efficiency is typically orders of magnitude lower than for the main detectors of an instrument.
+  \item \emph{Linearity and high rate capability.} The monitor rate must remain proportional to the beam intensity, also in the intense part of the pulse.
+  \item \emph{Timing resolution} sufficient for the wavelength resolution of the instrument (Eq.~\eqref{eq:bm_tof}).
+  \item \emph{Low sensitivity to gamma rays and other backgrounds}, which are present near a spallation source.
+  \item \emph{Stability and radiation hardness}, because the monitor stays in the beam for years.
+  \item \emph{Spatial uniformity} of the response, and for some applications position resolution.
+\end{itemize}
+
+%==================================================================
+\section{Beam monitor technologies}
+\label{sec:bm_tech}
+
+Neutrons carry no charge and must be converted into charged particles through a nuclear reaction before they can be detected (Chapter~\ref{Ch:Matter} treats the interaction of the resulting charged particles with matter). The monitor technologies differ in the conversion reaction and in the way the charged particles are read out. A systematic comparison of commercially available and prototype thermal neutron monitors was made by Issa et al.~\cite{Issa2017}, who measured efficiency, attenuation and gamma sensitivity for each, and the following overview is based on it.
+
+\paragraph{$^3$He-filled chambers.} Thermal neutrons are captured in $^3$He through $^3$He(n,p)$^3$H, and the charged products are detected in a multi-wire proportional chamber (MWPC). A quencher gas such as CF$_4$ is added to limit the range of the particles. The pulse-height spectrum has a clear valley between the gamma and the neutron signals, which allows gamma discrimination. Variants with delay-line readout provide a two-dimensional position.
+
+\paragraph{$^{14}$N-filled chambers.} The reaction $^{14}$N(n,p)$^{14}$C has a very small cross section, which makes such chambers useful when an extremely low efficiency is required, for example in a very intense beam.
+
+\paragraph{Fission chambers.} A fission chamber contains a layer of $^{235}$U in a gas ionisation chamber. The large energy released in fission gives strong gamma rejection, and the alpha particle background from the uranium decay is removed by a pulse-height threshold. Their efficiency is very low, but so is their sensitivity to gamma rays.
+
+\paragraph{Scintillator monitors.} In a scintillator monitor, neutrons are captured on $^6$Li in a lithium glass, and the emitted light is detected with a photomultiplier. They have the lowest attenuation among the tested monitors, because the active volume is thin and contains little material, and the neutron signal is well separated from the gamma signal.
+
+\paragraph{$^{10}$B-based gas detectors.} A thin layer of boron enriched in $^{10}$B on a substrate converts neutrons through $^{10}$B(n,$\alpha$)$^7$Li. One of the two charged products leaves the layer and ionises the gas of a micropattern or wire detector, where the charge is amplified and read out. Examples are Gas Electron Multipliers (GEM), Micromegas~\cite{Giomataris1996} and $\mu$RWELL detectors, and wire chambers with boron-coated cathodes. The converter layer is only a few micrometres thick and can be deposited on very thin substrates, so the attenuation is small, and the detectors have high rate capability and, with a segmented readout, position resolution. Such detectors are in use and in development at ESS~\cite{Stefanescu2024}, and boron carbide films have been developed for this purpose~\cite{Hoglund2012}.
+
+Table~\ref{tab:bm_compare} lists the efficiency and attenuation that Issa et al. measured for representative devices of each type at a wavelength of 2.4~\AA. The numbers describe these specific devices and should not be taken as properties of the technology in general. In particular, the beam attenuation of most monitors was dominated by the thickness of their windows and not by the converter.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Measured efficiency and beam attenuation of thermal neutron monitors at 2.4~\AA, from~\cite{Issa2017}.}
+  \label{tab:bm_compare}
+  \begin{tabular}{llcc}
+    \hline
+    Monitor type & Conversion & Efficiency (\%) & Attenuation (\%)\\
+    \hline
+    $^3$He MWPC            & $^3$He(n,p)$^3$H                 & 0.12 & 4.5\\
+    $^3$He MWPC            & $^3$He(n,p)$^3$H                 & 0.11 & 2.5\\
+    $^3$He 2D MWPC         & $^3$He(n,p)$^3$H                 & 0.015 & 7.3\\
+    $^{14}$N MWPC          & $^{14}$N(n,p)$^{14}$C            & 0.0021 & 4.4\\
+    GEM with $^{10}$B      & $^{10}$B(n,$\alpha$)$^7$Li       & 3 & 10.6\\
+    Scintillator           & $^6$Li(n,$\alpha$)$^3$H          & 0.052 & 0.49\\
+    Fission chamber        & $^{235}$U(n,f)                   & 0.01 & 3.87\\
+    \hline
+  \end{tabular}
+\end{table}
+
+%==================================================================
+\section{Choice of monitor for an instrument}
+\label{sec:bm_choice}
+
+No monitor is optimal for every purpose, and the choice follows from the instrument. For high-rate, pulse-by-pulse measurements and beam profiling, detectors with a thin solid converter and a gas amplification stage are well suited~\cite{Issa2017}, whereas gas-filled chambers with a low conversion probability are used where the flux is moderate or where very low efficiency is needed. Position-sensitive monitors usually attenuate the beam more strongly than simple flux monitors, so they can be withdrawn from the beam when they are not needed for diagnostics~\cite{Issa2017}. Some monitors are developed or adapted specifically for the requirements of individual ESS instruments.
+
+The shortage of $^3$He and the high cost of the gas have been a strong motivation to develop alternatives based on solid converters. Boron-based detectors are the most important of these, since $^{10}$B has a large cross section for thermal and cold neutrons, a layer can be made thin enough to keep the attenuation low, and the technology is compatible with the micropattern gas detectors developed for high-energy physics. These detectors are the subject of this thesis.
+
+%==================================================================
+\section{Monitors studied in this thesis}
+\label{sec:bm_thesis}
+
+The work presented in this thesis concerns two boron-based micropattern monitors for ESS, which address the two basic tasks of Section~\ref{sec:bm_role}:
+\begin{itemize}
+  \item the \emph{Neutron Flux Monitor} (NFM), a Micromegas detector with a $^{10}$B$_4$C converter, which measures the neutron flux. It is studied through Monte Carlo simulation with Geant4 in Chapters~\ref{Ch:NFMResponse}--\ref{Ch:Spatial};
+  \item a \emph{$\mu$RWELL one-dimensional position monitor}, which measures the beam profile. It is studied through its commissioning and through tests at the Source Test Facility (STF) in Lund in Chapters~\ref{Ch:STF}--\ref{Ch:Commissioning}.
+\end{itemize}
+The detector principles behind both are explained in the chapter on gaseous detectors (Chapter~\ref{Ch:Gaseous}).

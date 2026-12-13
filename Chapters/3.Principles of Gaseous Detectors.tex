@@ -1,0 +1,266 @@
+% ------------------------------------------------------------------
+% Figure helper: shows a placeholder until Figures/<name>.(png|pdf|jpg) exists
+% \bookfig{name}{book figure number}{width}{caption}
+% ------------------------------------------------------------------
+\providecommand{\bookfig}[4]{%
+  \begin{figure}[htbp]\centering
+    \IfFileExists{Figures/#1.png}{\includegraphics[width=#3]{Figures/#1.png}}{%
+    \IfFileExists{Figures/#1.pdf}{\includegraphics[width=#3]{Figures/#1.pdf}}{%
+    \IfFileExists{Figures/#1.jpg}{\includegraphics[width=#3]{Figures/#1.jpg}}{%
+      \fbox{\begin{minipage}[c][5cm][c]{#3}\centering
+        \textit{[Insert Fig.~#2 of the book]}\\ {\small\texttt{Figures/\detokenize{#1}.png}}
+      \end{minipage}}}}}%
+    \caption{#4 Adapted from~\cite[Fig.~#2]{KolanoskiWermes2020}.}%
+    \label{fig:#1}%
+  \end{figure}}
+
+\chapter{Principles of Gaseous Detectors}
+\label{Ch:Gaseous}
+
+Gaseous detectors turn the ionisation that radiation leaves in a gas into an electrical signal. They are inexpensive, can cover large areas and place little material in a beam, which makes them natural candidates for beam monitoring. This chapter reviews the physics that the rest of the thesis relies on: how charge is created and lost in a gas, how it is multiplied, how the operating regimes are organised, how the gas is chosen, how positions are reconstructed and how detectors age. Unless stated otherwise, the presentation follows Chapter~7 of Kolanoski and Wermes~\cite{KolanoskiWermes2020}, and the relevant sections of the book are given in the citations.
+
+%==================================================================
+\section{Detection principle and detector types}
+\label{sec:gd_principle}
+
+A gaseous detector is, in essence, a gas volume between two electrodes at different potentials (Fig.~\ref{fig:gd_principle}). Radiation crossing the gas frees electrons and ions. The electric field pulls them apart, and their motion induces a current on the electrodes~\cite[Sec.~7.1]{KolanoskiWermes2020}. Electrically, the device behaves like a capacitor that is partly discharged by the ionisation.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=1\linewidth]{Figures/gd_principle.png}
+  \caption{Principle of an ionisation detector: a gas volume between two electrodes, in which the charges released by radiation drift and induce a signal. Adapted from~\cite{KolanoskiWermes2020}.}
+  \label{fig:gd_principle}
+\end{figure}
+
+The charge released by a single particle is far too small for electronics to resolve, so two ways of using the signal exist.
+\begin{itemize}
+  \item \emph{Ionisation chambers} collect the charge without amplification and measure high fluxes as a current~\cite[Sec.~7.2.1]{KolanoskiWermes2020}.
+  \item \emph{Counting tubes and proportional counters} multiply the charge in the strong field close to a thin anode wire, so that single particles can be detected~\cite[Sec.~7.2.2]{KolanoskiWermes2020} (Fig.~\ref{fig:gd_countingtube}).
+\end{itemize}
+Detectors that only measure how much radiation passes through them act as \emph{flux monitors}. Detectors that also record where it passed are \emph{position sensitive}~\cite[Sec.~7.2.3]{KolanoskiWermes2020}.
+
+%==================================================================
+\section{Ionisation in gases}
+\label{sec:gd_ionisation}
+
+A charged particle crossing the gas loses energy in collisions with the gas atoms. Part of this energy excites atoms and part frees electrons. The electrons released directly by the particle form the \emph{primary} ionisation. They occur at random positions along the track, and some of them have enough energy to ionise further atoms, which gives \emph{secondary} ionisation. The total number of pairs is therefore a multiple of the number of primary ionisations, and the charge appears in clusters~\cite[Sec.~7.3.1]{KolanoskiWermes2020}.
+
+The mean energy that has to be spent per electron--ion pair, $w_i$, is larger than the ionisation threshold of the gas, because energy is also lost to excitation and elastic scattering. A particle depositing the energy $E$ in the gas therefore creates on average
+\begin{equation}
+  n_0 = \frac{E}{w_i}
+  \label{eq:gd_n0}
+\end{equation}
+electron--ion pairs. For argon, $w_i$ is about 26\,eV, for helium about 41\,eV, so a given energy produces fewer pairs in helium; the properties of common detector gases are compiled in~\cite[Table~7.1]{KolanoskiWermes2020}. 
+
+%==================================================================
+\section{Charge transport and charge loss}
+\label{sec:gd_transport}
+
+Between collisions with gas molecules the electrons are accelerated by the field, and on average they reach a drift velocity $v_D$ that depends on the gas and on the electric field divided by the gas density. Electrons are much faster than ions. In addition to the drift, collisions spread the charge cloud by diffusion. For a constant field the width of the cloud grows with the square root of the drift distance~\cite[Sec.~7.10.8]{KolanoskiWermes2020},
+\begin{equation}
+  \sigma_\mathrm{diff} = \sqrt{2Dt} = \sqrt{\frac{2Dr}{v_D}} \;\propto\; \sqrt{r},
+  \label{eq:gd_diff}
+\end{equation}
+where $D$ is the diffusion coefficient, $t$ the drift time and $r$ the drift distance. Diffusion sets a lower limit on the position resolution of detectors with long drift paths.
+
+Two mechanisms remove charge before it is collected~\cite[Sec.~7.3.2]{KolanoskiWermes2020}.
+\begin{description}
+  \item[Recombination.] An electron and a positive ion can recombine. This is likely when the field is weak, and it limits the signal of ionisation chambers at low voltage.
+  \item[Electron attachment.] Atoms and molecules with nearly complete shells can capture a free electron. The loss is described by an absorption length $\lambda_a\approx 1/(\sigma_a n_a)$, with $\sigma_a$ the attachment cross section and $n_a$ the density of the attaching molecules. Oxygen and halogenated compounds are therefore unwelcome contaminants, and an oxygen admixture of around 1\% limits the electron range in argon to a few centimetres. Common quenchers such as CO$_2$ attach electrons only at energies above those of drifting electrons (Fig.~\ref{fig:gd_attachment}).
+\end{description}
+Gas purity and leak tightness are therefore important for the stable operation of any gaseous detector.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=1\linewidth]{Figures/gd_attachment.png}
+  \caption{Electron attachment cross sections of several gas molecules as a function of electron energy. Adapted from~\cite{KolanoskiWermes2020}.}
+  \label{fig:gd_attachment}
+\end{figure}
+
+%==================================================================
+\section{Gas amplification}
+\label{sec:gd_amp}
+
+\subsection{Avalanche multiplication}
+
+At sufficiently strong fields, of order tens of kV/cm, an electron gains enough energy between two collisions to ionise the gas, and the electrons released do the same. An \emph{avalanche} develops (Fig.~\ref{fig:gd_avalanche}). The number of ionisations per unit length is the first Townsend coefficient,
+\begin{equation}
+  \alpha = \sigma_\mathrm{ion}\,n = \frac{1}{\lambda_\mathrm{ion}},
+  \label{eq:gd_alpha}
+\end{equation}
+where $\sigma_\mathrm{ion}$ is the ionisation cross section, $n$ the gas density and $\lambda_\mathrm{ion}$ the mean free path between ionisations. It depends on the reduced field and on the gas (Fig.~\ref{fig:gd_townsend}). A cloud of $N$ electrons grows by $dN=\alpha N\,ds$ along a path element $ds$, so the gas gain over an amplification region from $s_0$ to $s_a$ is
+\begin{equation}
+  G = \frac{N(s_a)}{N_0} = \exp\!\left(\int_{s_0}^{s_a}\alpha\bigl(E(s)\bigr)\,ds\right).
+  \label{eq:gd_gain}
+\end{equation}
+In a uniform field, as between parallel plates, this reduces to $G=e^{\alpha d}$ for a gap of width $d$~\cite[Sec.~7.4.1]{KolanoskiWermes2020}. This is the situation in the amplification gap of a Micromegas. Because $G$ depends exponentially on $\alpha$, and $\alpha$ is steeply field dependent, small changes in the voltage, the gas composition, the pressure or the temperature change the gain substantially. This is why operating conditions must be controlled carefully. Most of the charge in an avalanche is created in the last mean free path before the anode, so the electrons are collected almost immediately, while the ions need much longer to reach the cathode.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=1\linewidth]{Figures/gd_avalance.png}
+  \caption{Development of an ionisation avalanche at a thin anode wire. Adapted from~\cite{KolanoskiWermes2020}.}
+  \label{fig:gd_avalanche}
+\end{figure}
+
+\subsection{Cylindrical geometry}
+
+The classical geometry for gas amplification is a thin anode wire of radius $a$ in a cylindrical cathode of radius $b$ (Fig.~\ref{fig:gd_countingtube}). For a voltage $V$ between the electrodes, the field falls as $1/r$,
+\begin{equation}
+  E(r)=\frac{V}{r\,\ln(b/a)},
+  \label{eq:gd_field}
+\end{equation}
+so the field is strong enough for multiplication only within a few wire radii, and all the gain develops very close to the wire~\cite[Sec.~7.2.2]{KolanoskiWermes2020}. If $\alpha$ is taken as proportional to the field, the gain in this geometry follows the Diethorn formula, which describes measurements well at higher voltages~\cite[Sec.~7.4.1]{KolanoskiWermes2020}. The same $1/r$ behaviour holds near any thin anode.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=1\linewidth]{Figures/gd_countingtube.png}
+  \caption{Principles of cylindrical geometry: a thin anode wire on the axis of a cylindrical cathode, with the geometrical parameters used to calculate the field. Adapted from~\cite{KolanoskiWermes2020}.}
+  \label{fig:gd_countingtube}
+\end{figure}
+
+%==================================================================
+\newpage
+\section{Operating regimes and discharges}
+\label{sec:gd_regimes}
+
+How the output signal depends on the applied voltage is shown schematically in Fig.~\ref{fig:gd_regions} and summarised in Table~\ref{tab:gd_regimes}~\cite[Sec.~7.4.2]{KolanoskiWermes2020}. The choice of regime depends on the task: current measurement of high fluxes, counting of single particles, or measurement of the deposited energy.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\linewidth]{Figures/gd_regions.png}
+  \caption{Dependence of the gas amplification on the voltage, with the operating regimes of a gaseous detector. Adapted from~\cite{KolanoskiWermes2020}.}
+  \label{fig:gd_regions}
+\end{figure}
+
+\begin{table}[htbp]
+  \centering
+  \caption{Operating regimes of a gaseous detector as a function of the gas gain $G$ (approximate values, after~\cite[Sec.~7.4.2]{KolanoskiWermes2020}).}
+  \label{tab:gd_regimes}
+  \begin{tabular}{@{}p{3.3cm}p{2.3cm}p{7.5cm}@{}}
+    \toprule
+    Regime & Gain $G$ & Characteristics \\
+    \midrule
+    Recombination & $G<1$ & Part of the charge recombines; signal rises with voltage. \\
+    Ionisation chamber & $G\approx1$ & Full charge collection, no amplification; used for flux measurement. \\
+    Proportional & $10^{3}$--$10^{5}$ & Signal proportional to the primary charge; energy can be measured; short dead time. \\
+    Limited proportionality & $10^{5}$--$10^{8}$ & Space charge distorts the field; proportionality is lost. \\
+    Saturation (Geiger) & $>10^{8}$ & Signal independent of the primary ionisation; long dead time. \\
+    Discharge & $>10^{8}$--$10^{9}$ & Self-sustaining sparks; protection required. \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The proportional regime is used in most position-sensitive detectors, because it combines a large signal with a short dead time and keeps information on the deposited energy.
+
+%==================================================================
+\section{Choice of detector gas}
+\label{sec:gd_gas}
+
+The gas determines the ionisation yield, the operating voltage, the drift properties and the long-term stability, and the requirements often pull in different directions~\cite[Sec.~7.5]{KolanoskiWermes2020}.
+
+\paragraph{Noble gases and quenchers.} Noble gases reach avalanche gain at the lowest fields, and argon is the usual choice. A pure noble gas cannot, however, be operated at high gain. Excited atoms return to the ground state by emitting ultraviolet photons, which can liberate electrons from the cathode and start delayed avalanches, and the neutralisation of ions at the cathode has a similar effect. The remedy is a \emph{quencher}, a polyatomic gas with many rotational and vibrational levels that absorbs the photons and dissipates the energy without radiation. Hydrocarbons are efficient quenchers, CO$_2$ is a weaker but more robust one, and typical mixtures contain argon with 10--30\% CO$_2$.
+
+\paragraph{Light gases.} Helium and neon give a low primary ionisation, but they have a long radiation length and interact little with background photons, so particles scatter little in them and the gamma sensitivity is small. Helium-based mixtures are therefore attractive for beam monitors that must be thin and insensitive to gamma background, at the price of a smaller primary signal.
+
+\paragraph{Drift properties.} The polyatomic molecules also cool the drifting electrons, which reduces diffusion. The drift velocity can be tuned through the quencher fraction, and where it saturates as a function of the field, the position measurement becomes insensitive to field and pressure fluctuations.
+
+\paragraph{Additives.} Small admixtures of other gases can be added for particular reasons. In the neon-based gas of the ALICE time projection chamber, nitrogen was added because it improves quenching and because nitrogen is a contaminant that is difficult to remove from gas systems anyway~\cite[Sec.~7.10.5.1]{KolanoskiWermes2020}. 
+
+%==================================================================
+\section{Position-sensitive gaseous detectors}
+\label{sec:gd_position}
+
+\subsection{Multiwire proportional chambers}
+
+In a multiwire proportional chamber (MWPC), many thin anode wires lie side by side between two cathode planes (Fig.~\ref{fig:gd_mwpc}). Each wire acts as an independent proportional counter~\cite[Sec.~7.8]{KolanoskiWermes2020}. If a single wire fires, the particle must have crossed within $\pm s/2$ of it, where $s$ is the wire pitch, so for a uniform distribution the resolution is
+\begin{equation}
+  \sigma=\frac{s}{\sqrt{12}}.
+  \label{eq:gd_pitch}
+\end{equation}
+For $s=2$\,mm this gives about 0.6\,mm. When several wires respond, the charge-weighted mean of their positions (the centroid) improves the resolution~\cite[Sec.~7.8.3.3]{KolanoskiWermes2020}. A second coordinate can be obtained from segmented cathodes (strips or pads), stereo layers or charge division. The strip readout simulated in Chapter~\ref{Ch:Spatial} follows the same principle, with strips taking the place of wires.
+
+\subsection{Contributions to the position resolution}
+
+Several effects limit the position resolution of gaseous detectors, and they are statistically independent, so they add in quadrature~\cite[Sec.~7.10.8]{KolanoskiWermes2020},
+\begin{equation}
+  \sigma^2=\sum_j\sigma_j^2 .
+  \label{eq:gd_quad}
+\end{equation}
+The main terms are the readout granularity (Eq.~\ref{eq:gd_pitch}), the diffusion of the charge cloud (Eq.~\ref{eq:gd_diff}), the statistics of the primary ionisation along the track, and the electronics (noise, time walk, digitisation). In the simplified model of Chapter~\ref{Ch:Spatial}, only the pitch term and a geometrical point-spread term appear. Drift, diffusion, amplification and electronics are not simulated, so the simulated resolution represents the geometrical limit rather than the performance of a real detector.
+
+\subsection{From wires to micro-pattern detectors}
+
+Wires set a lower limit on the size of a detector cell, and ion collection takes milliseconds, which limits the rate capability~\cite[Sec.~7.8]{KolanoskiWermes2020}. Micro-pattern gaseous detectors (MPGDs) replace the wires by micro-structured electrodes made with techniques borrowed from microelectronics. This allows much finer granularity and higher rates~\cite[Sec.~7.9]{KolanoskiWermes2020}. The first of them, the microstrip gas chamber, achieved resolutions of tens of micrometres, but suffered from surface charging and from discharges that destroyed electrodes (Sec.~7.9.1). The remedy was to separate the amplification from the drift region and to share the gain between stages. This idea is realised in the gas electron multiplier (GEM, Sec.~7.9.2) and in the Micromegas (Sec.~7.9.3, Fig.~\ref{fig:gd_micromegas}), where the amplification takes place in a narrow gap between a micro-mesh and the readout plane.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=1\linewidth]{Figures/gd_micromegas.png}
+  \caption{Principle of a Micromegas detector: a drift region and a narrow amplification gap separated by a micro-mesh. Adapted from~\cite{KolanoskiWermes2020}.}
+  \label{fig:gd_micromegas}
+\end{figure}
+
+%==================================================================
+%==================================================================
+\section{Signal formation}
+\label{sec:gd_signal}
+
+The signal of a gaseous detector is not produced when the charge arrives at an electrode, but while it moves. The theory is treated in detail in Chapter~5 of~\cite{KolanoskiWermes2020}, and the essentials are summarised here.
+
+\subsection{Weighting field and the Shockley--Ramo theorem}
+
+A moving charge $q$ induces a signal on every electrode of the detector. Following the Shockley--Ramo theorem~\cite{Shockley1938,Ramo1939}, the signal on electrode $i$ is determined by the \emph{weighting field} $\vec E_{w,i}$ of that electrode,
+\begin{equation}
+  dQ_i = -q\,\vec E_{w,i}\,d\vec r, \qquad
+  i_{S,i} = q\,\vec E_{w,i}\,\vec v_D ,
+  \label{eq:gd_ramo}
+\end{equation}
+where $\vec v_D$ is the drift velocity of the charge~\cite[Sec.~5.2.2]{KolanoskiWermes2020}. The weighting field is found by setting electrode $i$ to unit potential and all other electrodes to zero (and ignoring the moving charge and any space charge). It therefore depends only on the geometry of the electrodes, not on the applied voltages~\cite[Sec.~5.2.1]{KolanoskiWermes2020}. The applied voltages matter only indirectly, because they determine the direction and velocity of the charge motion, and thereby the signal shape. The signal current is proportional to the velocity component along the weighting field.
+
+\subsection{Parallel-plate geometry}
+
+For an ionisation chamber with two parallel plates at distance $d$, the weighting field is uniform, $E_w=1/d$~\cite[Sec.~5.3.1]{KolanoskiWermes2020}. A charge $e$ drifting with velocity $v_D$ then induces the constant current
+\begin{equation}
+  i_S = \frac{e\,v_D}{d},
+  \label{eq:gd_ipp}
+\end{equation}
+which lasts until the charge reaches its electrode. For an electron--ion pair created at $x_0$, the electron and the ion each contribute during their own transit time, and the total signal charge after both have been collected is $e$. The electron signal ends first, because electrons are much faster than ions. This geometry is a good model for the drift and amplification gaps of a Micromegas.
+
+\subsection{Cylindrical geometry: signal from the ions}
+
+In a wire chamber with gas amplification, the signal formation differs strongly from the parallel-plate case~\cite[Sec.~5.3.2]{KolanoskiWermes2020}. For a wire of radius $a$ in a cylindrical cathode of radius $b$, the weighting field is $E_w(r)=1/(r\ln(b/a))$. The amplification starts only very close to the wire, because of the steeply rising field, so the electrons have a very short path to the anode and contribute little to the signal. The signal is dominated by the ions, which drift from the avalanche to the cathode~\cite[Sec.~5.3.2]{KolanoskiWermes2020}. For $N$ electron--ion pairs created at a radius $r_0$, the charge induced on the wire by the electrons and by the ions is
+\begin{equation}
+  Q_S^{-} = -Ne\,\frac{\ln(r_0/a)}{\ln(b/a)}, \qquad
+  Q_S^{+} = -Ne\,\frac{\ln(b/r_0)}{\ln(b/a)},
+  \label{eq:gd_cyl}
+\end{equation}
+which shows that the share of each carrier type depends on where the charge is created. For avalanche charge created close to the wire, $r_0\approx a$, the ions carry almost the whole signal.
+
+The signal shape has two very different time scales. In the example worked out in the book, the signal rises on a time scale of order $1$\,ns, because the ions near the wire move quickly in the very high field, but the full ion collection takes about $1$\,ms. In experiments with high rates, the long ion tail would lead to pile-up, so the signal is differentiated by a high-pass filter, which keeps only its fast initial part~\cite[Sec.~5.3.2]{KolanoskiWermes2020}.
+
+% Optional figure (book Fig. 5.9a: signal evolution in a counting tube):
+% \bookfig{gd_signalshape}{5.9}{0.7\linewidth}{Signal evolution in a counting tube for different differentiation time constants.}
+
+\subsection{Segmented electrodes}
+
+In a detector with a strip readout, each strip has its own weighting field, and the signal on a strip depends on how close the moving charge is to it~\cite[Sec.~5.5]{KolanoskiWermes2020}. The weighting potential of a strip is concentrated close to the strip, and for a strip width small compared to the detector thickness it falls steeply with distance from the readout plane (Fig.~\ref{fig:gd_wpot}). Charge that drifts towards a strip therefore induces a signal mainly during the last part of its path, when it is close to the strip. Neighbouring strips see a bipolar signal as the charge approaches and then passes, and for charge that ends on a different strip, the net induced charge on a neighbouring strip is zero~\cite[Sec.~5.5]{KolanoskiWermes2020}. The net signal is thus collected on the strip(s) under the avalanche, while the neighbouring strips share charge only through the lateral spread of the avalanche and through diffusion. This is the basis of the charge sharing used in the centroid method of Section~\ref{sec:gd_position}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=1\linewidth]{Figures/gd_wpot.png}
+  \caption{Weighting potentials (a, b). Strip~1 is the signal electrode where the charge is collected, strip~2 is a neighbouring electrode. In~(a) the weighting potential is shown for the signal electrode (strip~1), and in~(b) for the neighbouring electrode. A charge moving towards strip~1 generates a monotonically increasing current signal~(c). The charge signal increases as well until it reaches its maximum at arrival. For the neighbouring electrode, the current signal crosses the zero line and the charge signal vanishes at arrival of the drifting charge on the signal electrode. Adapted from~\cite{KolanoskiWermes2020}.}
+  \label{fig:gd_wpot}
+\end{figure}
+
+% Optional figures (book Figs. 5.12--5.14: weighting potentials of strips):
+% \bookfig{gd_wpot}{5.13}{0.7\linewidth}{Weighting potential of a strip electrode for different strip widths.}
+
+\subsection{From current to measured signal}
+
+The induced current is converted by a charge-sensitive preamplifier and a shaper. For short signals the measured charge is proportional to the energy deposited in the gas, so
+\begin{equation}
+  Q = e\,n_0\,G = e\,\frac{E}{w_i}\,G ,
+  \label{eq:gd_Qtot}
+\end{equation}
+which combines Eqs.~\eqref{eq:gd_n0} and~\eqref{eq:gd_gain}. The peaking time of the shaper sets the compromise between noise and rate capability. A short peaking time keeps the dead time low, while a longer one collects more of the signal and lowers the noise. This is the role of the peaking-time and gain settings of the VMM3a front-end scanned in Chapter~\ref{Ch:STF}. The number of strips that exceed the threshold for one event, the multiplicity, depends on the charge shared between strips, and therefore on the gain.
+
+%==================================================================

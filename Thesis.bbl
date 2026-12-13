@@ -1,0 +1,627 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{47}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Agostinelli et~al\mbox{.}(2003)]%
+        {Agostinelli2003}
+\bibfield{author}{\bibinfo{person}{S. Agostinelli} {et~al\mbox{.}}}
+  \bibinfo{year}{2003}\natexlab{}.
+\newblock \showarticletitle{{Geant4}---a simulation toolkit}.
+\newblock \bibinfo{journal}{\emph{Nuclear Instruments and Methods in Physics
+  Research Section A}} \bibinfo{volume}{506}, \bibinfo{number}{3}
+  (\bibinfo{year}{2003}), \bibinfo{pages}{250--303}.
+\newblock
+\href{https://doi.org/10.1016/S0168-9002(03)01368-8}{doi:\nolinkurl{10.1016/S0168-9002(03)01368-8}}
+
+
+\bibitem[Allison et~al\mbox{.}(2006)]%
+        {Allison2006}
+\bibfield{author}{\bibinfo{person}{J. Allison} {et~al\mbox{.}}}
+  \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{{Geant4} developments and applications}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Nuclear Science}}
+  \bibinfo{volume}{53}, \bibinfo{number}{1} (\bibinfo{year}{2006}),
+  \bibinfo{pages}{270--278}.
+\newblock
+\href{https://doi.org/10.1109/TNS.2006.869826}{doi:\nolinkurl{10.1109/TNS.2006.869826}}
+
+
+\bibitem[Allison et~al\mbox{.}(2016)]%
+        {Allison2016}
+\bibfield{author}{\bibinfo{person}{J. Allison} {et~al\mbox{.}}}
+  \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Recent developments in {Geant4}}.
+\newblock \bibinfo{journal}{\emph{Nuclear Instruments and Methods in Physics
+  Research Section A}}  \bibinfo{volume}{835} (\bibinfo{year}{2016}),
+  \bibinfo{pages}{186--225}.
+\newblock
+\href{https://doi.org/10.1016/j.nima.2016.06.125}{doi:\nolinkurl{10.1016/j.nima.2016.06.125}}
+
+
+\bibitem[{ATLAS Collaboration}(2013)]%
+        {ATLASNSWTDR}
+\bibfield{author}{\bibinfo{person}{{ATLAS Collaboration}}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{New Small Wheel Technical Design Report}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport} CERN-LHCC-2013-006,
+  ATLAS-TDR-020. \bibinfo{institution}{CERN}, \bibinfo{address}{Geneva}.
+\newblock
+
+
+\bibitem[Barnaby(2006)]%
+        {Barnaby2006}
+\bibfield{author}{\bibinfo{person}{H.~J. Barnaby}.}
+  \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{Total-ionizing-dose effects in modern {CMOS}
+  technologies}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Nuclear Science}}
+  \bibinfo{volume}{53}, \bibinfo{number}{6} (\bibinfo{year}{2006}),
+  \bibinfo{pages}{3103--3121}.
+\newblock
+
+
+\bibitem[Bencivenni et~al\mbox{.}(2015)]%
+        {Bencivenni2015}
+\bibfield{author}{\bibinfo{person}{G. Bencivenni}, \bibinfo{person}{R.
+  De~Oliveira}, \bibinfo{person}{G. Morello}, {and} \bibinfo{person}{M.
+  Poli~Lener}.} \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{The micro-Resistive {WELL} detector: a compact
+  spark-protected single amplification-stage {MPGD}}.
+\newblock \bibinfo{journal}{\emph{Journal of Instrumentation}}
+  \bibinfo{volume}{10} (\bibinfo{year}{2015}), \bibinfo{pages}{P02008}.
+\newblock
+\href{https://doi.org/10.1088/1748-0221/10/02/P02008}{doi:\nolinkurl{10.1088/1748-0221/10/02/P02008}}
+
+
+\bibitem[Blum et~al\mbox{.}(2008)]%
+        {Blum2008}
+\bibfield{author}{\bibinfo{person}{W. Blum}, \bibinfo{person}{W. Riegler},
+  {and} \bibinfo{person}{L. Rolandi}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Particle Detection with Drift Chambers}
+  (\bibinfo{edition}{2} ed.)}.
+\newblock \bibinfo{publisher}{Springer}, \bibinfo{address}{Berlin, Heidelberg}.
+\newblock
+
+
+\bibitem[Brun and Rademakers(1997)]%
+        {Brun1997}
+\bibfield{author}{\bibinfo{person}{R. Brun} {and} \bibinfo{person}{F.
+  Rademakers}.} \bibinfo{year}{1997}\natexlab{}.
+\newblock \showarticletitle{{ROOT} --- An object oriented data analysis
+  framework}.
+\newblock \bibinfo{journal}{\emph{Nuclear Instruments and Methods in Physics
+  Research Section A}} \bibinfo{volume}{389}, \bibinfo{number}{1--2}
+  (\bibinfo{year}{1997}), \bibinfo{pages}{81--86}.
+\newblock
+\href{https://doi.org/10.1016/S0168-9002(97)00048-X}{doi:\nolinkurl{10.1016/S0168-9002(97)00048-X}}
+
+
+\bibitem[De~Geronimo et~al\mbox{.}(2007)]%
+        {DeGeronimo2007SNS}
+\bibfield{author}{\bibinfo{person}{G. De~Geronimo} {et~al\mbox{.}}}
+  \bibinfo{year}{2007}\natexlab{}.
+\newblock \showarticletitle{{ASIC} for Small Angle Neutron Scattering
+  Experiments at the {SNS}}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Nuclear Science}}
+  \bibinfo{volume}{54}, \bibinfo{number}{3} (\bibinfo{year}{2007}),
+  \bibinfo{pages}{541--548}.
+\newblock
+
+
+\bibitem[De~Geronimo et~al\mbox{.}(2013)]%
+        {DeGeronimo2013VMM1}
+\bibfield{author}{\bibinfo{person}{G. De~Geronimo} {et~al\mbox{.}}}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{{VMM1} -- An {ASIC} for Micropattern Detectors}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Nuclear Science}}
+  \bibinfo{volume}{60}, \bibinfo{number}{3} (\bibinfo{year}{2013}),
+  \bibinfo{pages}{2314--2321}.
+\newblock
+
+
+\bibitem[De~Geronimo et~al\mbox{.}(2022)]%
+        {DeGeronimo2022VMM3a}
+\bibfield{author}{\bibinfo{person}{Gianluigi De~Geronimo},
+  \bibinfo{person}{George Iakovidis}, \bibinfo{person}{Sorin Martoiu}, {and}
+  \bibinfo{person}{Venetios Polychronakos}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{The {VMM3a} {ASIC}}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Nuclear Science}}
+  \bibinfo{volume}{69}, \bibinfo{number}{4} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{976--985}.
+\newblock
+\href{https://doi.org/10.1109/TNS.2022.3155818}{doi:\nolinkurl{10.1109/TNS.2022.3155818}}
+
+
+\bibitem[De~Geronimo and Li(2011)]%
+        {DeGeronimo2011Shaper}
+\bibfield{author}{\bibinfo{person}{G. De~Geronimo} {and} \bibinfo{person}{S.
+  Li}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{Shaper Design in {CMOS} for High Dynamic Range}.
+\newblock \bibinfo{journal}{\emph{IEEE Transactions on Nuclear Science}}
+  \bibinfo{volume}{58}, \bibinfo{number}{5} (\bibinfo{year}{2011}),
+  \bibinfo{pages}{2382--2390}.
+\newblock
+
+
+\bibitem[Dronskowski et~al\mbox{.}(2024)]%
+        {Dronskowski2024}
+\bibfield{author}{\bibinfo{person}{Richard Dronskowski},
+  \bibinfo{person}{Thomas Br{\"u}ckel}, \bibinfo{person}{Holger Kohlmann},
+  \bibinfo{person}{Maxim Avdeev}, \bibinfo{person}{Andreas Houben},
+  \bibinfo{person}{Martin Meven}, \bibinfo{person}{Michael Hofmann},
+  \bibinfo{person}{Takashi Kamiyama}, \bibinfo{person}{Mirijam Zobel},
+  \bibinfo{person}{Werner Schweika}, \bibinfo{person}{Rapha{\"e}l~P. Hermann},
+  {and} \bibinfo{person}{Asami Sano-Furukawa}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Neutron diffraction: a primer}.
+\newblock \bibinfo{journal}{\emph{Zeitschrift f{\"u}r Kristallographie --
+  Crystalline Materials}} \bibinfo{volume}{239}, \bibinfo{number}{5--6}
+  (\bibinfo{year}{2024}), \bibinfo{pages}{139--166}.
+\newblock
+\href{https://doi.org/10.1515/zkri-2024-0001}{doi:\nolinkurl{10.1515/zkri-2024-0001}}
+
+
+\bibitem[{European Spallation Source}(2013)]%
+        {ESS_TDR_2013}
+\bibfield{author}{\bibinfo{person}{{European Spallation Source}}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{ESS Technical Design Report}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport}. \bibinfo{institution}{European
+  Spallation Source}.
+\newblock
+\showISBNx{978-91-980173-2-8}
+\urldef\tempurl%
+\url{https://orbit.dtu.dk/en/publications/ess-technical-design-report/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{European Spallation Source ERIC}(2026a)]%
+        {ESSExplore2026}
+\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{Explore ESS}.
+\newblock
+\urldef\tempurl%
+\url{https://ess.eu/explore}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed 19 October 2026}.
+
+
+\bibitem[{European Spallation Source ERIC}(2026b)]%
+        {ESSTarget2026}
+\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{How the Target Works}.
+\newblock
+\urldef\tempurl%
+\url{https://ess.eu/target/how-it-works}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed 19 October 2026}.
+
+
+\bibitem[{European Spallation Source ERIC}(2026c)]%
+        {ESSScienceInstruments2026}
+\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
+  \bibinfo{year}{2026}\natexlab{c}.
+\newblock \bibinfo{title}{Science and Instruments}.
+\newblock
+\urldef\tempurl%
+\url{https://ess.eu/science-instruments}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed 19 October 2026}.
+
+
+\bibitem[{European Spallation Source ERIC}(2026d)]%
+        {ESSScienceNeutrons2026}
+\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
+  \bibinfo{year}{2026}\natexlab{d}.
+\newblock \bibinfo{title}{Science Using Neutrons}.
+\newblock
+\urldef\tempurl%
+\url{https://ess.eu/science-using-neutrons}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed 19 October 2026}.
+
+
+\bibitem[{European Spallation Source ERIC}(2026e)]%
+        {ESSTechnology2026}
+\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
+  \bibinfo{year}{2026}\natexlab{e}.
+\newblock \bibinfo{title}{Technology}.
+\newblock
+\urldef\tempurl%
+\url{https://ess.eu/technology}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed 19 October 2026}.
+
+
+\bibitem[Farinelli et~al\mbox{.}(2023)]%
+        {Farinelli2023}
+\bibfield{author}{\bibinfo{person}{R. Farinelli}, \bibinfo{person}{I.
+  Balossino}, \bibinfo{person}{G. Bencivenni}, \bibinfo{person}{G. Cibinetto},
+  \bibinfo{person}{S. Fiore}, \bibinfo{person}{G. Felici}, \bibinfo{person}{I.
+  Garzia}, \bibinfo{person}{M. Gatta}, \bibinfo{person}{M. Giovannetti},
+  \bibinfo{person}{L. Lanza}, \bibinfo{person}{L. Lavezzi}, \bibinfo{person}{G.
+  Mezzadri}, \bibinfo{person}{G. Morello}, \bibinfo{person}{G. Papalino},
+  \bibinfo{person}{A. Pietropaolo}, \bibinfo{person}{M. {Poli Lener}}, {and}
+  \bibinfo{person}{M. Scodeggio}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{{uRANIA}: $\mu$-{RWELL} and {sRPC} for neutron
+  detection}.
+\newblock \bibinfo{journal}{\emph{Journal of Instrumentation}}
+  \bibinfo{volume}{18}, \bibinfo{number}{05} (\bibinfo{year}{2023}),
+  \bibinfo{pages}{C05021}.
+\newblock
+
+
+\bibitem[{FreeCAD Project Association}(2023)]%
+        {FreeCAD}
+\bibfield{author}{\bibinfo{person}{{FreeCAD Project Association}}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{{FreeCAD}}}.
+\newblock
+\urldef\tempurl%
+\url{https://www.freecad.org/}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Open-source parametric 3D modeling software}.
+
+
+\bibitem[Gardikiotis(2026)]%
+        {UrwellManual}
+\bibfield{author}{\bibinfo{person}{Alexandros Gardikiotis}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Urwell Testing Manual Using {VMM3a}
+  Hybrid}}.
+\newblock European Spallation Source ERIC.
+\newblock
+\newblock
+\shownote{Preliminary, revision 1}.
+
+
+\bibitem[Garoby et~al\mbox{.}(2018)]%
+        {Garoby2018}
+\bibfield{author}{\bibinfo{person}{R. Garoby} {et~al\mbox{.}}}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{The European Spallation Source Design}.
+\newblock \bibinfo{journal}{\emph{Physica Scripta}} \bibinfo{volume}{93},
+  \bibinfo{number}{1} (\bibinfo{year}{2018}), \bibinfo{pages}{014001}.
+\newblock
+
+
+\bibitem[Giomataris et~al\mbox{.}(1996)]%
+        {Giomataris1996}
+\bibfield{author}{\bibinfo{person}{Y. Giomataris}, \bibinfo{person}{Ph.
+  Rebourgeard}, \bibinfo{person}{J.~P. Robert}, {and} \bibinfo{person}{G.
+  Charpak}.} \bibinfo{year}{1996}\natexlab{}.
+\newblock \showarticletitle{{MICROMEGAS}: a high-granularity position-sensitive
+  gaseous detector for high particle-flux environments}.
+\newblock \bibinfo{journal}{\emph{Nuclear Instruments and Methods in Physics
+  Research Section A}} \bibinfo{volume}{376}, \bibinfo{number}{1}
+  (\bibinfo{year}{1996}), \bibinfo{pages}{29--35}.
+\newblock
+\href{https://doi.org/10.1016/0168-9002(96)00175-1}{doi:\nolinkurl{10.1016/0168-9002(96)00175-1}}
+
+
+\bibitem[H{\"o}glund et~al\mbox{.}(2012)]%
+        {Hoglund2012}
+\bibfield{author}{\bibinfo{person}{C. H{\"o}glund} {et~al\mbox{.}}}
+  \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{{B$_4$C} thin films for neutron detection}.
+\newblock \bibinfo{journal}{\emph{Journal of Applied Physics}}
+  \bibinfo{volume}{111} (\bibinfo{year}{2012}), \bibinfo{pages}{104908}.
+\newblock
+
+
+\bibitem[Hubbell and Seltzer(2004)]%
+        {Hubbell2004}
+\bibfield{author}{\bibinfo{person}{J.~H. Hubbell} {and} \bibinfo{person}{S.~M.
+  Seltzer}.} \bibinfo{year}{2004}\natexlab{}.
+\newblock \bibinfo{title}{Tables of {X}-Ray Mass Attenuation Coefficients and
+  Mass Energy-Absorption Coefficients}.
+\newblock \bibinfo{howpublished}{NIST Standard Reference Database 126}.
+\newblock
+\urldef\tempurl%
+\url{https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z14.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Iakovidis(2020)]%
+        {Iakovidis2020}
+\bibfield{author}{\bibinfo{person}{George Iakovidis}.}
+  \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{{VMM3a}, an {ASIC} for tracking detectors}.
+\newblock \bibinfo{journal}{\emph{Journal of Physics: Conference Series}}
+  \bibinfo{volume}{1498} (\bibinfo{year}{2020}), \bibinfo{pages}{012051}.
+\newblock
+\href{https://doi.org/10.1088/1742-6596/1498/1/012051}{doi:\nolinkurl{10.1088/1742-6596/1498/1/012051}}
+
+
+\bibitem[Iakovidis(2022)]%
+        {Iakovidis2022UserGuide}
+\bibfield{author}{\bibinfo{person}{George Iakovidis}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The {VMM3a} User Guide}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport} ATL-MUON-PUB-2022-002.
+  \bibinfo{institution}{ATLAS Muon Collaboration}.
+\newblock
+\newblock
+\shownote{Version 1.0}.
+
+
+\bibitem[{International Union of Crystallography}({[n.\,d.]})]%
+        {IUCrWhyUseNeutrons}
+\bibfield{author}{\bibinfo{person}{{International Union of Crystallography}}.}
+  \bibinfo{year}{[n.\,d.]}\natexlab{}.
+\newblock \bibinfo{title}{Why Use Neutrons?}
+\newblock \bibinfo{howpublished}{Commission on Neutron Scattering}.
+\newblock
+\urldef\tempurl%
+\url{https://www.iucr.org/who-we-are/commissions/commission-on-neutron-scattering/why-use-neutrons}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed 19 October 2026}.
+
+
+\bibitem[Issa et~al\mbox{.}(2017)]%
+        {Issa2017}
+\bibfield{author}{\bibinfo{person}{F. Issa}, \bibinfo{person}{A. Khaplanov},
+  \bibinfo{person}{R. Hall-Wilton}, \bibinfo{person}{I. Llamas},
+  \bibinfo{person}{M. Dalseth~Riktor}, \bibinfo{person}{S.~R. Brattheim}, {and}
+  \bibinfo{person}{H. Perrey}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Characterization of thermal neutron beam monitors}.
+\newblock \bibinfo{journal}{\emph{Physical Review Accelerators and Beams}}
+  \bibinfo{volume}{20} (\bibinfo{year}{2017}), \bibinfo{pages}{092801}.
+\newblock
+
+
+\bibitem[James(1980)]%
+        {James1980}
+\bibfield{author}{\bibinfo{person}{F. James}.} \bibinfo{year}{1980}\natexlab{}.
+\newblock \showarticletitle{Monte {Carlo} theory and practice}.
+\newblock \bibinfo{journal}{\emph{Reports on Progress in Physics}}
+  \bibinfo{volume}{43} (\bibinfo{year}{1980}), \bibinfo{pages}{1145--1189}.
+\newblock
+
+
+\bibitem[Khaplanov et~al\mbox{.}(2015)]%
+        {Khaplanov2016}
+\bibfield{author}{\bibinfo{person}{A. Khaplanov}, \bibinfo{person}{M.
+  Anastasopoulos}, \bibinfo{person}{P.~M. Bentley}, \bibinfo{person}{R.
+  Hall-Wilton}, \bibinfo{person}{K. Kanaki}, \bibinfo{person}{O. Kirstein},
+  \bibinfo{person}{E. Nilsson}, \bibinfo{person}{F. Piscitelli},
+  \bibinfo{person}{I. Stefanescu}, {and} \bibinfo{person}{I. Sutton}.}
+  \bibinfo{year}{2015}\natexlab{}.
+\newblock \showarticletitle{Neutron Beam Monitors for the European Spallation
+  Source}. In \bibinfo{booktitle}{\emph{2015 IEEE Nuclear Science Symposium and
+  Medical Imaging Conference (NSS/MIC)}}.
+\newblock
+\newblock
+\shownote{Conference contribution; published record available through Lund
+  University and Oak Ridge National Laboratory}.
+
+
+\bibitem[Kolanoski and Wermes(2020)]%
+        {KolanoskiWermes2020}
+\bibfield{author}{\bibinfo{person}{Hermann Kolanoski} {and}
+  \bibinfo{person}{Norbert Wermes}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Particle Detectors: Fundamentals and
+  Applications}}.
+\newblock \bibinfo{publisher}{Oxford University Press}.
+\newblock
+\href{https://doi.org/10.1093/oso/9780198858362.001.0001}{doi:\nolinkurl{10.1093/oso/9780198858362.001.0001}}
+
+
+\bibitem[Kolya(2017)]%
+        {Kolya2017}
+\bibfield{author}{\bibinfo{person}{S. Kolya}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Integration plan for detector readout}}.
+\newblock \bibinfo{type}{{BrightnESS} Deliverable} D4.1.
+  \bibinfo{institution}{European Spallation Source ERIC}.
+\newblock
+\href{https://doi.org/10.17199/brightness.d4.1}{doi:\nolinkurl{10.17199/brightness.d4.1}}
+
+
+\bibitem[Lupberger et~al\mbox{.}(2018)]%
+        {Lupberger2018}
+\bibfield{author}{\bibinfo{person}{M. Lupberger} {et~al\mbox{.}}}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Implementation of the {VMM} {ASIC} in the Scalable
+  Readout System}.
+\newblock \bibinfo{journal}{\emph{Nuclear Instruments and Methods in Physics
+  Research Section A}}  \bibinfo{volume}{903} (\bibinfo{year}{2018}),
+  \bibinfo{pages}{91--98}.
+\newblock
+\href{https://doi.org/10.1016/j.nima.2018.06.046}{doi:\nolinkurl{10.1016/j.nima.2018.06.046}}
+
+
+\bibitem[Martoiu et~al\mbox{.}(2013)]%
+        {Martoiu2013SRS}
+\bibfield{author}{\bibinfo{person}{S. Martoiu}, \bibinfo{person}{H. Muller},
+  \bibinfo{person}{A. Tarazona}, {and} \bibinfo{person}{J. Toledo}.}
+  \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Development of the scalable readout system for
+  micro-pattern gas detectors and other applications}.
+\newblock \bibinfo{journal}{\emph{Journal of Instrumentation}}
+  \bibinfo{volume}{8} (\bibinfo{year}{2013}), \bibinfo{pages}{C03015}.
+\newblock
+\href{https://doi.org/10.1088/1748-0221/8/03/C03015}{doi:\nolinkurl{10.1088/1748-0221/8/03/C03015}}
+
+
+\bibitem[Maulerov{\'a} et~al\mbox{.}(2022)]%
+        {Maulerova2022}
+\bibfield{author}{\bibinfo{person}{Vendula Maulerov{\'a}} {et~al\mbox{.}}}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{First evaluation of a novel ionisation chamber for
+  thermal neutron beam monitoring}.
+\newblock \bibinfo{journal}{\emph{EPJ Techniques and Instrumentation}}
+  \bibinfo{volume}{9} (\bibinfo{year}{2022}), \bibinfo{pages}{11}.
+\newblock
+\href{https://doi.org/10.1140/epjti/s40485-022-00086-x}{doi:\nolinkurl{10.1140/epjti/s40485-022-00086-x}}
+
+
+\bibitem[Metropolis and Ulam(1949)]%
+        {Metropolis1949}
+\bibfield{author}{\bibinfo{person}{N. Metropolis} {and} \bibinfo{person}{S.
+  Ulam}.} \bibinfo{year}{1949}\natexlab{}.
+\newblock \showarticletitle{The {Monte Carlo} method}.
+\newblock \bibinfo{journal}{\emph{J. Amer. Statist. Assoc.}}
+  \bibinfo{volume}{44}, \bibinfo{number}{247} (\bibinfo{year}{1949}),
+  \bibinfo{pages}{335--341}.
+\newblock
+
+
+\bibitem[{National Institute of Standards and Technology}(2017)]%
+        {NISTNeutronsUseful}
+\bibfield{author}{\bibinfo{person}{{National Institute of Standards and
+  Technology}}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \bibinfo{title}{How Neutrons Are Useful}.
+\newblock
+\urldef\tempurl%
+\url{https://www.nist.gov/ncnr/about-ncnr/how-neutrons-are-useful}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Updated 8 October 2026; accessed 19 October 2026}.
+
+
+\bibitem[Pfeiffer et~al\mbox{.}(2022)]%
+        {Pfeiffer2022}
+\bibfield{author}{\bibinfo{person}{D. Pfeiffer} {et~al\mbox{.}}}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Rate-capability of the {VMM3a} front-end in the
+  {RD51} Scalable Readout System}.
+\newblock \bibinfo{journal}{\emph{Nuclear Instruments and Methods in Physics
+  Research Section A}}  \bibinfo{volume}{1031} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{166548}.
+\newblock
+\href{https://doi.org/10.1016/j.nima.2022.166548}{doi:\nolinkurl{10.1016/j.nima.2022.166548}}
+
+
+\bibitem[Piscitelli et~al\mbox{.}(2024)]%
+        {Piscitelli2024}
+\bibfield{author}{\bibinfo{person}{F. Piscitelli}, \bibinfo{person}{F.
+  Ghazi~Moradi}, \bibinfo{person}{F.~S. Alves}, \bibinfo{person}{M.~J.
+  Christensen}, \bibinfo{person}{J. Hrivnak}, \bibinfo{person}{A. Johansson},
+  \bibinfo{person}{K. Fissum}, \bibinfo{person}{C.~C. Lai}, \bibinfo{person}{A.
+  Monera~Martinez}, \bibinfo{person}{D. Pfeiffer}, \bibinfo{person}{E. Shahu},
+  \bibinfo{person}{J. Stahn}, {and} \bibinfo{person}{P.~O. Svensson}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{Multi-Blade detector with {VMM3a-ASIC}-based readout:
+  installation and commissioning at the reflectometer {Amor} at {PSI}}.
+\newblock
+\showeprint[arxiv]{2402.08325}
+
+
+\bibitem[Ramo(1939)]%
+        {Ramo1939}
+\bibfield{author}{\bibinfo{person}{S. Ramo}.} \bibinfo{year}{1939}\natexlab{}.
+\newblock \showarticletitle{Currents Induced by Electron Motion}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the IRE}}
+  \bibinfo{volume}{27}, \bibinfo{number}{9} (\bibinfo{year}{1939}),
+  \bibinfo{pages}{584--585}.
+\newblock
+
+
+\bibitem[Sauli(2014)]%
+        {Sauli2014}
+\bibfield{author}{\bibinfo{person}{F. Sauli}.} \bibinfo{year}{2014}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Gaseous Radiation Detectors: Fundamentals
+  and Applications}}.
+\newblock \bibinfo{publisher}{Cambridge University Press}.
+\newblock
+
+
+\bibitem[Shockley(1938)]%
+        {Shockley1938}
+\bibfield{author}{\bibinfo{person}{W. Shockley}.}
+  \bibinfo{year}{1938}\natexlab{}.
+\newblock \showarticletitle{Currents to Conductors Induced by a Moving Point
+  Charge}.
+\newblock \bibinfo{journal}{\emph{Journal of Applied Physics}}
+  \bibinfo{volume}{9} (\bibinfo{year}{1938}), \bibinfo{pages}{635--636}.
+\newblock
+
+
+\bibitem[Stefanescu et~al\mbox{.}(2024)]%
+        {Stefanescu2024}
+\bibfield{author}{\bibinfo{person}{I. Stefanescu} {et~al\mbox{.}}}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{$^{10}$Boron-film-based gas detectors at ESS}}.
+\newblock \bibinfo{journal}{\emph{Journal of Neutron Research}}
+  (\bibinfo{year}{2024}).
+\newblock
+
+
+\bibitem[Trouw and Price(1999)]%
+        {TrouwPrice1999}
+\bibfield{author}{\bibinfo{person}{F.~R. Trouw} {and} \bibinfo{person}{D.~L.
+  Price}.} \bibinfo{year}{1999}\natexlab{}.
+\newblock \showarticletitle{Chemical Applications of Neutron Scattering}.
+\newblock \bibinfo{journal}{\emph{Annual Review of Physical Chemistry}}
+  \bibinfo{volume}{50} (\bibinfo{year}{1999}), \bibinfo{pages}{571--601}.
+\newblock
+\href{https://doi.org/10.1146/annurev.physchem.50.1.571}{doi:\nolinkurl{10.1146/annurev.physchem.50.1.571}}
+
+
+\bibitem[Yonamine et~al\mbox{.}(2016)]%
+        {Yonamine2016}
+\bibfield{author}{\bibinfo{person}{R. Yonamine}, \bibinfo{person}{T.
+  Maerschalk}, {and} \bibinfo{person}{G. De~Lentdecker}.}
+  \bibinfo{year}{2016}\natexlab{}.
+\newblock \showarticletitle{Study and optimization of the spatial resolution
+  for detectors with binary readout}.
+\newblock \bibinfo{journal}{\emph{Nucl. Instrum. Meth. A}}
+  \bibinfo{volume}{830} (\bibinfo{year}{2016}), \bibinfo{pages}{130--139}.
+\newblock
+\showeprint[arxiv]{1606.05773}
+
+
+\end{thebibliography}

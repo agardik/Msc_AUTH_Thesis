@@ -1,0 +1,19 @@
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {1.1}{\ignorespaces Selected design parameters of the ESS proton accelerator and neutron source \cite {ESSTechnology2026,ESS_TDR_2013}.}}{4}{table.caption.18}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Approximate dependence of the photon cross sections on the atomic number and the photon energy~\cite [Sec.~3.5.6]{KolanoskiWermes2020}. The first row is valid only in a limited region just above the K-edge.}}{14}{table.caption.58}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Operating regimes of a gaseous detector as a function of the gas gain $G$ (approximate values, after~\cite [Sec.~7.4.2]{KolanoskiWermes2020}).}}{21}{table.caption.79}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Measured efficiency and beam attenuation of thermal neutron monitors at 2.4~\r A, from~\cite {Issa2017}.}}{31}{table.caption.113}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Layers of the simulated beam monitor along the beam direction.}}{38}{table.caption.130}%
+\contentsline {table}{\numberline {6.2}{\ignorespaces Comparison of the simulation approaches for the electronics dose.}}{48}{table.caption.171}%
+\contentsline {table}{\numberline {6.3}{\ignorespaces Energy deposited by gamma rays in a $200\times 30\times 2$~mm$^3$ silicon stripe at the top of the electronics area, for $10^8$ primary neutrons.}}{49}{table.caption.173}%
+\contentsline {table}{\numberline {6.4}{\ignorespaces Number of secondary gamma rays that interact in the silicon of the electronics area, by the volume in which they were produced (stripe simulations). The last column is the statistical uncertainty $1/\sqrt {N}$.}}{51}{table.caption.180}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {7.1}{\ignorespaces Field scans with the neutron source. All scans used a gain of 1\,mV/fC, a peaking time of 100\,ns and a threshold of 250\,DAC. Duration is that of each capture. In the scans of $E_\mathrm {amp}$ the drift voltage $D$ was kept constant, so the drift field decreases as the mesh voltage is raised, and its range is given. In Run~33 the drift voltage was raised together with the mesh voltage. In Runs 18 and 28 the working point was in addition measured for 8.5\,h (at $E_\mathrm {amp}=50.8$ and 58.2\,kV/cm, respectively).}}{64}{table.caption.220}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces Slit measurements. The exposure is the total acquisition time of all captures of the configuration.}}{66}{table.caption.226}%
+\contentsline {table}{\numberline {7.3}{\ignorespaces Fitted widths of the slit profiles. $N_\mathrm {pk}$ is the number of fitted peaks. $\sigma _\mathrm {obs}$ is the mean fitted width, with the standard deviation over the peaks, and $\sigma _\mathrm {det}$ follows from $\sigma _\mathrm {obs}^2 = s^2/12+\sigma _\mathrm {det}^2$. For the two profiles with only two peaks (Runs~20 and~29, VMM1) the spread is the sample standard deviation of the two values.}}{68}{table.caption.231}%
+\addvspace {10\p@ }
