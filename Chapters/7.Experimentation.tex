@@ -1,4 +1,4 @@
-\chapter{$\mu$-RWELL Beam Monitor} \label{experimentationANDresults}
+\chapter{$\mu$-RWELL Beam Monitor Testing} \label{experimentationANDresults}
 % ============================================================================
 % Sections for  \chapter{$\mu$-RWELL Beam Monitor}  \label{experimentationANDresults}
 %   Section: The VMM3a Front-End Electronics
@@ -20,6 +20,15 @@
 \providecommand{\tbc}[1]{\textcolor{red}{[#1]}}
 
 % ----------------------------------------------------------------------------
+\section{Introduction}
+The previous chapter addressed the Micromegas Neutron Flux Monitor through Monte Carlo simulation. This chapter turns to the second monitor introduced in Chapter~\ref{methodology}, the $\mu$-RWELL one-dimensional position monitor, and to the experimental work carried out with a prototype of it. The work was performed during a summer placement at the European Spallation Source (ESS), at the Utgard detector laboratory in Lund and at the Source Test Facility (STF) of Lund University. 
+
+The chapter should accordingly be read as a commissioning and first-characterisation study of a prototype, and not as a complete set of performance results. A substantial part of the effort went into making the monitor operational. The prototype initially showed a constant leakage current between the mesh and ground, and sparks at the cathode. Locating the cause required systematic resistance measurements of the connections, verification of the grounding scheme and repeated disassembly of the monitor in a clean room, and it ended with the cleaning of the monitor. It also made clear how understanding the whole readout chain is important for understanding and interpreting the results of such a monitor. 
+
+Once the monitor was working, it was characterised in a series of basic measurements. Scans of the amplification and drift fields, in Ar/CO$_2$ and in He/CO$_2$, give a first estimate of the response of the monitor under different operational conditions. Measurements with a neutron-absorbing mask with narrow slits were used to check the spatial response of the channels. 
+
+The chapter is organised as follows. Section~\ref{sec:vmm3a} describes the VMM3a front-end ASIC and the hybrid that carries it, since its settings define the response of the system. Section~\ref{sec:setup} describes the readout chain and the experimental setup. Section~\ref{sec:troubleshooting} reports the problems encountered during commissioning, their diagnosis and the cleaning procedure that resolved them. Finally, Section~\ref{sec:stf} presents the measurements taken at STF, namely the voltage scans and the slit measurements.
+
 \section{The VMM3a Front-End Electronics}
 \label{sec:vmm3a}
 % ----------------------------------------------------------------------------
@@ -31,7 +40,7 @@ The signals of the $\mu$-RWELL beam monitor are processed by the VMM3a, a custom
 
 The chip is fabricated in the 130\,nm GlobalFoundries 8RF-DM process and contains roughly ten million transistors~\cite{DeGeronimo2022VMM3a}. It is used either wire-bonded or packaged in a 400-ball Ball Grid Array (BGA) with 1\,mm pitch and outline dimensions of $21\times21$\,mm$^2$~\cite{Iakovidis2022UserGuide}. Although it was designed for a specific experiment, its configurable polarity, gain, shaping time and tolerance to a wide range of input capacitances make it suitable for many other gaseous detectors~\cite{Iakovidis2020}. The VMM3a has been integrated into the RD51 Scalable Readout System (SRS)~\cite{Martoiu2013SRS,Lupberger2018,Pfeiffer2022} and is the front-end ASIC of the readout chain adopted at the European Spallation Source (ESS) for several neutron detectors, such as the Multi-Blade detector~\cite{Piscitelli2024}.
 
-\newpage
+% \newpage
 
 \subsection{Analogue front-end}
 \label{sec:vmm3a_frontend}
@@ -80,35 +89,12 @@ The charge amplifier is followed by a third-order semi-Gaussian shaper based on 
 \paragraph{Discriminator and threshold.}
 Each channel is self-triggered. The discriminator is based on a sub-hysteresis concept that allows signals down to the mV range to be detected. The threshold is set by a 10-bit digital-to-analogue converter (DAC) shared by all channels, complemented by a 5-bit trimming DAC per channel (32 steps of about 1\,mV) that equalises the response of the individual channels~\cite{DeGeronimo2022VMM3a,Iakovidis2020}. An optional neighbour logic forces the readout of the channels adjacent to a triggered one even if their signal is below the threshold, which preserves the charge sharing between neighbouring strips for the position reconstruction~\cite{DeGeronimo2022VMM3a}.
 
-\subsection{Mixed-signal section and digitisation}
-\label{sec:vmm3a_adc}
-
-When a channel fires, a peak detector measures and stores the peak amplitude of the pulse, while a time detector based on a time-to-amplitude converter (TAC) measures the timing relative to the bunch-crossing clock (CKBC) provided to the chip. The TAC ramp starts at the threshold crossing or at the peak of the pulse and stops on a clock edge, and its duration can be set to 60, 100, 350 or 650\,ns~\cite{DeGeronimo2022VMM3a}. In the continuous readout mode used here, three low-power current-mode ADCs digitise the stored values: a 10-bit ADC for the amplitude, an 8-bit ADC for the time and a 6-bit ADC giving a fast amplitude measurement~\cite{DeGeronimo2022VMM3a}. The ADCs follow a two-stage domino architecture~\cite{DeGeronimo2007SNS}: the 10-bit converter compares the input current with 1024 current sources grouped into 64 macro-cells, which first define the six most significant bits, and the 16 micro-cells within the selected macro-cell then define the four least significant bits. The minimum conversion dead time is about 250\,ns and can be extended up to about 480\,ns~\cite{DeGeronimo2022VMM3a}. The measured effective number of bits of the 10-bit amplitude ADC is about 8~\cite{Iakovidis2020}, so the amplitude is effectively resolved with fewer than 10 bits.
-
-\subsection{Readout modes}
-\label{sec:vmm3a_modes}
-
-The VMM3a supports three readout modes~\cite{DeGeronimo2022VMM3a}:
-\begin{itemize}
-  \item a \emph{two-phase analogue mode}, in which the peak and time values are held as voltages and read out by external ADCs after the acquisition phase;
-  \item a \emph{continuous mode}, with simultaneous read and write, in which the internal ADCs digitise every hit and the chip delivers 38 bits per hit (channel, time and charge) without dead time, up to a maximum rate of 4\,MHz per channel;
-  \item the \emph{L0 mode}, designed for the ATLAS readout, in which hits are buffered in a 64-deep latency FIFO and are selected by an external trigger.
-\end{itemize}
-In the SRS and in the ESS readout chain the VMM3a is operated in the continuous mode~\cite{Pfeiffer2022,Piscitelli2024}, which is also the mode used for the measurements presented in this thesis. The chip also provides fast serial outputs (address in real time and direct data outputs), which are not used in this work.
+When a channel fires, a peak detector measures and stores the peak amplitude of the pulse, while a time detector based on a time-to-amplitude converter (TAC) measures the timing relative to the bunch-crossing clock (CKBC) provided to the chip. The TAC ramp starts at the threshold crossing or at the peak of the pulse and stops on a clock edge, and its duration can be set to 60, 100, 350 or 650\,ns~\cite{DeGeronimo2022VMM3a}. In the continuous readout mode used here, three low-power current-mode ADCs digitise the stored values: a 10-bit ADC for the amplitude, an 8-bit ADC for the time and a 6-bit ADC giving a fast amplitude measurement~\cite{DeGeronimo2022VMM3a}. The ADCs follow a two-stage domino architecture~\cite{DeGeronimo2007SNS}: the 10-bit converter compares the input current with 1024 current sources grouped into 64 macro-cells, which first define the six most significant bits, and the 16 micro-cells within the selected macro-cell then define the four least significant bits. 
 
 \subsection{Calibration and monitoring features}
 \label{sec:vmm3a_monitor}
 
 Two features of the VMM3a are particularly useful for the commissioning of the setup. First, an internal pulser, driven by a 10-bit test-pulse DAC and connected to each channel through the test capacitor, injects a known charge into any selected channel; with the 10$\times$ amplitude option the injected charge range is enlarged~\cite{DeGeronimo2022VMM3a,UrwellManual}. This allows the whole chain, from the front-end to the DAQ, to be verified without the detector. Second, a Monitor Output (MO) can be configured to route a single internal analogue quantity (the global DACs, the temperature sensor, or, for a selected channel, the baseline, the threshold after trimming and the shaped pulse) to a pin that can be read with an ADC or observed on an oscilloscope~\cite{DeGeronimo2022VMM3a,Piscitelli2024}. Only one channel can be observed at a time on the analogue output~\cite{UrwellManual}.
-
-\subsection{Known limitations}
-\label{sec:vmm3a_issues}
-
-The VMM3a was designed for the ATLAS NSW and has a few residual issues that do not affect that application but have to be taken into account in other contexts~\cite{DeGeronimo2022VMM3a}:
-\begin{itemize}
-  \item the baseline holder is not stable unless the bipolar shaping option is enabled, which must therefore be used as a workaround;
-  \item the non-linearity of the amplitude ADCs reduces their effective resolution (ENOB of about 8 and 6.5 bits for the 10-bit and 8-bit ADCs, respectively) and reduces the dynamic range by about 10\% in the central channels;
-\end{itemize}
 
 \subsection{The VMM3a hybrid}
 \label{sec:vmm3a_hybrid}
@@ -124,7 +110,7 @@ In this work the ASICs are used mounted on the RD51 VMM hybrid, developed for th
 \subsection{Overview}
 \label{sec:setup_overview}
 
-The measurements were performed with the readout chain developed by ESS for the VMM3a-based detectors~\cite{Kolya2017,Piscitelli2024}, at two sites: the Utgard detector laboratory at ESS and the Source Test Facility (STF) at Lund University. The procedures described below follow the testing manual written for the $\mu$-RWELL setup written by myself~\cite{UrwellManual}. The signal path, shown in Figure~\ref{fig:readout_chain}, is the following. The charge generated by the ionisation in the drift volume of the $\mu$-RWELL is amplified in the well structure and induced on the readout strips through the resistive layer~\cite{Bencivenni2015}. The strips are connected to the VMM3a hybrid, which amplifies, shapes and digitises the signals of its 128 channels. The hybrid sends the hits through an HDMI cable to a front-end assister, here a Mini-Assister, which converts the electrical LVDS signals into an optical signal. The Mini-Assister is connected through optical fibres to ring~6 of a Readout Master Module (RMM), which concentrates the data of all the front-end rings and forwards them as UDP packets over a 100\,Gbit/s link to the DAQ server. The packets are finally recorded in \texttt{pcapng} files and analysed with the ESS analysis suite MBUTY.
+The measurements were performed with the readout chain developed by ESS for the VMM3a-based detectors~\cite{Kolya2017,Piscitelli2024}, at two sites: the Utgard detector laboratory at ESS and the Source Test Facility (STF) at Lund University. The signal path, shown in Figure~\ref{fig:readout_chain}, is the following. The charge generated by the ionisation in the drift volume of the $\mu$-RWELL is amplified in the well structure and induced on the readout strips through the resistive layer~\cite{Bencivenni2015}. The strips are connected to the VMM3a hybrid, which amplifies, shapes and digitises the signals of its 128 channels. The hybrid sends the hits through an HDMI cable to a front-end assister, here a Mini-Assister, which converts the electrical LVDS signals into an optical signal. The Mini-Assister is connected through optical fibres to ring~6 of a Readout Master Module (RMM), which concentrates the data of all the front-end rings and forwards them as UDP packets over a 100\,Gbit/s link to the DAQ server. The packets are finally recorded in \texttt{pcapng} files and analysed with the ESS analysis suite MBUTY.
 
 \begin{figure}[htbp]
   \centering
@@ -236,9 +222,9 @@ The detector under test is the $\mu$-RWELL beam monitor, with an active area of 
 \label{sec:troubleshooting}
 % ----------------------------------------------------------------------------
 
-Before the $\mu$-RWELL could be used with the readout chain described above, a problem with the detector itself had to be solved. This section describes the symptoms that were observed, how the cause was identified and why it produces these symptoms, and the cleaning procedure that finally restored a working detector.
+Before the $\mu$-RWELL could be used with the readout chain described above, a problem with the detector itself had to be solved. This section describes the problems that were observed, how the cause was identified and why it produces these symptoms, and the cleaning procedure that finally restored a working detector.
 
-\subsection{Observed symptoms}
+\subsection{Problems}
 \label{sec:ts_symptoms}
 
 In a $\mu$-RWELL the amplification structure is a copper-clad polyimide foil, patterned with a dense array of micro-wells, that is laminated on top of a Diamond-Like Carbon (DLC) resistive layer and the readout PCB~\cite{Bencivenni2015}. The high voltage is applied between the mesh, i.e.\ the perforated copper electrode on top of the foil, and the DLC layer, which is connected to ground. The field inside the wells is then strong enough to multiply the primary electrons. In a healthy detector the only current flowing in this region is the small current carried by the avalanches.
@@ -257,10 +243,10 @@ A permanent current between the mesh and ground is also what one would expect if
 
 The sparks were a separate problem. They occurred at the cathode and were caused by dust touching it, which produced discharges between the cathode and the casing of the detector, which is grounded. This is why the cathode was cleaned together with the board that carries the mesh and the strips.
 
-\subsection{How dust produces the leakage current and the sparks}
+\subsection{Dusty Monitor}
 \label{sec:ts_mechanism}
 
-In a clean detector the mesh and the DLC layer are separated, in every well, by the insulating polyimide foil and by the gas, so that no current can flow between them. A conductive particle that lodges in a well changes this. If it is long enough to span the depth of the well, it touches the mesh at the rim of the well and the DLC layer at its bottom (Figure~\ref{fig:dustwell}a), and thus connects the high-voltage electrode directly to the resistive layer. The leakage current then flows from the high-voltage supply through the mesh and the particle into the DLC, and from there laterally through the resistive layer to its ground connection.
+In a clean detector the mesh and the DLC layer are separated, in every well, by the insulating Kapton foil and by the gas, so that no current can flow between them. A conductive particle that lodges in a well changes this. If it is long enough to span the depth of the well, it touches the mesh at the rim of the well and the DLC layer at its bottom (Figure~\ref{fig:dustwell}a), and thus connects the high-voltage electrode directly to the resistive layer. The leakage current then flows from the high-voltage supply through the mesh and the particle into the DLC, and from there laterally through the resistive layer to its ground connection.
 
 {\emergencystretch=2em
 The equivalent circuit is a series connection of two resistances (Figure~\ref{fig:dustwell}b): the resistance $R_\mathrm{p}$ of the particle together with its two contacts, and the resistance $R_\mathrm{DLC}$ of the section of the DLC between the particle and the ground connection. A metallic particle has a negligible resistance compared with the resistive layer, $R_\mathrm{p}\ll R_\mathrm{DLC}$, so that\par}
@@ -361,7 +347,7 @@ The detector was disassembled in a clean room (Figure~\ref{fig:cleaning}\,a) to 
 \begin{enumerate}
   \item An ultrasonic cleaner was obtained. Before being brought into the clean room it was cleaned with a cleaning liquid and its outer shell was wiped.
   \item In the clean room the detector was opened and two parts were taken out: the drift cathode, a plate coated with B$_4$C, and the board that carries the readout strips and the mesh. The board was cleaned because of the leakage current and the cathode because of the sparks. The screws were cleaned together with them.
-  \item Both parts were immersed in distilled water in the ultrasonic bath (Figure~\ref{fig:cleaning}\,b). The vibration of the water produces cavitation at the surfaces, which detaches the particles, including those inside the wells, and carries them away. The cleaner was operated at 37\,kHz and at full power, with the bath heated to a set point of 40\,$^\circ$C (the display in Figure~\ref{fig:cleaning}\,c reads 36\,$^\circ$C at the moment of the photograph), for approximately \tbc{30}\,min.
+  \item Both parts were immersed in distilled water in the ultrasonic bath (Figure~\ref{fig:cleaning}\,b). The vibration of the water produces cavitation at the surfaces, which detaches the particles, including those inside the wells, and carries them away. The cleaner was operated at 37\,kHz and at full power, with the bath heated to a set point of 40\,$^\circ$C (the display in Figure~\ref{fig:cleaning}\,c reads 36\,$^\circ$C at the moment of the photograph), for approximately 30 min.
   \item The parts were dried in an oven at 50\,$^\circ$C for about a day and the detector was then reassembled.
 \end{enumerate}
 
@@ -386,7 +372,7 @@ The detector was disassembled in a clean room (Figure~\ref{fig:cleaning}\,a) to 
   \label{fig:cleaning}
 \end{figure}
 
-After reassembly, the leakage current and the sparks were no longer observed, which confirms that both problems were caused by dust, in the wells and on the cathode respectively. The detector could then be operated normally and thus the testing could commence.
+After reassembly, the leakage current and the sparks were no longer observed, which confirms that both problems were caused by dust, in the wells and on the cathode respectively. The detector could then be operated normally and thus the main testing could commence.
 
 
 % ============================================================================
@@ -428,14 +414,14 @@ After reassembly, the leakage current and the sparks were no longer observed, wh
 
 Before the monitor is exposed to the ESS beam, its response was characterised at the Source Test Facility (STF) with a neutron source. This section summarises the basic measurements: scans of the amplification and drift fields with Ar/CO$_2$ and with He/CO$_2$, and measurements with a narrow slit in front of the detector to get a first measure of the spatial response.
 
-\subsection{Facility and measurement configuration}
+\subsection{Facility}
 \label{sec:stf_config}
 
 The STF is a user facility in the Micro Beam Hall of the Department of Physics of Lund University. The measurements used an Am-Be neutron source placed inside a cylindrical moderator that thermalises the neutrons.
 
-The detector is the $\mu$-RWELL beam-monitor prototype read out by two VMM3a hybrids, VMM0 and VMM1, through the chain described in Section~\ref{sec:setup}. Thermal neutrons are captured in the $^{10}$B$_4$C layer on the cathode, and the products of the $^{10}$B(n,$\alpha$)$^7$Li reaction ionise the gas of the drift gap, as in other $\mu$-RWELL neutron detectors~\cite{Farinelli2023}. The primary electrons drift to the micro-wells, where they are multiplied~\cite{Bencivenni2015}. The drift gap is 1.7\,mm and the amplification gap is 65\,\textmu m. Two gas mixtures were used at atmospheric pressure, Ar/CO$_2$ and He/CO$_2$, both in the ratio 80/20.
+ The drift gap is 1.7\,mm and the amplification gap is 65\,\textmu m. Two gas mixtures were used at atmospheric pressure, Ar/CO$_2$ and He/CO$_2$, both in the ratio 80/20.
 
-The detector is operated with two voltages, the mesh voltage $M$ and the drift voltage $D$ applied to the cathode. Both are negative, and their absolute values are used below. The results are given as average electric fields, which are independent of the gap widths and allow a direct comparison of the two gases. The amplification field $E_\mathrm{amp}$ sets the gas gain and is the mesh voltage divided by the amplification gap, with the anode at ground,
+The detector is operated with two voltages, the mesh voltage $M$ and the drift voltage $D$ applied to the cathode. Both are negative, and their absolute values are used below. The results are given as average electric fields. The amplification field $E_\mathrm{amp}$ sets the gas gain and is the mesh voltage divided by the amplification gap, with the anode at ground,
 \begin{equation}
   E_\mathrm{amp} = \frac{|M|}{65\,\mu\mathrm{m}},
 \end{equation}
@@ -445,10 +431,10 @@ so that 6.5\,V correspond to 1\,kV/cm. The drift field $E_\mathrm{drift}$ is the
 \end{equation}
 with 170\,V corresponding to 1\,kV/cm. Unless stated otherwise, the VMM3a was operated with a gain of 1\,mV/fC, a peaking time of 100\,ns and a threshold of 250\,DAC counts, which was raised to 500\,DAC for most of the slit measurements. A few noisy channels were masked, typically channel~0 of VMM0 and channels 50 and 63 of VMM1.
 
-\subsection{Field scans}
+\subsection{Voltage scans}
 \label{sec:stf_scans}
 
-In the Townsend picture the gain of a gaseous amplification structure grows approximately exponentially with the electric field in the amplification gap~\cite{Sauli2014}. A small change of the field therefore changes the response noticeably, and the amplification scans use steps of 0.8--3.1\,kV/cm around the Ar/CO$_2$ working point and of 0.15--1.5\,kV/cm close to the He/CO$_2$ working point, while the wide He/CO$_2$ scan uses steps of 3.8--7.7\,kV/cm. The drift field determines how efficiently the primary electrons are collected into the wells. Table~\ref{tab:stf_scans} lists the scans discussed here.
+In the Townsend picture the gain of a gaseous amplification structure grows approximately exponentially with the electric field in the amplification gap~\cite{Sauli2014}. A small change of the field therefore changes the response noticeably. The drift field determines how efficiently the primary electrons are collected into the wells.
 
 \begin{table}[htbp]
   \centering
@@ -479,7 +465,7 @@ In the Townsend picture the gain of a gaseous amplification structure grows appr
   \label{fig:stf_overview}
 \end{figure}
 
-For each capture the pulse-height spectrum, the normalised counts, the average multiplicity and a relative gain were extracted. The counts are the number of events divided by the acquisition time, so they are a rate in counts per second, with the Poisson uncertainty $\sqrt{N}$. When several captures belong to the same point they are merged, and the acquisition times are added. The multiplicity is the number of channels with a hit in an event, averaged over all events, with the standard error of the mean as uncertainty. The pulse height of an event is the summed charge of its cluster, and the relative gain is the mean pulse height of the spectrum divided by that of the first point of the scan. With a fixed threshold, the multiplicity is sensitive to the gain because more of the channels sharing the charge exceed the threshold as the gain increases.
+For each capture the pulse-height spectrum, the normalised counts, the average multiplicity and a relative gain were extracted. The counts are the number of events divided by the acquisition time, so they are a rate in counts per second, with the Poisson uncertainty $\sqrt{N}$. When several captures belong to the same point they are merged, and the acquisition times are added. The average multiplicity is the number of channels activated at the same time in a single event, averaged over all events, with the standard error of the mean as uncertainty. The relative gain is here defined as the ratio of the mean pulse height of the spectrum with the gain of the reference point. With a fixed threshold, the multiplicity is sensitive to the gain because more of the channels sharing the charge exceed the threshold as the gain increases.
 
 \begin{figure}[htbp]
   \centering
@@ -529,7 +515,7 @@ For each capture the pulse-height spectrum, the normalised counts, the average m
 \subsection{Slit measurements}
 \label{sec:stf_slits}
 
-To verify the spatial response of the channels, a neutron shield with narrow slits was mounted in front of the detector, so that the thermal neutrons reach only narrow bands of strips. The shield was cut from a Mirrobor sheet\footnote{Mirrotron Ltd., Mirrobor radiation shielding, technical data sheet.} (\tbc{2 or 5\,mm} thick), a flexible boron-loaded sheet with a boron carbide content of at least 83\,\% by mass in an acrylate resin. With the $^{10}$B density quoted by the manufacturer ($1.2\times10^{22}$\,cm$^{-3}$) and the thermal capture cross section of $^{10}$B (3840\,b), the transmission of thermal neutrons through 2\,mm of the material is of the order of $10^{-4}$, so the sheet is effectively opaque everywhere except at the slits. The slits of one shield all have the same width, and the shield was placed in front of the part of the detector that is read out by VMM0 or by VMM1. Each slit appears as a separate peak in the profile of hits over the channels, which was compared with the known position and width of the slit (\tbc{nominal slit positions from the shield drawing}). The measurements were taken at the working points of Section~\ref{sec:stf_scans} with slit widths between 1 and 5\,mm (Table~\ref{tab:stf_slits}). Because only the neutrons passing the slits are detected, long exposures of several hours were needed to collect enough statistics.
+To get a rough measure of the spatial response of the channels, a neutron shield with narrow slits was mounted in front of the detector, so that the thermal neutrons reach only narrow bands of strips. The shield was cut from a Mirrobor sheet, a flexible boron-loaded sheet with a boron carbide content of at least 83\,\% by mass in an acrylate resin. With the $^{10}$B density quoted by the manufacturer ($1.2\times10^{22}$\,cm$^{-3}$) and the thermal capture cross section of $^{10}$B (3840\,b), the transmission of thermal neutrons through 2\,mm of the material is of the order of $10^{-4}$, so the sheet is effectively opaque everywhere except at the slits. The slits of one shield all have the same width, and the shield was placed in front of the part of the detector that is read out by VMM0 or by VMM1. Each slit appears as a separate peak in the profile of hits over the channels. The measurements were taken at the working points of Section~\ref{sec:stf_scans} with slit widths between 1 and 5\,mm (Table~\ref{tab:stf_slits}). Because only the neutrons passing the slits are detected, long exposures of several hours were needed to have enough statistics.
 
 \begin{table}[htbp]
   \centering
@@ -546,9 +532,8 @@ To verify the spatial response of the channels, a neutron shield with narrow sli
     17 & Ar/CO$_2$ & 2\,mm, VMM1 & 335/700 & 500 & 16 & \\
     19 & Ar/CO$_2$ & 5\,mm, VMM0 & 335/700 & 250 & 5 & \\
     20 & Ar/CO$_2$ & 4\,mm,\newline VMM0 + VMM1 & 335/700 & 500 & 13 & \\
-    21 & Ar/CO$_2$ & horizontal & 335/700 & 500 & 1.5/0.5 & top/bottom \\
     \addlinespace
-    29 & He/CO$_2$ & 2\,mm & 390/800 & 500 & 16 & side not\newline tagged \\
+    29 & He/CO$_2$ & 2\,mm & 390/800 & 500 & 16 & \\
     34 & He/CO$_2$ & 1\,mm (VMM0),\newline 2\,mm (VMM1) & 378/800 & 250, 500 & 44 & neighbour trigger off \\
     34 & He/CO$_2$ & 1\,mm (VMM0),\newline 2\,mm (VMM1) & 378/800 & 250 & 9 & neighbour trigger on \\
     \bottomrule
@@ -556,7 +541,7 @@ To verify the spatial response of the channels, a neutron shield with narrow sli
 \end{table}
 
 \paragraph{Analysis.}
-For each configuration all captures were summed. The position of an event is the centre of gravity of its cluster, and the positions of one VMM are histogrammed with one bin per channel. The channels outside the region read by that VMM are excluded from the fit (shaded areas in Figure~\ref{fig:stf_slits}). All peaks of a profile are fitted simultaneously by least squares with a sum of Gaussians on a common constant baseline $B$,
+The position of an event is the centre of gravity of its cluster. All peaks of a profile are fitted simultaneously by least squares with a sum of Gaussians on a common constant baseline $B$,
 \begin{equation}
   f(x) = B + \sum_{i=1}^{N} A_i \exp\!\left[-\frac{(x-\mu_i)^2}{2\sigma_i^2}\right],
 \end{equation}
@@ -567,10 +552,10 @@ The measured profile is not the slit itself but the slit folded with the respons
   \sigma_\mathrm{obs}^2 \simeq \frac{s^2}{12} + \sigma_\mathrm{det}^2 .
 \label{eq:stf_slit_width}
 \end{equation}
-The detector term contains the strip pitch $p$ and the point-spread function of the neutron conversion, which comes from the isotropic emission of the reaction products and their range in the gas, $\sigma_\mathrm{det}^2=\sigma_\mathrm{PSF}^2+p^2/12$, as studied in the simulations of Chapter~\tbc{simulation chapter}. The pitch alone contributes $p/\sqrt{12}=0.57$\,mm. Since the slit term is small for the narrow slits, their profiles give the most direct measurement of $\sigma_\mathrm{det}$.
+The detector term contains the strip pitch $p$ and the point-spread function of the neutron conversion, which comes from the isotropic emission of the reaction products and their range in the gas, $\sigma_\mathrm{det}^2=\sigma_\mathrm{PSF}^2+p^2/12$, as studied in the simulations of the previous  chapter. The pitch alone contributes $p/\sqrt{12}=0.57$\,mm.
 
 \paragraph{Results.}
-The fitted widths are listed in Table~\ref{tab:stf_slit_widths} and plotted against the slit width in Figure~\ref{fig:stf_sigma_vs_slit}, and the profiles of four configurations are shown in Figure~\ref{fig:stf_slits}. Each value is the mean over the peaks of the profile, and the uncertainty is their standard deviation, which is larger than the statistical uncertainty of a single fit.
+The fitted widths are listed in Table~\ref{tab:stf_slit_widths} and plotted against the slit width in Figure~\ref{fig:stf_sigma_vs_slit}, and the profiles of four configurations are shown in Figure~\ref{fig:stf_slits}. Each value is the mean over the peaks of the profile, and the uncertainty is their standard deviation.
 
 \begin{table}[htbp]
   \centering
@@ -606,11 +591,7 @@ The fitted widths are listed in Table~\ref{tab:stf_slit_widths} and plotted agai
   \label{fig:stf_sigma_vs_slit}
 \end{figure}
 
-The observed widths are $\sigma_\mathrm{obs}=2.0$--$3.8$\,mm (FWHM of 4.7--8.9\,mm, i.e.\ about 2.5 to 4.5 strip pitches), much larger than the slit and pitch terms. The slit term is at most 1.4\,mm, so the widths are dominated by the detector response, $\sigma_\mathrm{det}\approx2$--$3.7$\,mm, while the pitch contributes only 0.57\,mm. The narrowest slits give the best estimate of the response: $\sigma_\mathrm{det}\approx2.1$\,mm (FWHM $\approx5$\,mm) for the 1\,mm slit in He/CO$_2$, and $2.3$--$2.9$\,mm for the 2\,mm slit in both gases, with no visible difference between Ar/CO$_2$ and He/CO$_2$ at this precision. The simulated point-spread function of Chapter~\tbc{simulation chapter} is \tbc{$\sigma_\mathrm{PSF}$ from simulation}, which \tbc{accounts / does not account} for the measured $\sigma_\mathrm{det}$. A further contribution is expected from the geometry, because the source is extended and the slit has a finite depth, so that neutrons crossing the slit at an angle illuminate a band wider than $s$. This contribution was not corrected for (\tbc{slit depth and shield-to-detector distance}).
-
-The dependence on the slit width is weaker and less regular than Equation~\eqref{eq:stf_slit_width} predicts. The widths are not monotonic in $s$: the 3\,mm slit of Run~16 is broader than the 4 and 5\,mm slits of Runs~20 and~19. Run~16 combines captures at two thresholds, and its VMM1 data were taken before and after the replacement of the VMM1 hybrid, so it is not used for quantitative conclusions. For the VMM0 profiles of the 2, 4 and 5\,mm slits (Runs~17, 20 and~19), a straight line through $\sigma_\mathrm{obs}^2$ versus $s^2/12$ has a slope of about 3 instead of~1 and an intercept corresponding to $\sigma_\mathrm{det}\approx2.2$\,mm. With three widths, two thresholds (250 and 500\,DAC) and a peak-to-peak spread of 0.3--0.4\,mm this is only indicative, but it is consistent with an effective aperture that is wider than the nominal slit. Dedicated runs with the same threshold and several widths in one exposure, as in Run~34, would be needed to test the relation.
-
-The positions of the peaks are reproducible. In Runs~16, 17 and~19 the distances between neighbouring peaks of VMM0 are $40.2$, $28.2$ and $41.5$\,mm on average, each within $\pm1.5$\,mm between runs, while the absolute positions change by up to about 5\,mm from one mounting of the shield to the next (Run~20 deviates from their mean by up to 4\,mm). \tbc{state whether the spacings agree with the nominal slit positions}.
+The observed widths are $\sigma_\mathrm{obs}=2.0$--$3.8$\,mm (FWHM of 4.7--8.9\,mm, i.e.\ about 2.5 to 4.5 strip pitches), much larger than the slit and pitch terms. The slit term is at most 1.4\,mm, so the widths are dominated by the detector response, $\sigma_\mathrm{det}\approx2$--$3.7$\,mm, while the pitch contributes only 0.57\,mm. The narrowest slits give the best estimate of the response: $\sigma_\mathrm{det}\approx2.1$\,mm (FWHM $\approx5$\,mm) for the 1\,mm slit in He/CO$_2$, and $2.3$--$2.9$\,mm for the 2\,mm slit in both gases, with no visible difference between Ar/CO$_2$ and He/CO$_2$ at this precision. The simulated point-spread function of the previous chapter was on the order of 1.5 mm for 1.7 mm drift gap. A further contribution not accounted for is that of charge diffusion.
 
 \paragraph{Neighbour trigger.}
 In Run~34 the 1\,mm and the 2\,mm slit were measured in the same run, in front of VMM0 and VMM1, with the neighbour trigger of the VMM3a switched off and on. When enabled, this logic forces the readout of the first-order neighbours of a channel that triggered, even if they are below the threshold~\cite{DeGeronimo2022VMM3a}, so that the charge shared between neighbouring strips is recovered. The widths do not change significantly (Table~\ref{tab:stf_slit_widths}): the 1\,mm slit gives $\sigma_\mathrm{obs}=2.11\pm0.43$\,mm with the trigger off and $2.00\pm0.36$\,mm with it on, and the 2\,mm slit gives $2.60\pm0.35$\,mm and $2.66\pm0.59$\,mm. These differences of about 0.1\,mm are small compared with the spread between the peaks of one profile. The ratio of the peak height to the baseline is also unchanged (0.16--0.43 and 0.19--0.43). The comparison is limited by the different exposure (44\,h against 9\,h) and by the thresholds (250 and 500\,DAC with the trigger off, 250\,DAC with it on). Within this precision, the neighbour trigger does not improve the position resolution, which is consistent with a width that is set by the response of the detector and not by the loss of charge on the neighbouring strips.

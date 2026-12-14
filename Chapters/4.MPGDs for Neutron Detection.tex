@@ -7,33 +7,49 @@ Neutron scattering experiments measure how many neutrons reach the detector as a
 \section{The role of beam monitors at a spallation source}
 \label{sec:bm_role}
 
-ESS is a long-pulse spallation source. The proton accelerator delivers pulses of 2.86~ms length at a repetition rate of 14~Hz~\cite{Issa2017}, which strike a tungsten target and produce neutrons that are moderated and guided to the instruments. Most instruments are time-of-flight instruments: the neutron wavelength is not selected with a crystal but is deduced from the time $t$ a neutron needs to travel a flight path $L$ from the source to the detector,
+ESS is a long-pulse spallation source. The proton accelerator delivers pulses of 2.86~ms length at a repetition rate of 14~Hz~\cite{Issa2017}, which strike a tungsten target and produce neutrons that are moderated and guided to the instruments. Most instruments are time-of-flight instruments: the neutron wavelength is deduced from the time $t$ a neutron needs to travel a flight path $L$ from the source to the detector,
 \begin{equation}
   \lambda=\frac{h\,t}{m_nL},
   \label{eq:bm_tof}
 \end{equation}
 with $h$ the Planck constant and $m_n$ the neutron mass. A beam monitor therefore has to resolve the time structure of the pulse, not only count neutrons.
 
-Beam monitors serve several purposes along the beamline:
-\begin{itemize}
-  \item \emph{Normalisation.} The measured scattering is divided by the incident neutron flux, as a function of wavelength, to obtain the cross section. This requires a monitor before the sample (incident monitor).
-  \item \emph{Transmission.} A monitor behind the sample measures how much of the beam passes through, which gives the attenuation of the sample.
-  \item \emph{Verification of the beam.} Monitors confirm that the flux, the beam distribution and the pulse timing correspond to the instrument design~\cite{Issa2017}, and they are used during commissioning and for alignment.
-  \item \emph{Long-term stability.} Changes in the source or in the neutron optics become visible as changes in the monitor rate.
-\end{itemize}
+Beam monitors can serve several purposes along the beamline.
+% \begin{itemize}
+%   \item \emph{Normalisation.} The measured scattering is divided by the incident neutron flux, as a function of wavelength, to obtain the cross section. This requires a monitor before the sample (incident monitor).
+%   \item \emph{Transmission.} A monitor behind the sample measures how much of the beam passes through, which gives the attenuation of the sample.
+%   \item \emph{Verification of the beam.} Monitors confirm that the flux, the beam distribution and the pulse timing correspond to the instrument design~\cite{Issa2017}, and they are used during commissioning and for alignment.
+%   \item \emph{Long-term stability.} Changes in the source or in the neutron optics become visible as changes in the monitor rate.
+% \end{itemize}
+% Monitors that measure only the integrated rate are called \emph{flux monitors}, and those that also resolve the position of the neutrons in one or two dimensions are called \emph{position-sensitive monitors} or beam profile monitors.
+
+They can be used for normalization purposes. By placing a monitor in front of the sample (incident monitor), it is possible to measure the scattering cross section by the ratio of the measured scattering caused by the sample divided by the incident neutron flux, as a function of the wavelength. Besides this, a monitor can be placed behind the sample, in such a way as to measure the transmission i.e. how much of the neutron beam passes through without interacting , which can be used to determine the attenuation of the sample.
+
+Another main use for them is for beam diagnostics. These devices are designed to be used to monitor the characteristics of the neutron beam, such as the flux, the beam profile and pulse timing. It is thus an important way to verify that the beam line comforms to what the instrument specifications require~\cite{Issa2017}. Not only that, but they can also be used to determine the long term stability of the setup as changes in the source or in the neutron optics become visible in the monitor response.
+
 Monitors that measure only the integrated rate are called \emph{flux monitors}, and those that also resolve the position of the neutrons in one or two dimensions are called \emph{position-sensitive monitors} or beam profile monitors.
 
 \subsection*{Requirements}
 
-A beam monitor is a compromise between measuring and disturbing the beam. The main requirements are:
-\begin{itemize}
-  \item \emph{Low efficiency and low attenuation.} Only a small fraction of the beam is detected, and the monitor must not remove or scatter a significant part of the beam, since the experiment behind it depends on it. The detection efficiency is typically orders of magnitude lower than for the main detectors of an instrument.
-  \item \emph{Linearity and high rate capability.} The monitor rate must remain proportional to the beam intensity, also in the intense part of the pulse.
-  \item \emph{Timing resolution} sufficient for the wavelength resolution of the instrument (Eq.~\eqref{eq:bm_tof}).
-  \item \emph{Low sensitivity to gamma rays and other backgrounds}, which are present near a spallation source.
-  \item \emph{Stability and radiation hardness}, because the monitor stays in the beam for years.
-  \item \emph{Spatial uniformity} of the response, and for some applications position resolution.
-\end{itemize}
+% A beam monitor is a compromise between measuring and disturbing the beam. The main requirements are:
+% \begin{itemize}
+%   \item \emph{Low efficiency and low attenuation.} Only a small fraction of the beam is detected, and the monitor must not remove or scatter a significant part of the beam, since the experiment behind it depends on it. The detection efficiency is typically orders of magnitude lower than for the main detectors of an instrument.
+%   \item \emph{Linearity and high rate capability.} The monitor rate must remain proportional to the beam intensity, also in the intense part of the pulse.
+%   \item \emph{Timing resolution} sufficient for the wavelength resolution of the instrument (Eq.~\eqref{eq:bm_tof}).
+%   \item \emph{Low sensitivity to gamma rays and other backgrounds}, which are present near a spallation source.
+%   \item \emph{Stability and radiation hardness}, because the monitor stays in the beam for years.
+%   \item \emph{Spatial uniformity} of the response, and for some applications position resolution.
+% \end{itemize}
+
+It is important that a beam monitor leaves the main beam as undisturbed as possible, while at the same time measuring its properties as accurately as possible. This of course leads to necessary compromises.
+
+The main requirements of a beam monitor are as follows. Firstly, it is imperative that only a small fraction of the beam is attenuated, and thus it is preferred that beam monitors have low efficiency as to not absorb too much of the beam. In addition, the monitor must not remove or scatter a significant part of the beam, since the main experiment behind it depends on that beam. Thus they should be thin and light, with minimal material blocking the beam. The detection efficiency is typically orders of magnitude lower than for the main detectors of an instrument.
+
+In order for the monitor to fulfill its role as a diagnostic tool, it is also important for the monitor rate to remain proportional to the beam intensity, even in the most intense part of the pulse. High rate capability is thus usually preferred. Besides this, such monitors are often used for time of flight measurements, and thus the timing resolution must also be of a satisfactory level, sufficient for the necessary wavelength resolution that is required by the instrument. Position measurements by such monitors are also often required, for the determination of the beam spatial profile. Thus the spatial resolution is another important factor of such a beam monitor.
+
+The beam monitor also often times resides in a harsh environment. Thus it must be robust enough for it to resist the effects of the constant radiation that comes with being inside a beamline for years. They must also be able to distinguish the background from the beam signal and thus they must have low sensitivity to low energy gammas and other such external factors. 
+
+In practice there doesn't exist one beam monitor apparatus that can fulfill all these stringent requirements simultaneously to a satisfactory level. Thus usually a combination of beam monitors is used in a real beam line, to characterize the real beam.
 
 %==================================================================
 \section{Beam monitor technologies}
@@ -41,7 +57,7 @@ A beam monitor is a compromise between measuring and disturbing the beam. The ma
 
 Neutrons carry no charge and must be converted into charged particles through a nuclear reaction before they can be detected (Chapter~\ref{Ch:Matter} treats the interaction of the resulting charged particles with matter). The monitor technologies differ in the conversion reaction and in the way the charged particles are read out. A systematic comparison of commercially available and prototype thermal neutron monitors was made by Issa et al.~\cite{Issa2017}, who measured efficiency, attenuation and gamma sensitivity for each, and the following overview is based on it.
 
-\paragraph{$^3$He-filled chambers.} Thermal neutrons are captured in $^3$He through $^3$He(n,p)$^3$H, and the charged products are detected in a multi-wire proportional chamber (MWPC). A quencher gas such as CF$_4$ is added to limit the range of the particles. The pulse-height spectrum has a clear valley between the gamma and the neutron signals, which allows gamma discrimination. Variants with delay-line readout provide a two-dimensional position.
+\paragraph{$^3$He-filled chambers.} Thermal neutrons are captured in $^3$He through $^3$He(n,p)$^3$H, and the charged products are detected in a multi-wire proportional chamber (MWPC). A quencher gas such as CF$_4$ is added to limit the range of the particles. The pulse-height spectrum has a clear valley between the gamma and the neutron signals, which allows gamma discrimination. Variants with delay-line readout can provide two-dimensional position information.
 
 \paragraph{$^{14}$N-filled chambers.} The reaction $^{14}$N(n,p)$^{14}$C has a very small cross section, which makes such chambers useful when an extremely low efficiency is required, for example in a very intense beam.
 
@@ -51,26 +67,23 @@ Neutrons carry no charge and must be converted into charged particles through a 
 
 \paragraph{$^{10}$B-based gas detectors.} A thin layer of boron enriched in $^{10}$B on a substrate converts neutrons through $^{10}$B(n,$\alpha$)$^7$Li. One of the two charged products leaves the layer and ionises the gas of a micropattern or wire detector, where the charge is amplified and read out. Examples are Gas Electron Multipliers (GEM), Micromegas~\cite{Giomataris1996} and $\mu$RWELL detectors, and wire chambers with boron-coated cathodes. The converter layer is only a few micrometres thick and can be deposited on very thin substrates, so the attenuation is small, and the detectors have high rate capability and, with a segmented readout, position resolution. Such detectors are in use and in development at ESS~\cite{Stefanescu2024}, and boron carbide films have been developed for this purpose~\cite{Hoglund2012}.
 
-Table~\ref{tab:bm_compare} lists the efficiency and attenuation that Issa et al. measured for representative devices of each type at a wavelength of 2.4~\AA. The numbers describe these specific devices and should not be taken as properties of the technology in general. In particular, the beam attenuation of most monitors was dominated by the thickness of their windows and not by the converter.
+\subsection{Neutron conversion}
 
-\begin{table}[htbp]
-  \centering
-  \caption{Measured efficiency and beam attenuation of thermal neutron monitors at 2.4~\AA, from~\cite{Issa2017}.}
-  \label{tab:bm_compare}
-  \begin{tabular}{llcc}
-    \hline
-    Monitor type & Conversion & Efficiency (\%) & Attenuation (\%)\\
-    \hline
-    $^3$He MWPC            & $^3$He(n,p)$^3$H                 & 0.12 & 4.5\\
-    $^3$He MWPC            & $^3$He(n,p)$^3$H                 & 0.11 & 2.5\\
-    $^3$He 2D MWPC         & $^3$He(n,p)$^3$H                 & 0.015 & 7.3\\
-    $^{14}$N MWPC          & $^{14}$N(n,p)$^{14}$C            & 0.0021 & 4.4\\
-    GEM with $^{10}$B      & $^{10}$B(n,$\alpha$)$^7$Li       & 3 & 10.6\\
-    Scintillator           & $^6$Li(n,$\alpha$)$^3$H          & 0.052 & 0.49\\
-    Fission chamber        & $^{235}$U(n,f)                   & 0.01 & 3.87\\
-    \hline
-  \end{tabular}
-\end{table}
+Since this work deals with beam monitors utilizing Boron Carbide as their neutron converter, it is worth the time to delve a bit further into the details of the reaction.  A neutron that is captured in the converter undergoes the reaction,
+\begin{equation}
+\begin{aligned}
+{}^{10}\mathrm{B} + n
+&\rightarrow {}^{7}\mathrm{Li}^{*} + \alpha \\
+&\rightarrow {}^{7}\mathrm{Li} + \alpha
++ \gamma\,(0.478\,\mathrm{MeV}) + 2.31\,\mathrm{MeV}
+&&94\% \\
+{}^{10}\mathrm{B} + n
+&\rightarrow {}^{7}\mathrm{Li} + \alpha + 2.79\,\mathrm{MeV}
+&&6\%
+\end{aligned}
+\label{eq:nfm_bn}
+\end{equation}
+For the thermal neutrons considered here, with a characteristic kinetic energy of about 25.3~meV, the neutron energy is negligible compared with the $Q$-value of the reaction, so the products are emitted back to back. The $\alpha$ particle carries 1.47~MeV (or 1.78~MeV in the ground-state branch) and the $^7$Li ion 0.84~MeV (or 1.01~MeV). At most one of the two particles can therefore leave the converter towards the gas. Since the range of $\alpha$ particles in Boron Carbide is only about 2--3~$\mu$m, the energy of the emerging particle depends on the depth at which the reaction took place (Chapter~\ref{Ch:Matter}). The particle ionises the gas of the drift gap, the primary electrons drift to the micromesh and are amplified in the amplification region, and the motion of the avalanche charge induces signals on the segmented anode strips.
 
 %==================================================================
 \section{Choice of monitor for an instrument}
@@ -81,12 +94,111 @@ No monitor is optimal for every purpose, and the choice follows from the instrum
 The shortage of $^3$He and the high cost of the gas have been a strong motivation to develop alternatives based on solid converters. Boron-based detectors are the most important of these, since $^{10}$B has a large cross section for thermal and cold neutrons, a layer can be made thin enough to keep the attenuation low, and the technology is compatible with the micropattern gas detectors developed for high-energy physics. These detectors are the subject of this thesis.
 
 %==================================================================
-\section{Monitors studied in this thesis}
-\label{sec:bm_thesis}
+%==================================================================
+\section{Beam monitors studied in this thesis.}
+\label{sec:bm_mpgd}
 
-The work presented in this thesis concerns two boron-based micropattern monitors for ESS, which address the two basic tasks of Section~\ref{sec:bm_role}:
-\begin{itemize}
-  \item the \emph{Neutron Flux Monitor} (NFM), a Micromegas detector with a $^{10}$B$_4$C converter, which measures the neutron flux. It is studied through Monte Carlo simulation with Geant4 in Chapters~\ref{Ch:NFMResponse}--\ref{Ch:Spatial};
-  \item a \emph{$\mu$RWELL one-dimensional position monitor}, which measures the beam profile. It is studied through its commissioning and through tests at the Source Test Facility (STF) in Lund in Chapters~\ref{Ch:STF}--\ref{Ch:Commissioning}.
-\end{itemize}
-The detector principles behind both are explained in the chapter on gaseous detectors (Chapter~\ref{Ch:Gaseous}).
+Both monitors studied in this thesis are micro-pattern gaseous detectors (MPGDs). In both, a $^{10}$B$_4$C-coated cathode converts neutrons, and the $\alpha$ particle or $^7$Li ion that leaves the converter ionises the gas of a drift gap. The primary electrons drift towards an amplification structure, where the avalanche of Section~\ref{sec:gd_amp} takes place, and the signal is read out on strips. The two detectors differ only in the structure that provides the amplification.
+
+\subsection*{Micromegas}
+
+In a Micromegas~\cite{Giomataris1996}, a thin metallic micro-mesh divides the gas volume into two regions (Fig.~\ref{fig:bm_micromegas}). The first is the drift region, on the order of a few millimetres, with a low field of about 1\,kV/cm. The second is the amplification gap, only 50--128\,$\mu$m wide, between the mesh and the readout anode, held at a distance by insulating pillars. The mesh is set to a voltage such that the field in the amplification gap is of order 40--50\,kV/cm, about one and a half orders of magnitude higher than in the drift region.
+
+This field ratio determines transparency of the mesh to primary electrons, which pass through the mesh through its openings and are multiplied in the narrow gap. Because the gap is narrow and the field uniform, the gain follows $G=e^{\alpha d}$ with $d$ the gap width (Eq.~\ref{eq:gd_gain}). The same ratio makes the mesh opaque to most ions, since the ions of the avalanche are collected on the mesh within about 100\,ns. This is the reason for the high rate capability of the detector. The signal is induced on the anode strips (Section~\ref{sec:gd_signal}). A discharge in the gap short-circuits the mesh and the anode, so the detector sparks, and the gain is limited by that discharge probability.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[>=Stealth, scale=0.95]
+    % cathode with converter
+    \fill[gray!35] (0,4.0) rectangle (9,4.2);
+    \fill[black!80] (0,3.92) rectangle (9,4.0);
+    \node[anchor=west] at (9.2,4.3) {cathode};
+    \node[anchor=west] at (9.2,3.78) {\small $^{10}$B$_4$C converter};
+    % drift region
+    \draw[dashed,gray] (0,2.2) -- (9,2.2);
+    \node[anchor=west] at (9.2,3.1) {drift region (mm)};
+    % mesh
+    \draw[very thick] (0,2.2) -- (9,2.2);
+    \foreach \x in {0.4,1.0,...,8.6}{\fill[white] (\x,2.17) rectangle (\x+0.3,2.23);}
+    \node[anchor=west] at (9.2,2.2) {micro-mesh};
+    % amplification gap
+    \fill[orange!20] (0,1.5) rectangle (9,2.2);
+    \foreach \x in {1.5,4.5,7.5}{\fill[gray!60] (\x-0.1,1.3) rectangle (\x+0.1,2.17);}
+    \node[anchor=west] at (9.2,1.85) {amplification gap};
+    % anode strips
+    \foreach \x in {0.1,0.7,...,8.5}{\fill[orange!80!black] (\x,1.2) rectangle (\x+0.45,1.5);}
+    \node[anchor=west] at (9.2,0.95) {readout strips};
+    % neutron, alpha, electrons, avalanche
+    \draw[->,thick] (4.0,5.1) -- (4.0,4.25) node[pos=0.3,left] {n};
+    \draw[->,thick,red] (4.0,3.92) -- (5.1,3.0);
+    \node[red,anchor=west] at (4.9,3.6) {\small $\alpha$};
+    \foreach \p in {(4.3,3.62),(4.5,3.43),(4.7,3.25),(4.9,3.07)}{\fill[blue] \p circle (1.3pt);}
+    \draw[->,blue] (4.9,3.0) -- (4.9,2.3);
+    \draw[->,blue] (4.5,3.4) -- (4.5,2.3);
+    \fill[yellow!70!orange] (4.85,1.75) circle (0.22);
+    \draw[->,blue,thick] (4.85,2.15) -- (4.85,1.95);
+    \node[anchor=east] at (-0.2,3.0) {\small e$^-$ drift};
+    \draw[->] (-0.1,3.5) -- (-0.1,2.5);
+  \end{tikzpicture}
+  \caption{Principle of a Micromegas neutron monitor (not to scale). The $\alpha$ particle from the converter ionises the drift gap, the electrons pass through the micro-mesh and are multiplied in the narrow amplification gap, and the signal is induced on the readout strips.}
+  \label{fig:bm_micromegas}
+\end{figure}
+
+\newpage
+
+\subsection*{$\mu$RWELL}
+
+The micro-Resistive WELL ($\mu$RWELL)~\cite{Bencivenni2015} has a single amplification stage built into the readout board (Fig.~\ref{fig:bm_urwell}). The amplification structure, called the $\mu$RWELL PCB, is a kapton foil, about 50\,$\mu$m thick, that is clad with copper on the top. It is perforated with a dense array of conical micro-wells, a few tens of micrometres in diameter. The foil is laminated onto a resistive layer of Diamond-Like Carbon (DLC) that covers the readout strips, from which it is insulated.
+
+The high voltage is applied between the copper and the DLC layer, which is connected to ground through a resistive path. The field inside the wells is then strong enough to multiply the electrons that drift in from the drift gap, and the avalanche develops in the well. The signal is induced capacitively on the strips below the resistive layer. The resistive layer replaces the passive protection circuits of other MPGDs. When a discharge starts, the current that flows through the DLC lowers the local voltage across the well, which quenches the discharge. The detector is therefore more robust against sparks than a Micromegas, at the price of a lower rate capability, since the resistive layer takes time to recharge locally~\cite{Bencivenni2015}.
+
+It is a semi common notational and semantic abuse that the top copper layer electrode in the amplification region of a $\mu$RWELL is sometimes called a mesh, in analogy with the mesh of a Micromegas. Thus the voltage applied to it is called a mesh voltage despite the fact that the $\mu$RWELL strictly speaking doesn't have a mesh. Nevertheless this convention has been adopted in this work and thus from here on mesh voltage for the $\mu$RWELL refers to the voltages applied across the amplification region.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{tikzpicture}[>=Stealth, scale=0.95]
+    % cathode with converter
+    \fill[gray!35] (0,5.0) rectangle (9,5.2);
+    \fill[black!80] (0,4.92) rectangle (9,5.0);
+    \node[anchor=west] at (9.2,5.4) {cathode};
+    \node[anchor=west] at (9.2,4.8) {\small $^{10}$B$_4$C converter};
+    \node[anchor=west] at (9.2,3.9) {drift gap};
+    % layers of the uRWELL PCB
+    \fill[yellow!45] (0,1.2) rectangle (9,2.4);   % polyimide
+    \fill[orange!70] (0,2.4) rectangle (9,2.55);  % copper
+    \fill[black!45]  (0,1.0) rectangle (9,1.2);   % DLC
+    \fill[green!30!gray!40] (0,0.0) rectangle (9,0.8); % readout
+    \fill[white] (0,0.8) rectangle (9,1.0);       % insulator
+    \draw (0,0.8) -- (9,0.8);
+    \foreach \x in {0.2,1.2,...,8.2}{\fill[orange!80!black] (\x,0.5) rectangle (\x+0.8,0.8);}
+    % wells
+    \foreach \c in {1.5,4.5,7.5}{
+      \fill[blue!6] (\c-0.35,1.2) -- (\c+0.35,1.2) -- (\c+0.65,2.55) -- (\c-0.65,2.55) -- cycle;
+      \draw[thin] (\c-0.35,1.2) -- (\c-0.65,2.55);
+      \draw[thin] (\c+0.35,1.2) -- (\c+0.65,2.55);
+    }
+    % labels
+    \node[anchor=west] at (9.2,2.5) {Cu top electrode};
+    \node[anchor=west] at (9.2,1.8) {Kapton};
+    \node[anchor=west] at (9.2,1.1) {DLC resistive layer};
+    \node[anchor=west] at (9.2,0.4) {readout strips};
+    % HV and ground
+    \draw (-0.3,2.55) -- (0,2.55);
+    \node[circle,draw,fill=white,inner sep=1pt] at (-0.65,2.55) {\scriptsize HV};
+    \draw (9,1.1) -- (9.0,1.1);
+    % neutron, alpha, electrons, avalanche in middle well
+    \draw[->,thick] (3.0,6.1) -- (3.0,5.25) node[pos=0.3,left] {n};
+    \draw[->,thick,red] (3.0,4.92) -- (5,3.025);
+    \node[red,anchor=west] at (3.75,4.7) {\small $\alpha$};
+    \foreach \p in {(3.2,4.7),(3.4,4.5),(3.6,4.3),(3.8,4.12)}{\fill[blue] \p circle (1.3pt);}
+    \draw[->,blue] (3.9,4.0) -- (4.45,2.7);
+    \draw[->,blue] (3.45,4.45) -- (4.4,2.7);
+    \fill[yellow!70!orange] (4.5,1.85) circle (0.28);
+    \draw[->,blue,thick] (4.5,2.5) -- (4.5,2.15);
+    \node[anchor=east] at (-0.1,4.0) {\small e$^-$ drift};
+    \draw[->] (0.0,4.5) -- (0.0,3.3);
+  \end{tikzpicture}
+  \caption{Principle of a $\mu$RWELL neutron monitor (not to scale). The electrons enter a micro-well of the copper-clad polyimide foil, where the avalanche forms. The DLC resistive layer limits the discharge current, and the signal is induced capacitively on the readout strips below it.}
+  \label{fig:bm_urwell}
+\end{figure}
+

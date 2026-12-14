@@ -2,7 +2,7 @@
 %%% Do NOT edit. File created by BibTeX with style
 %%% ACM-Reference-Format-Journals [18-Jan-2012].
 
-\begin{thebibliography}{47}
+\begin{thebibliography}{46}
 
 %%% ====================================================================
 %%% NOTE TO THE USER: you can override these defaults by providing
@@ -278,24 +278,6 @@
 \tempurl}
 \newblock
 \shownote{Accessed 19 October 2026}.
-
-
-\bibitem[Farinelli et~al\mbox{.}(2023)]%
-        {Farinelli2023}
-\bibfield{author}{\bibinfo{person}{R. Farinelli}, \bibinfo{person}{I.
-  Balossino}, \bibinfo{person}{G. Bencivenni}, \bibinfo{person}{G. Cibinetto},
-  \bibinfo{person}{S. Fiore}, \bibinfo{person}{G. Felici}, \bibinfo{person}{I.
-  Garzia}, \bibinfo{person}{M. Gatta}, \bibinfo{person}{M. Giovannetti},
-  \bibinfo{person}{L. Lanza}, \bibinfo{person}{L. Lavezzi}, \bibinfo{person}{G.
-  Mezzadri}, \bibinfo{person}{G. Morello}, \bibinfo{person}{G. Papalino},
-  \bibinfo{person}{A. Pietropaolo}, \bibinfo{person}{M. {Poli Lener}}, {and}
-  \bibinfo{person}{M. Scodeggio}.} \bibinfo{year}{2023}\natexlab{}.
-\newblock \showarticletitle{{uRANIA}: $\mu$-{RWELL} and {sRPC} for neutron
-  detection}.
-\newblock \bibinfo{journal}{\emph{Journal of Instrumentation}}
-  \bibinfo{volume}{18}, \bibinfo{number}{05} (\bibinfo{year}{2023}),
-  \bibinfo{pages}{C05021}.
-\newblock
 
 
 \bibitem[{FreeCAD Project Association}(2023)]%

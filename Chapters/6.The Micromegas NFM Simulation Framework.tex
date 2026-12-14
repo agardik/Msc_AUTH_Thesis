@@ -5,10 +5,15 @@
 \providecommand{\TODO}[1]{\textbf{[TODO: #1]}}
 % needs: \usepackage{graphicx,caption,subcaption,amsmath}
 
-\chapter{Micromegas NFM Simulation Results}
+\chapter{NFM Simulation}
 \label{platform}
 
 %==================================================================
+\section{Introduction}
+This chapter presents the Monte Carlo study of the Neutron Flux Monitor (NFM), the Micromegas-based monitor with a $^{10}$B$_4$C converter that was introduced in Chapter~\ref{methodology}. The simulations were performed with Geant4, using the tools and the physics described in Chapter~\ref{Ch:Geant4}, and aim to support the design of the monitor before and alongside its construction. Three aspects are investigated. The first is the response of the detector to thermal neutrons, namely the capture efficiency of the converter and the energy that the reaction products deposit in the drift gap, as a function of the converter thickness and of the size of the gap. The second is the spatial resolution that can be reached with a strip readout, which is estimated as a function of the strip width, the gas mixture and the drift gap. The third is the radiation dose that the front-end electronics, mounted close to the converter, receive from the secondary radiation produced in the monitor, and the choice of their position in the region reserved for them.
+
+The chapter is organised as follows. Section~\ref{sec:nfm_model} describes the geometry of the simulated monitor and the neutron conversion process. Section~\ref{sec:nfm_response} presents the response of the detector. Section~\ref{sec:nfm_resolution} derives and evaluates the geometrical limit of the spatial resolution. Finally, Section~\ref{sec:nfm_dose} estimates the dose to the electronics, compares the simulation strategies used and identifies the particles and detector volumes that produce it. Throughout the chapter the simulation represents only part of the real detector: charge drift, diffusion, amplification and the response of the readout electronics are not modelled, so the results should be understood as geometrical and physical limits and not as predictions of the final performance.
+
 \section{Detector model}
 \label{sec:nfm_model}
 
@@ -34,7 +39,6 @@ The simulated monitor is a Micromegas-type detector~\cite{Giomataris1996} with a
     \hline
   \end{tabular}
 \end{table}
-\newpage
 
 \begin{figure}[htbp]
     \centering
@@ -43,23 +47,23 @@ The simulated monitor is a Micromegas-type detector~\cite{Giomataris1996} with a
     \label{fig:placeholder}
 \end{figure}
 
-\subsection{Neutron conversion}
+% \subsection{Neutron conversion}
 
-A neutron that is captured in the converter undergoes the \BnaLi\ reaction,
-\begin{equation}
-\begin{aligned}
-{}^{10}\mathrm{B} + n
-&\rightarrow {}^{7}\mathrm{Li}^{*} + \alpha \\
-&\rightarrow {}^{7}\mathrm{Li} + \alpha
-+ \gamma\,(0.478\,\mathrm{MeV}) + 2.31\,\mathrm{MeV}
-&&94\% \\
-{}^{10}\mathrm{B} + n
-&\rightarrow {}^{7}\mathrm{Li} + \alpha + 2.79\,\mathrm{MeV}
-&&6\%
-\end{aligned}
-\label{eq:nfm_bn}
-\end{equation}
-For the thermal neutrons considered here, with a characteristic kinetic energy of about 25.3~meV, the neutron energy is negligible compared with the $Q$-value of the reaction, so the products are emitted back to back. The $\alpha$ particle carries 1.47~MeV (or 1.78~MeV in the ground-state branch) and the $^7$Li ion 0.84~MeV (or 1.01~MeV). At most one of the two particles can therefore leave the converter towards the gas. Since the range of $\alpha$ particles in \BC\ is only about 2--3~$\mu$m, the energy of the emerging particle depends on the depth at which the reaction took place (Chapter~\ref{Ch:Matter}). The particle ionises the gas of the drift gap, the primary electrons drift to the micromesh and are amplified in the amplification region, and the motion of the avalanche charge induces signals on the segmented anode strips.
+% A neutron that is captured in the converter undergoes the \BnaLi\ reaction,
+% \begin{equation}
+% \begin{aligned}
+% {}^{10}\mathrm{B} + n
+% &\rightarrow {}^{7}\mathrm{Li}^{*} + \alpha \\
+% &\rightarrow {}^{7}\mathrm{Li} + \alpha
+% + \gamma\,(0.478\,\mathrm{MeV}) + 2.31\,\mathrm{MeV}
+% &&94\% \\
+% {}^{10}\mathrm{B} + n
+% &\rightarrow {}^{7}\mathrm{Li} + \alpha + 2.79\,\mathrm{MeV}
+% &&6\%
+% \end{aligned}
+% \label{eq:nfm_bn}
+% \end{equation}
+% For the thermal neutrons considered here, with a characteristic kinetic energy of about 25.3~meV, the neutron energy is negligible compared with the $Q$-value of the reaction, so the products are emitted back to back. The $\alpha$ particle carries 1.47~MeV (or 1.78~MeV in the ground-state branch) and the $^7$Li ion 0.84~MeV (or 1.01~MeV). At most one of the two particles can therefore leave the converter towards the gas. Since the range of $\alpha$ particles in \BC\ is only about 2--3~$\mu$m, the energy of the emerging particle depends on the depth at which the reaction took place (Chapter~\ref{Ch:Matter}). The particle ionises the gas of the drift gap, the primary electrons drift to the micromesh and are amplified in the amplification region, and the motion of the avalanche charge induces signals on the segmented anode strips.
 
 \section{Detector response}
 \label{sec:nfm_response}
@@ -141,7 +145,7 @@ In a strip readout the anode is divided into parallel strips with centres $x_i$ 
   x_\mathrm{mean}=\frac{\sum_i x_i E_i}{\sum_i E_i},
   \label{eq:nfm_centroid}
 \end{equation}
-where $x_i$ is the position of the centre of strip $i$ and $E_i$ is the signal on it. In this work $E_i$ is the energy deposited in the section of the gas volume that corresponds to strip $i$, which is used as a proxy for the charge, assuming that the number of primary electrons is proportional to the deposited energy. The centroid corresponds to a readout that measures the amplitude of the signal on every strip (analogue readout). For a binary readout, where each channel only records whether its signal exceeded a threshold, the position is instead taken as the mean of the positions of the fired strips~\cite{Yonamine2016}.
+where $x_i$ is the position of the centre of strip $i$ and $E_i$ is the signal on it. In this work $E_i$ is the energy deposited in the section of the gas volume that corresponds to strip $i$, which is used as a proxy for the charge, assuming that the number of primary electrons is proportional to the deposited energy. The centroid corresponds to a readout that measures the amplitude of the signal on every strip.~\cite{Yonamine2016}.
 
 \begin{figure}[htbp]
   \centering
@@ -206,7 +210,7 @@ with $x_\mathrm{true}$ measured from the centre of the nearest strip.
 \end{equation}
 which is the standard result~\cite{Blum2008}. In the language of Eq.~\eqref{eq:nfm_acc_prec} this is the accuracy term of single-strip clusters, with a vanishing precision term~\cite{Yonamine2016}.
 
-\paragraph{Point spread of the conversion products.} The two products of the $^{10}$B(n,$\alpha$)$^7$Li reaction are emitted back to back and isotropically, and at most one of them enters the gas (Section~\ref{sec:nfm_model}). The energy it deposits is distributed along a track and not at the point of conversion. For a product emitted at an angle $\theta$ to the normal of the converter that crosses the gap of thickness $d$, the lateral projection of the track is $d\tan\theta$, so the centroid of the deposited energy is displaced from the conversion point by an amount of the order of $(d/2)\tan\theta$. The azimuthal angle is isotropic, so the distribution of the displacement along $x$ is symmetric with zero mean: the effect appears as a variance and not as a bias. For a given angle the displacement grows in proportion to the gap, and products emitted at shallow angles, which have long lateral tracks limited only by their range, populate non-Gaussian tails of the distribution. The RMS is sensitive to these tails. This displacement is a property of the track geometry and is present even for an ideal readout with infinitely fine strips. It is described by a constant term $\sigma_\mathrm{PSF}$.
+\paragraph{Point spread of the conversion products.} The two products of the $^{10}$B(n,$\alpha$)$^7$Li reaction are emitted back to back and isotropically, and at most one of them enters the gas (Section~\ref{sec:nfm_model}). The energy it deposits is distributed along a track and not at the point of conversion. For a product emitted at an angle $\theta$ to the normal of the converter that crosses the gap of thickness $d$, the lateral projection of the track is $d\tan\theta$, so the centroid of the deposited energy is displaced from the conversion point by an amount of the order of $(d/2)\tan\theta$. The azimuthal angle is isotropic, so the distribution of the displacement along $x$ is symmetric with zero mean: the effect appears as a variance and not as a bias. For a given angle the displacement grows in proportion to the gap, and products emitted at shallow angles, which have long lateral tracks limited only by their range, populate non-Gaussian tails of the distribution. This displacement is a property of the track geometry and is present even for an ideal readout with infinitely fine strips. It is described by a constant term $\sigma_\mathrm{PSF}$.
 
 \paragraph{Combination.} Adding the two contributions in quadrature gives
 \begin{equation}
@@ -266,7 +270,7 @@ The charge transport is not simulated. The gas volume is divided along $x$ into 
 \subsection{Discussion}
 \label{sec:nfm_res_discussion}
 
-\paragraph{Design implications.} Three conclusions follow for the design of the monitor. First, according to Eq.~\eqref{eq:nfm_res}, there is little gain in choosing a pitch much below $\sqrt{12}\,\sigma_\mathrm{PSF}$, which saves readout channels. Second, the point-spread term favours a thin drift gap, but a thinner gap also reduces the energy that the $\alpha$ particles deposit in the gas (Section~\ref{sec:nfm_response}), and hence the signal above the detection threshold, so the gap is a compromise between resolution and signal. Third, since the resolution is not sensitive to the gas mixture, the gas can be selected according to other criteria, such as the energy deposited in the gap and the gain.
+\paragraph{Design implications.} Three conclusions follow for the design of the monitor. First, according to Eq.~\eqref{eq:nfm_res}, there is little gain in choosing a pitch much below $\sqrt{12}\,\sigma_\mathrm{PSF}$, which saves readout channels. Second, the point-spread term favours a thin drift gap, but a thinner gap also reduces the energy that the $\alpha$ particles deposit in the gas (Section~\ref{sec:nfm_response}), and hence the signal above the detection threshold, so the gap is a compromise between spatial resolution and energy resolution. Third, since the resolution is not sensitive to the gas mixture, the gas can be selected according to other criteria, such as the energy deposited in the gap and the gain.
 
 \paragraph{Limitations.} The values of Fig.~\ref{fig:nfm_resolution} are the geometrical contribution to the resolution, and several effects are missing:
 \begin{itemize}
@@ -328,7 +332,7 @@ The charge transport is not simulated. The gas volume is divided along $x$ into 
 \section{Radiation dose to the front-end electronics}
 \label{sec:nfm_dose}
 
-The front-end electronics of the monitor have to be mounted close to the detector, and therefore close to the neutron beam. They are exposed to the radiation that the neutron interactions produce in the monitor itself, mainly in the \BC\ converter. This section estimates that exposure with the Geant4 model of Section~\ref{sec:nfm_model}. The aim is twofold: to find the position, within the region reserved for the electronics, where the dose is lowest, and to find out which particles and which detector volumes produce the dose, so that mitigation can be targeted. The simulation yields the dose per primary neutron. Converting it into an absolute dose, and hence a lifetime, requires the neutron rate on the monitor, and this is discussed in Section~\ref{sec:nfm_dose_lifetime}.
+The front-end electronics of the monitor have to be mounted close to the detector, and therefore close to the neutron beam. They are exposed to the radiation that the neutron interactions produce in the monitor itself, mainly in the \BC\ converter. This section estimates that exposure with the Geant4 model of Section~\ref{sec:nfm_model}. The aim is twofold: to find the position, within the region reserved for the electronics, where the dose is lowest, and to find out which particles and which detector volumes produce the dose.
 
 %------------------------------------------------------------------
 %------------------------------------------------------------------
@@ -379,7 +383,7 @@ The dose in the electronics comes from a small fraction of the secondary particl
 
 The single slab is the cheapest, since a run of $10^9$ primaries takes about one day, but it can underestimate the dose. The rectangular segmentation removes the shielding of the slab, but with $10^8$ primaries per box the statistics are too low for a reliable horizontal profile. At the speed of the single-slab run, about $10^9$ primaries per day, reaching $10^9$ primaries in each of the 54 boxes would need $5\times10^{10}$ primaries, which is of the order of 50 days. The targeted study of the lower-left quarter used 15 boxes of $22.2\times20\times2$~mm$^3$ with $10^9$ primaries each, but it took two weeks. The stripe method gives complete coverage with $10^9$ primaries per stripe in four days in total, and it was therefore chosen for the final dose map.
 
-\paragraph{Track killing.} The recorded files can be reduced if the particle tracks are terminated at their first interaction in the silicon. To find out whether this changes the result, a test was made with one stripe of $200\times30\times2$~mm$^3$ at the top of the electronics area, which is the position closest to the interaction point, and $10^8$ primary neutrons. The energy deposited by gamma rays is compared in Table~\ref{tab:nfm_track}. Killing the tracks reduces the file size by about 40\,\% and gives a lower energy deposition by 7\,\%. The decrease is expected, because a photon that is stopped at its first interaction in the silicon cannot scatter a second time there. It does not reduce the simulation time, which is two hours in both cases. The benefit was therefore judged not to be significant, and full tracking was used instead.
+\paragraph{Track killing.} The size of the recorded files can be reduced if the particle tracks are terminated at their first interaction in the silicon. To find out whether this affects the results significantly, a test was made with one stripe of $200\times30\times2$~mm$^3$ at the top of the electronics area, which is the position closest to the interaction point, and $10^8$ primary neutrons. The energy deposited by gamma rays is compared in Table~\ref{tab:nfm_track}. Killing the tracks reduces the file size by about 40\,\% and gives a lower energy deposition by 7\,\%. The decrease is expected, because a photon that is stopped at its first interaction in the silicon cannot interact a second time there. It does not reduce the simulation time, which is two hours in both cases. The benefit was therefore judged not to be significant, and full tracking was used instead.
 
 \begin{table}[htbp]
   \centering
@@ -507,12 +511,3 @@ Gamma rays of this energy deposit their energy in silicon mainly through Compton
 %------------------------------------------------------------------
 
 %------------------------------------------------------------------
-\subsection{Limitations}
-\label{sec:nfm_dose_limits}
-
-\begin{itemize}
-  \item \emph{Electronics model.} The electronics are represented by silicon slabs, boxes and stripes. The simulation assumes continuous stripes, so gaps between the real components, which may change the local dose, are not modelled, and the materials of the components, such as the packages and the circuit board, are not included.
-  \item \emph{Statistics.} The statistical uncertainty is small for the large counts (0.6\% for the converter), but it reaches 3--5\% for the structural materials and the mesh, and is larger for the smallest contributions (Table~\ref{tab:nfm_gamma_counts}). The horizontal profile of the rectangular segmentation is limited by the $10^8$ primaries per box.
-  \item \emph{Other damage mechanisms.} Single event effects and displacement damage are not evaluated, and their estimate needs device-specific cross sections (Section~\ref{sec:nfm_dose_effects}).
-  \item \emph{Validation.} The results have not been compared with dosimeter measurements, which are a natural next step.
-\end{itemize}

@@ -17,7 +17,7 @@
 \chapter{Principles of Gaseous Detectors}
 \label{Ch:Gaseous}
 
-Gaseous detectors turn the ionisation that radiation leaves in a gas into an electrical signal. They are inexpensive, can cover large areas and place little material in a beam, which makes them natural candidates for beam monitoring. This chapter reviews the physics that the rest of the thesis relies on: how charge is created and lost in a gas, how it is multiplied, how the operating regimes are organised, how the gas is chosen, how positions are reconstructed and how detectors age. Unless stated otherwise, the presentation follows Chapter~7 of Kolanoski and Wermes~\cite{KolanoskiWermes2020}, and the relevant sections of the book are given in the citations.
+Gaseous detectors turn the ionisation that radiation leaves in a gas into an electrical signal. They are inexpensive, can cover large areas and place little material in a beam, which makes them natural candidates for beam monitoring. This chapter reviews the physics that the rest of the thesis relies on. Unless stated otherwise, the presentation follows Chapter~7 of Kolanoski and Wermes~\cite{KolanoskiWermes2020}, and the relevant sections of the book are given in the citations.
 
 %==================================================================
 \section{Detection principle and detector types}
@@ -102,22 +102,6 @@ In a uniform field, as between parallel plates, this reduces to $G=e^{\alpha d}$
   \label{fig:gd_avalanche}
 \end{figure}
 
-\subsection{Cylindrical geometry}
-
-The classical geometry for gas amplification is a thin anode wire of radius $a$ in a cylindrical cathode of radius $b$ (Fig.~\ref{fig:gd_countingtube}). For a voltage $V$ between the electrodes, the field falls as $1/r$,
-\begin{equation}
-  E(r)=\frac{V}{r\,\ln(b/a)},
-  \label{eq:gd_field}
-\end{equation}
-so the field is strong enough for multiplication only within a few wire radii, and all the gain develops very close to the wire~\cite[Sec.~7.2.2]{KolanoskiWermes2020}. If $\alpha$ is taken as proportional to the field, the gain in this geometry follows the Diethorn formula, which describes measurements well at higher voltages~\cite[Sec.~7.4.1]{KolanoskiWermes2020}. The same $1/r$ behaviour holds near any thin anode.
-
-\begin{figure}[htbp]
-  \centering
-  \includegraphics[width=1\linewidth]{Figures/gd_countingtube.png}
-  \caption{Principles of cylindrical geometry: a thin anode wire on the axis of a cylindrical cathode, with the geometrical parameters used to calculate the field. Adapted from~\cite{KolanoskiWermes2020}.}
-  \label{fig:gd_countingtube}
-\end{figure}
-
 %==================================================================
 \newpage
 \section{Operating regimes and discharges}
@@ -167,30 +151,6 @@ The gas determines the ionisation yield, the operating voltage, the drift proper
 \paragraph{Additives.} Small admixtures of other gases can be added for particular reasons. In the neon-based gas of the ALICE time projection chamber, nitrogen was added because it improves quenching and because nitrogen is a contaminant that is difficult to remove from gas systems anyway~\cite[Sec.~7.10.5.1]{KolanoskiWermes2020}. 
 
 %==================================================================
-\section{Position-sensitive gaseous detectors}
-\label{sec:gd_position}
-
-\subsection{Multiwire proportional chambers}
-
-In a multiwire proportional chamber (MWPC), many thin anode wires lie side by side between two cathode planes (Fig.~\ref{fig:gd_mwpc}). Each wire acts as an independent proportional counter~\cite[Sec.~7.8]{KolanoskiWermes2020}. If a single wire fires, the particle must have crossed within $\pm s/2$ of it, where $s$ is the wire pitch, so for a uniform distribution the resolution is
-\begin{equation}
-  \sigma=\frac{s}{\sqrt{12}}.
-  \label{eq:gd_pitch}
-\end{equation}
-For $s=2$\,mm this gives about 0.6\,mm. When several wires respond, the charge-weighted mean of their positions (the centroid) improves the resolution~\cite[Sec.~7.8.3.3]{KolanoskiWermes2020}. A second coordinate can be obtained from segmented cathodes (strips or pads), stereo layers or charge division. The strip readout simulated in Chapter~\ref{Ch:Spatial} follows the same principle, with strips taking the place of wires.
-
-\subsection{Contributions to the position resolution}
-
-Several effects limit the position resolution of gaseous detectors, and they are statistically independent, so they add in quadrature~\cite[Sec.~7.10.8]{KolanoskiWermes2020},
-\begin{equation}
-  \sigma^2=\sum_j\sigma_j^2 .
-  \label{eq:gd_quad}
-\end{equation}
-The main terms are the readout granularity (Eq.~\ref{eq:gd_pitch}), the diffusion of the charge cloud (Eq.~\ref{eq:gd_diff}), the statistics of the primary ionisation along the track, and the electronics (noise, time walk, digitisation). In the simplified model of Chapter~\ref{Ch:Spatial}, only the pitch term and a geometrical point-spread term appear. Drift, diffusion, amplification and electronics are not simulated, so the simulated resolution represents the geometrical limit rather than the performance of a real detector.
-
-\subsection{From wires to micro-pattern detectors}
-
-Wires set a lower limit on the size of a detector cell, and ion collection takes milliseconds, which limits the rate capability~\cite[Sec.~7.8]{KolanoskiWermes2020}. Micro-pattern gaseous detectors (MPGDs) replace the wires by micro-structured electrodes made with techniques borrowed from microelectronics. This allows much finer granularity and higher rates~\cite[Sec.~7.9]{KolanoskiWermes2020}. The first of them, the microstrip gas chamber, achieved resolutions of tens of micrometres, but suffered from surface charging and from discharges that destroyed electrodes (Sec.~7.9.1). The remedy was to separate the amplification from the drift region and to share the gain between stages. This idea is realised in the gas electron multiplier (GEM, Sec.~7.9.2) and in the Micromegas (Sec.~7.9.3, Fig.~\ref{fig:gd_micromegas}), where the amplification takes place in a narrow gap between a micro-mesh and the readout plane.
 
 \begin{figure}[htbp]
   \centering
@@ -204,9 +164,7 @@ Wires set a lower limit on the size of a detector cell, and ion collection takes
 \section{Signal formation}
 \label{sec:gd_signal}
 
-The signal of a gaseous detector is not produced when the charge arrives at an electrode, but while it moves. The theory is treated in detail in Chapter~5 of~\cite{KolanoskiWermes2020}, and the essentials are summarised here.
-
-\subsection{Weighting field and the Shockley--Ramo theorem}
+The signal of a gaseous detector is not produced when the charge arrives at an electrode, but rather as it moves. The theory is treated in detail in Chapter~5 of~\cite{KolanoskiWermes2020}, and the essentials are summarised here.
 
 A moving charge $q$ induces a signal on every electrode of the detector. Following the Shockley--Ramo theorem~\cite{Shockley1938,Ramo1939}, the signal on electrode $i$ is determined by the \emph{weighting field} $\vec E_{w,i}$ of that electrode,
 \begin{equation}
@@ -242,7 +200,7 @@ The signal shape has two very different time scales. In the example worked out i
 
 \subsection{Segmented electrodes}
 
-In a detector with a strip readout, each strip has its own weighting field, and the signal on a strip depends on how close the moving charge is to it~\cite[Sec.~5.5]{KolanoskiWermes2020}. The weighting potential of a strip is concentrated close to the strip, and for a strip width small compared to the detector thickness it falls steeply with distance from the readout plane (Fig.~\ref{fig:gd_wpot}). Charge that drifts towards a strip therefore induces a signal mainly during the last part of its path, when it is close to the strip. Neighbouring strips see a bipolar signal as the charge approaches and then passes, and for charge that ends on a different strip, the net induced charge on a neighbouring strip is zero~\cite[Sec.~5.5]{KolanoskiWermes2020}. The net signal is thus collected on the strip(s) under the avalanche, while the neighbouring strips share charge only through the lateral spread of the avalanche and through diffusion. This is the basis of the charge sharing used in the centroid method of Section~\ref{sec:gd_position}.
+In a detector with a strip readout, each strip has its own weighting field, and the signal on a strip depends on how close the moving charge is to it~\cite[Sec.~5.5]{KolanoskiWermes2020}. The weighting potential of a strip is concentrated close to the strip, and for a strip width small compared to the detector thickness it falls steeply with distance from the readout plane (Fig.~\ref{fig:gd_wpot}). Charge that drifts towards a strip therefore induces a signal mainly during the last part of its path, when it is close to the strip. Neighbouring strips see a bipolar signal as the charge approaches and then passes, and for charge that ends on a different strip, the net induced charge on a neighbouring strip is zero~\cite[Sec.~5.5]{KolanoskiWermes2020}. The net signal is thus collected on the strip(s) under the avalanche, while the neighbouring strips share charge only through the lateral spread of the avalanche and through diffusion.
 
 \begin{figure}[htbp]
   \centering
@@ -254,13 +212,5 @@ In a detector with a strip readout, each strip has its own weighting field, and 
 % Optional figures (book Figs. 5.12--5.14: weighting potentials of strips):
 % \bookfig{gd_wpot}{5.13}{0.7\linewidth}{Weighting potential of a strip electrode for different strip widths.}
 
-\subsection{From current to measured signal}
-
-The induced current is converted by a charge-sensitive preamplifier and a shaper. For short signals the measured charge is proportional to the energy deposited in the gas, so
-\begin{equation}
-  Q = e\,n_0\,G = e\,\frac{E}{w_i}\,G ,
-  \label{eq:gd_Qtot}
-\end{equation}
-which combines Eqs.~\eqref{eq:gd_n0} and~\eqref{eq:gd_gain}. The peaking time of the shaper sets the compromise between noise and rate capability. A short peaking time keeps the dead time low, while a longer one collects more of the signal and lowers the noise. This is the role of the peaking-time and gain settings of the VMM3a front-end scanned in Chapter~\ref{Ch:STF}. The number of strips that exceed the threshold for one event, the multiplicity, depends on the charge shared between strips, and therefore on the gain.
 
 %==================================================================

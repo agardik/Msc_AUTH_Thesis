@@ -420,9 +420,6 @@ INPUT ./Figures/gd_attachment.png
 INPUT ./Figures/gd_avalance.png
 INPUT ./Figures/gd_avalance.png
 INPUT ./Figures/gd_avalance.png
-INPUT ./Figures/gd_countingtube.png
-INPUT ./Figures/gd_countingtube.png
-INPUT ./Figures/gd_countingtube.png
 INPUT ./Figures/gd_regions.png
 INPUT ./Figures/gd_regions.png
 INPUT ./Figures/gd_regions.png
@@ -435,6 +432,12 @@ INPUT ./Figures/gd_wpot.png
 INPUT ./Chapters/4.MPGDs for Neutron Detection.tex
 INPUT ./Chapters/4.MPGDs for Neutron Detection.tex
 INPUT Chapters/4.MPGDs for Neutron Detection.tex
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmmi12.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmsy10.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmex10.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msam10.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/amsfonts/symbols/msbm10.tfm
+INPUT /usr/local/texlive/2026/texmf-dist/fonts/tfm/public/cm/cmr12.tfm
 INPUT ./Chapters/5.Monte Carlo Simulation and Geant4.tex
 INPUT ./Chapters/5.Monte Carlo Simulation and Geant4.tex
 INPUT Chapters/5.Monte Carlo Simulation and Geant4.tex

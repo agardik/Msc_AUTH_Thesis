@@ -21,45 +21,45 @@ Warning--empty address in KolanoskiWermes2020
 Warning--empty address in Sauli2014
 Warning--no number and no volume in Stefanescu2024
 Warning--page numbers missing in both pages and numpages fields in Stefanescu2024
-You've used 47 entries,
+You've used 46 entries,
             6273 wiz_defined-function locations,
-            1844 strings with 26209 characters,
-and the built_in function-call counts, 50205 in all, are:
-= -- 7240
-> -- 1567
+            1837 strings with 25832 characters,
+and the built_in function-call counts, 48360 in all, are:
+= -- 7007
+> -- 1424
 < -- 3
-+ -- 531
-- -- 610
-* -- 3322
-:= -- 4898
-add.period$ -- 244
-call.type$ -- 47
-change.case$ -- 315
-chr.to.int$ -- 43
-cite$ -- 56
-duplicate$ -- 4177
-empty$ -- 2932
-format.name$ -- 678
-if$ -- 12540
++ -- 479
+- -- 559
+* -- 3135
+:= -- 4674
+add.period$ -- 239
+call.type$ -- 46
+change.case$ -- 294
+chr.to.int$ -- 42
+cite$ -- 55
+duplicate$ -- 4076
+empty$ -- 2865
+format.name$ -- 623
+if$ -- 12106
 int.to.chr$ -- 6
 int.to.str$ -- 1
-missing$ -- 123
-newline$ -- 487
-num.names$ -- 325
-pop$ -- 1464
+missing$ -- 119
+newline$ -- 479
+num.names$ -- 318
+pop$ -- 1414
 preamble$ -- 1
-purify$ -- 674
+purify$ -- 645
 quote$ -- 0
-skip$ -- 1586
+skip$ -- 1546
 stack$ -- 0
-substring$ -- 3589
-swap$ -- 457
+substring$ -- 3513
+swap$ -- 441
 text.length$ -- 3
 text.prefix$ -- 0
 top$ -- 0
-type$ -- 949
+type$ -- 933
 warning$ -- 9
-while$ -- 344
+while$ -- 340
 width$ -- 0
-write$ -- 984
+write$ -- 965
 (There were 9 warnings)
