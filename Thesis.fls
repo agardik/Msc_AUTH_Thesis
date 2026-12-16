@@ -531,9 +531,6 @@ INPUT ./Figures/urwell_bath.jpg
 INPUT ./Figures/urwell_ultrasonic_panel.jpg
 INPUT ./Figures/urwell_ultrasonic_panel.jpg
 INPUT ./Figures/urwell_ultrasonic_panel.jpg
-INPUT ./Figures/stf_voltage_scan_overview.png
-INPUT ./Figures/stf_voltage_scan_overview.png
-INPUT ./Figures/stf_voltage_scan_overview.png
 INPUT ./Figures/Run_18_ArCO2_Ampl_Field_Scan_Average_Multiplicity.png
 INPUT ./Figures/Run_18_ArCO2_Ampl_Field_Scan_Average_Multiplicity.png
 INPUT ./Figures/Run_18_ArCO2_Ampl_Field_Scan_Average_Multiplicity.png

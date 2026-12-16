@@ -2,7 +2,7 @@
 \chapter{Monte Carlo Simulation and Geant4}
 \label{Ch:Geant4}
 
-The response of a detector to radiation is determined by a large number of random processes: where a particle interacts, which reaction takes place, how much energy is transferred and in which direction the secondary particles travel. For realistic geometries these processes cannot be treated analytically, and the standard tool is Monte Carlo simulation. This chapter introduces the Monte Carlo method and the Geant4 toolkit, which is used for the simulations in this thesis.
+The response of a detector to radiation is determined by a large number of random processes. For realistic geometries these processes cannot be treated analytically, and the standard tool is Monte Carlo simulation. This chapter introduces the Monte Carlo method and the Geant4 toolkit, which is used for the simulations in this thesis.
 
 %==================================================================
 \section{The Monte Carlo method}
@@ -17,7 +17,7 @@ The Monte Carlo method estimates a quantity by repeating a random experiment man
 \end{equation}
 where $\sigma_f$ is the standard deviation of $f$ over the interval and $\sigma_N$ the statistical uncertainty of the estimate. The uncertainty falls as $1/\sqrt N$, independently of the number of dimensions of the integral. This property makes the method the standard choice for high-dimensional problems, where grid-based numerical integration becomes impractical.
 
-The determination of a detection efficiency is such a problem. It is an integral over all possible final states of a reaction, weighted with the probability that a given final state is detected, and the integrand does not exist in analytic form~\cite[Sec.~3.7]{KolanoskiWermes2020}. In a Monte Carlo simulation, final states are generated at random, the particles are followed through the detector, and it is decided for each event whether it satisfies the detection criteria. The efficiency is estimated as the fraction $\hat\epsilon=k/N$ of $k$ accepted events out of $N$ generated ones. Since the number of accepted events follows a binomial distribution, the statistical uncertainty is
+The determination of a detection efficiency is another more relevant example of such a multi dimensional problem. It is an integral over all possible final states of a reaction, weighted with the probability that a given final state is detected, and the integrand does not exist in analytic form~\cite[Sec.~3.7]{KolanoskiWermes2020}. In a Monte Carlo simulation, final states are generated at random, the particles are followed through the detector, and it is decided for each event whether it satisfies the detection criteria. The efficiency is estimated as the fraction $\hat\epsilon=k/N$ of $k$ accepted events out of $N$ generated ones. Since the number of accepted events follows a binomial distribution, the statistical uncertainty is
 \begin{equation}
   \sigma_{\hat\epsilon}=\sqrt{\frac{\hat\epsilon\,(1-\hat\epsilon)}{N}} .
   \label{eq:mc_eff}
@@ -59,16 +59,115 @@ The simulation is steered by commands, which can be given interactively or in ma
 
 \subsection{Physics lists and models}
 
-The accuracy of a Geant4 simulation depends on the physics models that the physics list selects. The electromagnetic processes of Section~\ref{sec:mat_photons} and the energy loss processes of Chapter~\ref{Ch:Matter} are available in several implementations, which differ in precision and speed. Hadronic interactions are described by a combination of models that are valid in different energy ranges. For neutrons below about 20~MeV, physics lists with high-precision neutron models (the ``HP'' lists, for example QGSP\_BIC\_HP) use evaluated nuclear data libraries instead of theoretical models, which is important for the simulation of neutron capture and scattering. The treatment of the scattering of slow neutrons in bound materials depends on the version and physics list and has to be checked for the application. No single physics list is optimal for all problems, and the choice must be justified for the energy range and particles of the simulation.
+The accuracy of a Geant4 simulation depends on the physics models that the physics list selected. A physics list is assembled from \emph{physics constructors}, each of which registers the processes and models of one domain, for example electromagnetic physics, hadronic elastic scattering, hadronic inelastic interactions, ions or decays. Geant4 provides reference lists, such as FTFP\_BERT and QGSP\_BIC, and the constructors can also be combined, or replaced by modified versions, by the user.
+
+The electromagnetic processes of Section~\ref{sec:mat_photons} and the energy loss processes of Chapter~\ref{Ch:Matter} are available in several implementations, which differ in precision and speed. Hadronic interactions are described by a combination of models that are valid in different energy ranges. For neutrons below about 20~MeV, physics lists with high-precision neutron models (the ``HP'' lists, for example QGSP\_BIC\_HP) use evaluated nuclear data libraries (G4NDL) instead of theoretical models. Elastic scattering, radiative capture and the other reactions, such as (n,$\alpha$), are then sampled from tabulated cross sections, angular distributions and energy spectra of each isotope. This is essential for a boron-based detector, since the cross section of the $^{10}$B(n,$\alpha$)$^7$Li reaction at thermal energies is a property of the nucleus that cannot be predicted by a nuclear model. The data are tabulated per isotope, so the isotopic composition of a material, in particular the enrichment in $^{10}$B, has to be specified explicitly in the geometry.
+
+Slow neutrons scatter not only from free nuclei, but also from the atoms bound in a lattice or in a molecule. Below 4~eV Geant4 therefore offers an optional thermal scattering treatment, which uses tabulated scattering laws and exists only for a limited set of materials. The data are attached to a material through the \emph{names} of its elements, so a geometry must use the names that the library expects. If it does not, the thermal scattering data are not applied, and no warning is given. No single physics list is optimal for all problems, and the choice must be justified for the energy range and particles of the simulation.
 
 \subsection{Production cuts and step limits}
 
-Two settings control the compromise between accuracy and computing time. The \emph{production cut} is specified as a range in each material and is converted by Geant4 into an energy threshold for each particle type. Secondary particles whose range would be shorter than the cut are not produced, and the corresponding energy is deposited at the point of the interaction. The default value is typically 0.7~mm. A production cut therefore limits the number of secondaries and not the length of the step, and for a thin sensitive volume, such as a thin layer of gas, it can be too coarse and has to be reduced. A \emph{step limit} instead restricts the maximum length of a step in a given volume. This forces a particle to be tracked in short steps, so that its energy loss along a track is sampled finely inside thin volumes, at the cost of computing time. In Geant4 the step limit is set per volume through user limits and requires the step limiter process to be registered in the physics list.
+Two settings control the compromise between accuracy and computing time. The \emph{production cut} is specified as a range in each material and is converted by Geant4 into an energy threshold for each particle type. Secondary particles whose range would be shorter than the cut are not produced, and the corresponding energy is deposited at the point of the interaction. The default value is typically 0.7~mm. Range cuts exist only for photons, electrons, positrons and protons; heavier particles, such as $\alpha$ particles and ions, are not subject to a production threshold. A production cut therefore limits the number of secondaries and not the length of the step, and for a thin sensitive volume, such as a thin layer of gas, it can be too coarse and has to be reduced. A \emph{step limit} instead restricts the maximum length of a step in a given volume. This forces a particle to be tracked in short steps, so that its energy loss along a track is sampled finely inside thin volumes, at the cost of computing time. In Geant4 the step limit is set per volume through user limits and requires the step limiter process to be registered in the physics list. By default this process is registered only for charged particles, so the steps of neutrons and photons are not affected. In addition, the electromagnetic physics limits the length of the step of a charged particle in proportion to its range, through the \emph{step function} parameters, which should be small for slow ions with short ranges.
+
+%==================================================================
+\section{The Simulation}
+\label{sec:mc_app}
+
+The simulations of Chapter~\ref{platform} were performed with a dedicated Geant4 application. It is derived from the extended hadronic example \texttt{NeutronSource} of the Geant4 distribution, which illustrates the cooperation of nuclear reactions and radioactive decay, and was adapted to the geometry and the scoring needs of a $^{10}$B$_4$C-based gaseous neutron monitor. It was built against Geant4 11.3.2. This section describes the geometry, the primary particles, the physics list, the cuts and step limits, and the output of the application, so that the results of the following chapters can be reproduced and their limitations assessed.
+
+\subsection{Structure and execution}
+
+The application follows the organisation of Section~\ref{sec:mc_geant4}. The class \texttt{Detector\allowbreak Construction} reads the geometry and defines the materials, the step limits and the sensitive detectors, \texttt{PhysicsList} assembles the physics constructors, and \texttt{Primary\allowbreak Generator\allowbreak Action} generates the primary neutrons. The user actions \texttt{RunAction}, \texttt{EventAction}, \texttt{TrackingAction} and \texttt{SteppingAction} extract the information from the simulation, and \texttt{HistoManager} defines the histograms and the ntuples that are written to ROOT files~\cite{Brun1997}.
+
+The program runs in multithreaded mode. The events are distributed among the threads and the ntuples of the threads are merged into a single file at the end of the run. The random number engine is the Ranecu generator of CLHEP, which is seeded with the start time of the run, so that independent runs produce independent samples. The simulation is steered by macro files, which select the geometry file, define the source, set the name of the output file and start the run with the number of primary neutrons. Series of simulations, such as a scan of the position of the electronics, are produced by shell scripts that write one macro file for each geometry file of the series, and the geometry files of the electronics scan are generated by a Python script.
+
+\subsection{Geometry and materials}
+
+The monitor was drawn in FreeCAD, exported to GDML and read at run time by the GDML parser of Geant4. The monitor is placed in a world volume of air with a size of $2\times2\times2$~m$^3$. The converter is a layer of $^{10}$B$_4$C with a thickness of 1~$\mu$m on an aluminium substrate, and the micromesh is a continuous stainless steel foil with a thickness of 40~$\mu$m. The mechanical structure of the monitor is provided by AlMg$_3$ parts and the readout boards by FR4. In the geometry files for the dose studies of Chapter~\ref{platform}, the region of the front-end electronics is represented by stripes of silicon with a thickness of 2~mm, in a separate volume (\texttt{LV\_Electronics}), in which the energy deposition is scored. The position of the stripes is varied between the geometry files of the series.
+
+The materials are defined in the GDML files, and their main properties are listed in Table~\ref{tab:mc_materials1}. The converter is boron carbide with a density of 2.52~g/cm$^3$, in which the boron consists of 50\,\% $^{10}$B and 50\,\% $^{11}$B. The drift gas is a mixture of helium or argon with CO$_2$.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Materials of the simulated monitor, as defined in the GDML geometry files. The fractions of the gas mixtures are the values that are entered in the files.}
+  \label{tab:mc_materials1}
+  \begin{tabular}{lcl}
+    \toprule
+    Material & Density (g/cm$^3$) & Composition\\
+    \midrule
+    $^{10}$B$_4$C (converter)   & 2.52     & B$_4$C, boron 50\,\% $^{10}$B and 50\,\% $^{11}$B\\
+    AlMg$_3$ (structure)        & 2.66     & 97\,\% Al, 3\,\% Mg\\
+    Stainless steel (mesh)      & 8.0      & Fe, Cr, Ni\\
+    FR4 (readout boards)        & 1.85     & Si, O, C, H, Br\\
+    HeCO$_2$ 80:20              & 0.000512 & 80\,\% He, 20\,\% CO$_2$\\
+    ArCO$_2$ 70:30              & 0.001815 & 70\,\% Ar, 30\,\% CO$_2$\\
+    Silicon (electronics)       & 2.33     & Si\\
+    Air (world)                 & 0.0012   & N, O, Ar, C\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+% CHECK (GDML): the fractions of HeCO2_80_20 and ArCO2_70_30 are written as <fraction n="0.8"/"0.2"/...>,
+% which Geant4 reads as MASS fractions. The densities 0.512 and 1.815 mg/cm3 correspond to 80:20 and 70:30
+% by VOLUME. For ArCO2 the two agree to <1 %, for HeCO2 they do not (80 % He by mass is ~98 % He by volume).
+
+\subsection{Primary particles}
+
+The primary neutrons are generated with the General Particle Source of Geant4. The source is customizable in the simulation, whose size, position and direction are set in the macro file. Two energy distributions were used: monoenergetic neutrons of 25~meV, which represent thermal neutrons, and neutrons whose energy is distributed uniformly between 5~meV and 10~eV, which are used to study the dependence of the efficiency on the neutron energy. The source is placed in front of the simulated detector.
+
+\subsection{Physics list}
+
+The physics list of the application is assembled from the physics constructors of Table~\ref{tab:mc_physics}, in the modular way described in Section~\ref{sec:mc_geant4}. This gives customization capabilities over the neutron physics and the energy loss of ions, which are important elements for the simulation. The list is based on QGSP\_BIC\_HP, with use of the high-precision neutron models for energies below 20~MeV.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Physics constructors of the simulation application. ``Local'' marks a constructor of the application that is derived from the corresponding Geant4 constructor.}
+  \label{tab:mc_physics}
+  \small
+  \begin{tabular}{>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{6.2cm}}
+    \toprule
+    Domain & Physics Constructor & Models and processes\\
+    \midrule
+    Hadron elastic    & \textt{HadronElasticPhysicsHP} (local)
+                      & Neutrons below 20~MeV: elastic scattering from evaluated HP data; the standard elastic model of Geant4 above 19.5~MeV.\\\\[2pt]
+    Hadron inelastic  & \textt{G4Hadron\allowbreak Physics\allowbreak QGSP\_\allowbreak BIC\_\allowbreak HP}
+                      & Neutrons below 20~MeV: capture and all inelastic channels, including (n,$\alpha$), from evaluated HP data.\\\\[2pt]
+    Ions              & \textt{G4IonElasticPhysics}, \textt{G4IonPhysicsXS}
+                      & Elastic and inelastic hadronic interactions of ions, such as $\alpha$ particles and $^7$Li.\\\\[2pt]
+    Photonuclear      & \textt{GammaNuclearPhysics} (local)
+                      & Photonuclear reactions: low-energy model up to 200~MeV, Bertini cascade up to 10~GeV.\\\\[2pt]
+    Electromagnetic   & \textt{ElectromagneticPhysics} (local)
+                      & Standard Geant4 library \textt{G4EmStandardPhysics}.\\\\[2pt]
+    Decay             & \textt{G4DecayPhysics}, \textt{Radioactive\allowbreak DecayPhysics} (local)
+                      & Decay of unstable particles and radioactive decay of ions, including isomers. Atomic relaxation (fluorescence and Auger emission) is switched off.\\\\[2pt]
+    Step limiting     & \textt{G4StepLimiterPhysics}
+                      & Step limit for charged particles (Section~\ref{sec:mc_cuts_app}).\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+ The neutron physics is decisive for the monitor simulation, because the conversion in the $^{10}$B$_4$C layer is a neutron reaction. Below 20~MeV, elastic scattering, radiative capture and the inelastic channels, including (n,$\alpha$) on $^{10}$B, are sampled from the evaluated data of G4NDL. The radiative capture model of the Geant4 hadronic physics is restricted to energies above 19.9~MeV, so that capture below this energy is described only by the high-precision data and not by two overlapping models. The final state of a reaction is used as it is given in the evaluated data, without an adjustment that enforces the conservation of energy and momentum in each event. The photons that are emitted after a reaction, such as the 478~keV gamma ray from the excited state of $^7$Li, are sampled from the photon evaporation database. The Doppler broadening of the cross sections is taken into account, and the production of fission fragments is not needed.
+
+The reaction products of the neutron conversion, an $\alpha$ particle of 1.47~MeV and a $^7$Li ion of 0.84~MeV in the principle branch of the reaction, deposit their energy by ionisation, so the energy loss model of slow ions is the second critical ingredient of the simulation. The maximum  simulation step function of the electromagnetic physics is set to small values for hadrons and ions: a maximum fractional energy loss per step of 10\,\% and a final range of 10~$\mu$m for muons, hadrons and light ions, and of 1~$\mu$m for generic ions. For electrons and positrons the values are 20\,\% and 100~$\mu$m.
+
+ Radioactive decay is included in the list, so that the products of neutron activation, for example $^{28}$Al from neutron capture on $^{27}$Al, are simulated correctly.
+
+\subsection{Production cuts and step limits in the application}
+\label{sec:mc_cuts_app}
+
+The production cuts are set in the physics list to 10~km for photons, electrons and positrons, and to 0~mm for protons. These values are taken from the Geant4 example on which the application is based. A range cut of 10~km is far above the dimensions of the setup, and it effectively switches off the production of delta electrons by ionisation and of photons by bremsstrahlung in all materials: the energy that would be transferred to them is deposited in the continuous energy loss of the parent particle. Electrons from the photoelectric effect, Compton scattering and pair production are not subject to this cut and are tracked normally, as are the products of radioactive decay. A cut of 0~mm for protons means that all recoil protons are produced, for example in the hydrogen of the FR4 boards.
+
+The step limits are set in \texttt{DetectorConstruction}, after the GDML file has been read, through user limits of the logical volumes. A maximum step of 1~$\mu$m is applied in the converter volume (\texttt{LV\_B4C}), and a maximum step of 0.1~mm in the volume of the drift gas (\texttt{LV\_GasVol\_Box}). The limit in the converter is equal to the thickness of the layer and shorter than the range of the $\alpha$ particle in boron carbide, which is about 2--3~$\mu$m, so that the energy loss of the reaction products inside the converter, and therefore the energy with which they emerge, is sampled in several steps. The limit in the gas is much smaller than the range of the reaction products in the gas, so that the energy deposition along the track is resolved. This is needed for the estimate of the spatial resolution of Chapter~\ref{platform}, which uses the position of the energy deposits. The limits take effect through the step limiter process, which is registered in the physics list and applies to charged particles.
 
 %==================================================================
 \section{Validity and limitations}
 \label{sec:mc_limits}
 
-The results of a simulation are only as good as its inputs. The statistical uncertainty can be reduced by simulating more events (Eqs.~\eqref{eq:mc_integral} and~\eqref{eq:mc_eff}), but systematic uncertainties remain, which come from the geometry and material description, the cross sections and models of the physics list, and the choice of cuts and step limits. They are not reduced by more statistics. A simulation should therefore be checked against measurements or against known analytic results, and the sensitivity of the result to the physics list, the cuts and the step limits should be studied. The simulation also reports the energy that is deposited in a volume, and not the signal of the real detector. Gas amplification, charge collection and the response of the readout electronics are not part of this energy deposition and must be added by a separate model if the signal is needed.
+The results of a simulation are only as good as its inputs. The statistical uncertainty can be reduced by simulating more events (Eqs.~\eqref{eq:mc_integral} and~\eqref{eq:mc_eff}), but systematic uncertainties remain, which come from the geometry and material description, the cross sections and models of the physics list, and the choice of cuts and step limits. They are not reduced by more statistics. For the application of Section~\ref{sec:mc_app}, the following contributions have to be kept in mind:
+\begin{itemize}
+  \item \emph{Neutron data.} The conversion efficiency is determined by the $^{10}$B(n,$\alpha$)$^7$Li cross section of the evaluated library and by the number of $^{10}$B atoms in the converter. The simulated boron has 50\,\% of $^{10}$B, and the capture probability in the thin layer is proportional to this fraction. The result must be scaled, or the simulation repeated, for the enrichment of an arbitrary converter.
+  \item \emph{Micromesh.} The micromesh is modeled as a continuous foil of stainless steel, and not as a woven mesh, so the transparency of the mesh and the shadowing of the gap by the wires are not represented in this simulation.
+  \item \emph{Cuts and atomic relaxation.} Delta electrons are not produced, and fluorescence and Auger emission are not simulated. The energy of the delta electrons is deposited at the position of the ion track, so the lateral spread of the deposited energy, which is relevant for the spatial resolution of a gas detector, is underestimated. The effect is expected to be small for the products of the neutron conversion.
+\end{itemize}
+The simulation should therefore be validated against measurements or against known analytic results, and the sensitivity of the result to the physics list, the cuts and the step limits should be studied. The simulation also reports the energy that is deposited in a volume, and not the signal of the real detector. Gas amplification, charge collection, the electric field of the drift gap and the response of the readout electronics are not part of this energy deposition and must be added by a separate model.
 
 %==================================================================

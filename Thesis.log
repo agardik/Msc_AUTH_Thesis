@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.13)  14 DEC 2026 17:14
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.13)  16 DEC 2026 15:54
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1959,23 +1959,22 @@ LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
 (Font)              scaled to size 10.0pt on input line 50.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/sc' will be
 (Font)              scaled to size 10.0pt on input line 50.
- [3] [4]) (./Chapters/2.Interaction of Radiation with Matter.tex
-[5]
+ [3]) (./Chapters/2.Interaction of Radiation with Matter.tex [4]
 Chapter 2.
 ------------------------------------------------------------------------------
  2 Interaction of Radiation with Matter
 ------------------------------------------------------------------------------
-[6
+[5
 
-] [7] [8]
+] [6] [7]
 
-LaTeX Warning: Reference `tab:mat_bbpar' on page 9 undefined on input line 79.
+LaTeX Warning: Reference `tab:mat_bbpar' on page 8 undefined on input line 79.
 
 File: Figures/mat_bb.png Graphic file (type bmp)
 <Figures/mat_bb.png>
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
 (Font)              scaled to size 7.0pt on input line 86.
-[9]
+[8]
 File: Figures/mat_bragg.png Graphic file (type bmp)
 <Figures/mat_bragg.png>
 
@@ -1984,46 +1983,41 @@ Overfull \hbox (15.75647pt too wide) in paragraph at lines 121--123
 he interaction of photons with matter (Fig. []2.3[]) [[],
  []
 
-[10]
+[9] [10]
 
-LaTeX Warning: Reference `fig:mat_photon_xsec' on page 11 undefined on input li
-ne 127.
-
-[11]
-
-LaTeX Warning: Reference `fig:mat_klein' on page 12 undefined on input line 174
+LaTeX Warning: Reference `fig:mat_klein' on page 11 undefined on input line 174
 .
 
-[12] [13] [14]
+[11] [12] [13]
 File: Figures/mat_photon_diagrams.png Graphic file (type bmp)
 <Figures/mat_photon_diagrams.png>
 File: Figures/mat_regions.png Graphic file (type bmp)
 <Figures/mat_regions.png>
-) (./Chapters/3.Principles of Gaseous Detectors.tex [15]
+) (./Chapters/3.Principles of Gaseous Detectors.tex [14]
 Chapter 3.
 ------------------------------------------------------------------------------
  3 Principles of Gaseous Detectors
 ------------------------------------------------------------------------------
 File: Figures/gd_principle.png Graphic file (type bmp)
 <Figures/gd_principle.png>
-[16
+[15
 
 ]
 
-LaTeX Warning: Reference `fig:gd_countingtube' on page 17 undefined on input li
+LaTeX Warning: Reference `fig:gd_countingtube' on page 16 undefined on input li
 ne 38.
 
-[17]
+[16]
 File: Figures/gd_attachment.png Graphic file (type bmp)
 <Figures/gd_attachment.png>
- [18]
+ [17]
 
-LaTeX Warning: Reference `fig:gd_townsend' on page 19 undefined on input line 9
+LaTeX Warning: Reference `fig:gd_townsend' on page 18 undefined on input line 9
 1.
 
 File: Figures/gd_avalance.png Graphic file (type bmp)
 <Figures/gd_avalance.png>
-[19]
+[18]
 File: Figures/gd_regions.png Graphic file (type bmp)
 <Figures/gd_regions.png>
 
@@ -2031,40 +2025,146 @@ Underfull \hbox (badness 4024) in paragraph at lines 130--130
 []|\TU/LinLibertine(0)/m/n/10.95 Limited proportion-
  []
 
-[20]
+[19]
 File: Figures/gd_micromegas.png Graphic file (type bmp)
 <Figures/gd_micromegas.png>
- [21] [22]
+ [20] [21]
 Overfull \hbox (1.17838pt too wide) in paragraph at lines 188--189
 \TU/LinLibertine(0)/m/n/10.95 In a wire chamber with gas amplification, the sig
 nal formation differs strongly from the parallel-
  []
 
-[23]
+[22]
 File: Figures/gd_wpot.png Graphic file (type bmp)
 <Figures/gd_wpot.png>
-) (./Chapters/4.MPGDs for Neutron Detection.tex [24]
+) (./Chapters/4.MPGDs for Neutron Detection.tex [23]
 Chapter 4.
 ------------------------------------------------------------------------------
  4 Neutron Beam Monitors
 ------------------------------------------------------------------------------
-[25
+[24
 
-] [26] [27]
+] [25] [26]
 Overfull \hbox (2.8647pt too wide) in paragraph at lines 85--87
 \TU/LinLibertine(0)/m/n/10.95 For the thermal neutrons considered here, with a 
 characteristic kinetic energy of about 25.3 meV,
  []
 
-[28] [29]) (./Chapters/5.Monte Carlo Simulation and Geant4.tex [30]
+[27] [28]) (./Chapters/5.Monte Carlo Simulation and Geant4.tex [29]
 Chapter 5.
 ------------------------------------------------------------------------------
  5 Monte Carlo Simulation and Geant4
 ------------------------------------------------------------------------------
-[31
+[30
 
-] [32] [33] [34]) (./Chapters/6.The Micromegas NFM Simulation Framework.tex
-[35]
+] [31] [32] [33]
+LaTeX Font Info:    Font shape `TU/LinLibertine(5)/m/n' will be
+(Font)              scaled to size 10.95pt on input line 76.
+
+Overfull \hbox (5.84904pt too wide) in paragraph at lines 80--81
+\TU/LinLibertine(0)/m/n/10.95 The application follows the organisation of Secti
+on []5.2[]. The class \TU/LinLibertine(5)/m/n/10.95 DetectorConstruction
+ []
+
+
+Overfull \hbox (43.12416pt too wide) in paragraph at lines 80--81
+\TU/LinLibertine(0)/m/n/10.95 reads the geometry and defines the materials, the
+ step limits and the sensitive detectors, \TU/LinLibertine(5)/m/n/10.95 Physics
+List
+ []
+
+[34] [35]
+! Undefined control sequence.
+l.130     Hadron elastic    & \textt
+                                    {HadronElasticPhysicsHP} (local)
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.132     Hadron inelastic  & \textt
+                                    {G4Hadron\allowbreak Physics\allowbreak ...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.134     Ions              & \textt
+                                    {G4IonElasticPhysics}, \textt{G4IonPhysi...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.134 ...    & \textt{G4IonElasticPhysics}, \textt
+                                                  {G4IonPhysicsXS}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.136     Photonuclear      & \textt
+                                    {GammaNuclearPhysics} (local)
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.138     Electromagnetic   & \textt
+                                    {ElectromagneticPhysics} (local)
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.139 ...         & Standard Geant4 library \textt
+                                                  {G4EmStandardPhysics}.\\\\...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.140     Decay             & \textt
+                                    {G4DecayPhysics}, \textt{Radioactive\all...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.140 ...         & \textt{G4DecayPhysics}, \textt
+                                                  {Radioactive\allowbreak De...
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+! Undefined control sequence.
+l.142     Step limiting     & \textt
+                                    {G4StepLimiterPhysics}
+The control sequence at the end of the top line
+of your error message was never \def'ed. If you have
+misspelled it (e.g., `\hobx'), type `I' and the correct
+spelling (e.g., `I\hbox'). Otherwise just continue,
+and I'll forget about whatever was undefined.
+
+[36] [37]) (./Chapters/6.The Micromegas NFM Simulation Framework.tex [38]
 Chapter 6.
 ------------------------------------------------------------------------------
  6 NFM Simulation
@@ -2075,12 +2175,12 @@ Overfull \hbox (10.67566pt too wide) in paragraph at lines 13--14
 e Neutron Flux Monitor (NFM), the Micromegas-
  []
 
-[36
+[39
 
 ]
 File: Figures/Det23_trans.png Graphic file (type bmp)
 <Figures/Det23_trans.png>
- [37] [38]
+ [40] [41]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2088,7 +2188,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.92     \begin{subfigure}[b]{0.6\textwidth}
+l.73     \begin{subfigure}[b]{0.6\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2099,9 +2199,9 @@ If that doesn't work, type  X <return>  to quit.
 File: Figures/efficiency.png Graphic file (type bmp)
 <Figures/efficiency.png>
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 9.0pt on input line 95.
+(Font)              scaled to size 9.0pt on input line 76.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/sc' will be
-(Font)              scaled to size 9.0pt on input line 95.
+(Font)              scaled to size 9.0pt on input line 76.
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2109,8 +2209,8 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.100     \begin{subfigure}[b]{0.6\textwidth}
-                                             
+l.81     \begin{subfigure}[b]{0.6\textwidth}
+                                            
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
 section about errors.
@@ -2126,8 +2226,8 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.108     \begin{subfigure}[b]{0.6\textwidth}
-                                             
+l.89     \begin{subfigure}[b]{0.6\textwidth}
+                                            
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
 section about errors.
@@ -2136,10 +2236,10 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/drift_gap.png Graphic file (type bmp)
 <Figures/drift_gap.png>
-[39] [40
+[42] [43
 
 
-] [41] [42]
+] [44] [45]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2147,7 +2247,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.254   \begin{subfigure}[b]{0.48\textwidth}
+l.235   \begin{subfigure}[b]{0.48\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2164,7 +2264,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.260   \begin{subfigure}[b]{0.48\textwidth}
+l.241   \begin{subfigure}[b]{0.48\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2174,7 +2274,17 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/Drift_trans.png Graphic file (type bmp)
 <Figures/Drift_trans.png>
-[43] [44] [45] [46]
+[46] [47] [48]
+Overfull \hbox (27.69319pt too wide) in paragraph at lines 351--361
+ [][] 
+ []
+
+
+Overfull \hbox (7.81738pt too wide) in paragraph at lines 372--381
+ [][] 
+ []
+
+[49]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2182,7 +2292,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.415   \begin{subfigure}[b]{0.32\linewidth}
+l.395   \begin{subfigure}[b]{0.32\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2199,7 +2309,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.421   \begin{subfigure}[b]{0.32\linewidth}
+l.401   \begin{subfigure}[b]{0.32\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2216,7 +2326,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.427   \begin{subfigure}[b]{0.32\linewidth}
+l.407   \begin{subfigure}[b]{0.32\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2226,7 +2336,7 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/4_strips_high_res_Dose_trans.png Graphic file (type bmp)
 <Figures/4_strips_high_res_Dose_trans.png>
-[47]
+[50]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2234,7 +2344,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.442   \begin{subfigure}[b]{0.32\textwidth}
+l.422   \begin{subfigure}[b]{0.32\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2251,7 +2361,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.448   \begin{subfigure}[b]{0.32\textwidth}
+l.428   \begin{subfigure}[b]{0.32\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2268,7 +2378,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.454   \begin{subfigure}[b]{0.32\textwidth}
+l.434   \begin{subfigure}[b]{0.32\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2280,7 +2390,7 @@ File: Figures/edep_vs_x.png Graphic file (type bmp)
 <Figures/edep_vs_x.png>
 File: Figures/gamma_spectra_by_volume_log.png Graphic file (type bmp)
 <Figures/gamma_spectra_by_volume_log.png>
-[48]) (./Chapters/7.Experimentation.tex [49]
+[51]) (./Chapters/7.Experimentation.tex [52]
 Chapter 7.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
@@ -2297,14 +2407,12 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 ------------------------------------------------------------------------------
  7 $\mu $-RWELL Beam Monitor Testing
 ------------------------------------------------------------------------------
-[50
+[53
 
-] [51] [52] [53]
+] [54] [55] [56]
 LaTeX Font Info:    Font shape `TU/LinLibertine(5)/m/n' will be
-(Font)              scaled to size 10.95pt on input line 113.
-LaTeX Font Info:    Font shape `TU/LinLibertine(5)/m/n' will be
-(Font)              scaled to size 10.0pt on input line 131.
- [54]
+(Font)              scaled to size 10.0pt on input line 130.
+ [57]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2312,7 +2420,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.154   \begin{subfigure}[b]{0.3\linewidth}
+l.153   \begin{subfigure}[b]{0.3\linewidth}
                                            
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2329,7 +2437,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.160   \begin{subfigure}[b]{0.3\linewidth}
+l.159   \begin{subfigure}[b]{0.3\linewidth}
                                            
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2346,7 +2454,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.166   \begin{subfigure}[b]{0.3\linewidth}
+l.165   \begin{subfigure}[b]{0.3\linewidth}
                                            
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2363,7 +2471,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.174   \begin{subfigure}[b]{0.48\linewidth}
+l.173   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2380,7 +2488,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.180   \begin{subfigure}[b]{0.48\linewidth}
+l.179   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2392,9 +2500,9 @@ File: Figures/RMM.jpg Graphic file (type bmp)
 <Figures/RMM.jpg>
 File: Figures/IMG20260720160503.jpg Graphic file (type bmp)
 <Figures/IMG20260720160503.jpg>
-[55
+[58
 
-] [56
+] [59
 
 ]
 
@@ -2404,7 +2512,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.262   \begin{subfigure}[b]{\linewidth}
+l.252   \begin{subfigure}[b]{\linewidth}
                                         
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2419,7 +2527,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.310   \begin{subfigure}[b]{\linewidth}
+l.300   \begin{subfigure}[b]{\linewidth}
                                         
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2434,7 +2542,7 @@ See the tikz package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.336     \end{tikzpicture}}
+l.326     \end{tikzpicture}}
                             
 This error message was generated by an \errmessage
 command, so I can't give any explicit help.
@@ -2450,11 +2558,11 @@ See the pgfkeys package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.336     \end{tikzpicture}}
+l.326     \end{tikzpicture}}
                             
 (That was another \errmessage.)
 
-[57] [58]
+[60]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2462,7 +2570,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.356   \begin{subfigure}[b]{0.26\textwidth}
+l.355   \begin{subfigure}[b]{0.26\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2479,7 +2587,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.361   \begin{subfigure}[b]{0.26\textwidth}
+l.360   \begin{subfigure}[b]{0.26\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2496,7 +2604,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.366   \begin{subfigure}[b]{0.45\textwidth}
+l.365   \begin{subfigure}[b]{0.45\textwidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2506,10 +2614,7 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/urwell_ultrasonic_panel.jpg Graphic file (type bmp)
 <Figures/urwell_ultrasonic_panel.jpg>
-[59]
-File: Figures/stf_voltage_scan_overview.png Graphic file (type bmp)
-<Figures/stf_voltage_scan_overview.png>
- [60]
+[61] [62]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2517,7 +2622,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.472   \begin{subfigure}[b]{0.48\linewidth}
+l.464   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2535,7 +2640,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.477   \begin{subfigure}[b]{0.48\linewidth}
+l.469   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2552,7 +2657,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.484   \begin{subfigure}[b]{0.48\linewidth}
+l.476   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2569,7 +2674,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.489   \begin{subfigure}[b]{0.48\linewidth}
+l.481   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2586,7 +2691,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.501   \begin{subfigure}[b]{0.48\linewidth}
+l.492   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2603,7 +2708,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.506   \begin{subfigure}[b]{0.48\linewidth}
+l.497   \begin{subfigure}[b]{0.48\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2613,20 +2718,20 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/Run_31_mult.png Graphic file (type bmp)
 <Figures/Run_31_mult.png>
-[61] [62]
-Underfull \hbox (badness 10000) in paragraph at lines 537--538
+[63] [64]
+Underfull \hbox (badness 10000) in paragraph at lines 528--529
 []|\TU/LinLibertine(0)/m/n/10 neighbour
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 538--539
+Underfull \hbox (badness 10000) in paragraph at lines 529--530
 []|\TU/LinLibertine(0)/m/n/10 neighbour
  []
 
-[63]
+[65]
 File: Figures/sigma_obs_vs_slit_width.png Graphic file (type bmp)
 <Figures/sigma_obs_vs_slit_width.png>
- [64]
+ [66]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2634,7 +2739,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.601   \begin{subfigure}[b]{0.62\linewidth}
+l.590   \begin{subfigure}[b]{0.62\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2651,7 +2756,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.608   \begin{subfigure}[b]{0.62\linewidth}
+l.597   \begin{subfigure}[b]{0.62\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2668,7 +2773,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.615   \begin{subfigure}[b]{0.62\linewidth}
+l.604   \begin{subfigure}[b]{0.62\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2685,7 +2790,7 @@ See the caption package documentation for explanation.
 Type  H <return>  for immediate help.
  ...                                              
                                                   
-l.622   \begin{subfigure}[b]{0.62\linewidth}
+l.611   \begin{subfigure}[b]{0.62\linewidth}
                                             
 If you do not understand this error, please take a closer look
 at the documentation of the `caption' package, especially the
@@ -2695,60 +2800,30 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/Run_34_CoG_impr.png Graphic file (type bmp)
 <Figures/Run_34_CoG_impr.png>
-
-LaTeX Warning: Float too large for page by 17.60768pt on input line 629.
-
-) (./Chapters/8.Conclusions.tex [65] [66]
+) (./Chapters/8.Conclusions.tex [67] [68]
 Chapter 8.
 ------------------------------------------------------------------------------
  8 Conclusions \& Future Work
 ------------------------------------------------------------------------------
-) [67
+) [69
 
 ]
 ------------------------------------------------------------------------------
  Bibliography
 ------------------------------------------------------------------------------
-(./Thesis.bbl [68
+(./Thesis.bbl [70
 
 
 ]
 LaTeX Info: Redefining \tempurl on input line 220.
-LaTeX Info: Redefining \tempurl on input line 234.
-LaTeX Info: Redefining \tempurl on input line 248.
-LaTeX Info: Redefining \tempurl on input line 262.
-LaTeX Info: Redefining \tempurl on input line 276.
+LaTeX Info: Redefining \tempurl on input line 282.
 
-Underfull \hbox (badness 2221) in paragraph at lines 271--281
-[]\TU/LinLibertine(0)/m/n/10.95 European Spallation Source ERIC. 2026.  Technol
-ogy.   []$[][][][][] [] [] [] [][][] [] [][] []
- []
-
-LaTeX Info: Redefining \tempurl on input line 290.
-[69]
-LaTeX Info: Redefining \tempurl on input line 352.
-
-Underfull \hbox (badness 2781) in paragraph at lines 346--355
+Underfull \hbox (badness 2781) in paragraph at lines 276--285
 \TU/LinLibertine(0)/m/n/10.95 126.   []$[][][][][] [] [] [] [][][][][][][] [] [
 ][][][] [] [][][] [] [][][][][][][][][][][] [] [][][][][][][][][][][][] []
  []
 
-LaTeX Info: Redefining \tempurl on input line 388.
-[70]
-LaTeX Info: Redefining \tempurl on input line 510.
-
-Underfull \hbox (badness 10000) in paragraph at lines 506--515
-[]\TU/LinLibertine(0)/m/n/10.95 National Institute of Standards and Technology.
- 2017.  How Neutrons
- []
-
-
-Underfull \hbox (badness 10000) in paragraph at lines 506--515
-\TU/LinLibertine(0)/m/n/10.95 Are Useful.   []$[][][][][] [] [] [] [][][] [] []
-[][][] [] [][][] [] [][][][] [] [][][][][][][][][][][] []
- []
-
-) [71] (./Thesis.aux)
+[71] [72]) [73] (./Thesis.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
@@ -2761,15 +2836,15 @@ LaTeX Warning: There were undefined references.
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `Thesis.out' has not changed.
-(rerunfilecheck)             Checksum: 36D2B8B91CFF2C46D4DF80F0508E1B06;19061.
+(rerunfilecheck)             Checksum: E47D1C2288DDCB8C38180B10A71B5071;19982.
  ) 
 Here is how much of TeX's memory you used:
- 41192 strings out of 468168
- 859999 string characters out of 5432814
- 1205074 words of memory out of 5000000
- 69252 multiletter control sequences out of 15000+600000
+ 41165 strings out of 468168
+ 859104 string characters out of 5432814
+ 1205517 words of memory out of 5000000
+ 69226 multiletter control sequences out of 15000+600000
  644271 words of font info for 156 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  98i,12n,108p,13210b,982s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on Thesis.xdv (85 pages, 1696704 bytes).
+Output written on Thesis.xdv (87 pages, 1772312 bytes).

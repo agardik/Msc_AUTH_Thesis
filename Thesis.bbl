@@ -2,7 +2,7 @@
 %%% Do NOT edit. File created by BibTeX with style
 %%% ACM-Reference-Format-Journals [18-Jan-2012].
 
-\begin{thebibliography}{46}
+\begin{thebibliography}{39}
 
 %%% ====================================================================
 %%% NOTE TO THE USER: you can override these defaults by providing
@@ -210,76 +210,6 @@
 \tempurl}
 
 
-\bibitem[{European Spallation Source ERIC}(2026a)]%
-        {ESSExplore2026}
-\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
-  \bibinfo{year}{2026}\natexlab{a}.
-\newblock \bibinfo{title}{Explore ESS}.
-\newblock
-\urldef\tempurl%
-\url{https://ess.eu/explore}
-\showURL{%
-\tempurl}
-\newblock
-\shownote{Accessed 19 October 2026}.
-
-
-\bibitem[{European Spallation Source ERIC}(2026b)]%
-        {ESSTarget2026}
-\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
-  \bibinfo{year}{2026}\natexlab{b}.
-\newblock \bibinfo{title}{How the Target Works}.
-\newblock
-\urldef\tempurl%
-\url{https://ess.eu/target/how-it-works}
-\showURL{%
-\tempurl}
-\newblock
-\shownote{Accessed 19 October 2026}.
-
-
-\bibitem[{European Spallation Source ERIC}(2026c)]%
-        {ESSScienceInstruments2026}
-\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
-  \bibinfo{year}{2026}\natexlab{c}.
-\newblock \bibinfo{title}{Science and Instruments}.
-\newblock
-\urldef\tempurl%
-\url{https://ess.eu/science-instruments}
-\showURL{%
-\tempurl}
-\newblock
-\shownote{Accessed 19 October 2026}.
-
-
-\bibitem[{European Spallation Source ERIC}(2026d)]%
-        {ESSScienceNeutrons2026}
-\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
-  \bibinfo{year}{2026}\natexlab{d}.
-\newblock \bibinfo{title}{Science Using Neutrons}.
-\newblock
-\urldef\tempurl%
-\url{https://ess.eu/science-using-neutrons}
-\showURL{%
-\tempurl}
-\newblock
-\shownote{Accessed 19 October 2026}.
-
-
-\bibitem[{European Spallation Source ERIC}(2026e)]%
-        {ESSTechnology2026}
-\bibfield{author}{\bibinfo{person}{{European Spallation Source ERIC}}.}
-  \bibinfo{year}{2026}\natexlab{e}.
-\newblock \bibinfo{title}{Technology}.
-\newblock
-\urldef\tempurl%
-\url{https://ess.eu/technology}
-\showURL{%
-\tempurl}
-\newblock
-\shownote{Accessed 19 October 2026}.
-
-
 \bibitem[{FreeCAD Project Association}(2023)]%
         {FreeCAD}
 \bibfield{author}{\bibinfo{person}{{FreeCAD Project Association}}.}
@@ -375,21 +305,6 @@
 \newblock
 \newblock
 \shownote{Version 1.0}.
-
-
-\bibitem[{International Union of Crystallography}({[n.\,d.]})]%
-        {IUCrWhyUseNeutrons}
-\bibfield{author}{\bibinfo{person}{{International Union of Crystallography}}.}
-  \bibinfo{year}{[n.\,d.]}\natexlab{}.
-\newblock \bibinfo{title}{Why Use Neutrons?}
-\newblock \bibinfo{howpublished}{Commission on Neutron Scattering}.
-\newblock
-\urldef\tempurl%
-\url{https://www.iucr.org/who-we-are/commissions/commission-on-neutron-scattering/why-use-neutrons}
-\showURL{%
-\tempurl}
-\newblock
-\shownote{Accessed 19 October 2026}.
 
 
 \bibitem[Issa et~al\mbox{.}(2017)]%
@@ -498,20 +413,6 @@
   \bibinfo{volume}{44}, \bibinfo{number}{247} (\bibinfo{year}{1949}),
   \bibinfo{pages}{335--341}.
 \newblock
-
-
-\bibitem[{National Institute of Standards and Technology}(2017)]%
-        {NISTNeutronsUseful}
-\bibfield{author}{\bibinfo{person}{{National Institute of Standards and
-  Technology}}.} \bibinfo{year}{2017}\natexlab{}.
-\newblock \bibinfo{title}{How Neutrons Are Useful}.
-\newblock
-\urldef\tempurl%
-\url{https://www.nist.gov/ncnr/about-ncnr/how-neutrons-are-useful}
-\showURL{%
-\tempurl}
-\newblock
-\shownote{Updated 8 October 2026; accessed 19 October 2026}.
 
 
 \bibitem[Pfeiffer et~al\mbox{.}(2022)]%
