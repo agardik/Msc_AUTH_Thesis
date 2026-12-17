@@ -15,105 +15,95 @@
 \contentsline {section}{\numberline {1.4}Neutron Science}{4}{section.19}%
 \contentsline {section}{\numberline {1.5}Beam Monitors}{4}{section.20}%
 \contentsline {chapter}{\numberline {2}Interaction of Radiation with Matter}{5}{chapter.21}%
-\contentsline {section}{\numberline {2.1}Cross section and absorption}{5}{section.22}%
-\contentsline {section}{\numberline {2.2}Ionisation energy loss of heavy charged particles}{6}{section.26}%
+\contentsline {section}{\numberline {2.1}Interaction Probability}{5}{section.22}%
+\contentsline {section}{\numberline {2.2}Ionisation Energy Loss of Heavy Charged Particles}{6}{section.26}%
 \contentsline {subsection}{\numberline {2.2.1}Energy transfer in single collisions}{6}{subsection.27}%
 \contentsline {subsection}{\numberline {2.2.2}The Bethe--Bloch formula}{7}{subsection.31}%
 \contentsline {subsection}{\numberline {2.2.3}Energy dependence of the stopping power}{7}{subsection.33}%
 \contentsline {paragraph}{Low energies.}{7}{section*.34}%
-\contentsline {paragraph}{Minimum ionisation.}{8}{section*.35}%
-\contentsline {paragraph}{High energies.}{8}{section*.36}%
-\contentsline {section}{\numberline {2.3}Range of heavy charged particles}{9}{section.38}%
-\contentsline {section}{\numberline {2.4}Interaction of photons}{9}{section.41}%
-\contentsline {subsection}{\numberline {2.4.1}Thomson and Rayleigh scattering}{10}{subsection.42}%
-\contentsline {subsection}{\numberline {2.4.2}Photoelectric effect}{10}{subsection.44}%
-\contentsline {subsection}{\numberline {2.4.3}Compton effect}{11}{subsection.48}%
-\contentsline {subsection}{\numberline {2.4.4}Pair production}{12}{subsection.54}%
-\contentsline {subsection}{\numberline {2.4.5}Dependence on photon energy and atomic number}{13}{subsection.57}%
-\contentsline {chapter}{\numberline {3}Principles of Gaseous Detectors}{15}{chapter.61}%
-\contentsline {section}{\numberline {3.1}Detection principle and detector types}{15}{section.62}%
-\contentsline {section}{\numberline {3.2}Ionisation in gases}{16}{section.64}%
-\contentsline {section}{\numberline {3.3}Charge transport and charge loss}{16}{section.66}%
-\contentsline {section}{\numberline {3.4}Gas amplification}{18}{section.69}%
-\contentsline {subsection}{\numberline {3.4.1}Avalanche multiplication}{18}{subsection.70}%
-\contentsline {section}{\numberline {3.5}Operating regimes and discharges}{19}{section.74}%
-\contentsline {section}{\numberline {3.6}Choice of detector gas}{20}{section.77}%
-\contentsline {paragraph}{Noble gases and quenchers.}{20}{section*.78}%
-\contentsline {paragraph}{Light gases.}{20}{section*.79}%
-\contentsline {paragraph}{Drift properties.}{20}{section*.80}%
-\contentsline {paragraph}{Additives.}{20}{section*.81}%
-\contentsline {section}{\numberline {3.7}Signal formation}{21}{section.83}%
-\contentsline {subsection}{\numberline {3.7.1}Parallel-plate geometry}{21}{subsection.85}%
-\contentsline {subsection}{\numberline {3.7.2}Cylindrical geometry: signal from the ions}{22}{subsection.87}%
-\contentsline {subsection}{\numberline {3.7.3}Segmented electrodes}{22}{subsection.89}%
-\contentsline {chapter}{\numberline {4}Neutron Beam Monitors}{24}{chapter.91}%
-\contentsline {section}{\numberline {4.1}The role of beam monitors at a spallation source}{24}{section.92}%
-\contentsline {section}{\numberline {4.2}Beam monitor technologies}{26}{section.95}%
-\contentsline {paragraph}{$^3$He-filled chambers.}{26}{section*.96}%
-\contentsline {paragraph}{$^{14}$N-filled chambers.}{26}{section*.97}%
-\contentsline {paragraph}{Fission chambers.}{26}{section*.98}%
-\contentsline {paragraph}{Scintillator monitors.}{26}{section*.99}%
-\contentsline {paragraph}{$^{10}$B-based gas detectors.}{26}{section*.100}%
-\contentsline {subsection}{\numberline {4.2.1}Neutron conversion}{27}{subsection.101}%
-\contentsline {section}{\numberline {4.3}Choice of monitor for an instrument}{27}{section.103}%
-\contentsline {section}{\numberline {4.4}Beam monitors studied in this thesis.}{28}{section.104}%
-\contentsline {chapter}{\numberline {5}Monte Carlo Simulation and Geant4}{30}{chapter.109}%
-\contentsline {section}{\numberline {5.1}The Monte Carlo method}{30}{section.110}%
-\contentsline {subsection}{\numberline {5.1.1}Random numbers and sampling}{31}{subsection.113}%
-\contentsline {subsection}{\numberline {5.1.2}Particle transport}{31}{subsection.115}%
-\contentsline {section}{\numberline {5.2}The Geant4 toolkit}{32}{section.116}%
-\contentsline {subsection}{\numberline {5.2.1}Physics lists and models}{33}{subsection.117}%
-\contentsline {subsection}{\numberline {5.2.2}Production cuts and step limits}{34}{subsection.118}%
-\contentsline {section}{\numberline {5.3}The Simulation}{34}{section.119}%
-\contentsline {subsection}{\numberline {5.3.1}Structure and execution}{34}{subsection.120}%
-\contentsline {subsection}{\numberline {5.3.2}Geometry and materials}{35}{subsection.121}%
-\contentsline {subsection}{\numberline {5.3.3}Primary particles}{35}{subsection.123}%
-\contentsline {subsection}{\numberline {5.3.4}Physics list}{36}{subsection.124}%
-\contentsline {subsection}{\numberline {5.3.5}Production cuts and step limits in the application}{37}{subsection.126}%
-\contentsline {section}{\numberline {5.4}Validity and limitations}{38}{section.127}%
-\contentsline {chapter}{\numberline {6}NFM Simulation}{39}{chapter.128}%
-\contentsline {section}{\numberline {6.1}Introduction}{39}{section.129}%
-\contentsline {section}{\numberline {6.2}Detector model}{40}{section.130}%
-\contentsline {subsection}{\numberline {6.2.1}Geometry}{40}{subsection.131}%
-\contentsline {section}{\numberline {6.3}Detector response}{41}{section.133}%
-\contentsline {subsection}{\numberline {6.3.1}Neutron capture efficiency}{41}{subsection.134}%
-\contentsline {subsection}{\numberline {6.3.2}Energy spectrum and converter thickness}{41}{subsection.135}%
-\contentsline {subsection}{\numberline {6.3.3}Drift-gap size}{41}{subsection.136}%
-\contentsline {section}{\numberline {6.4}Spatial resolution}{43}{section.138}%
-\contentsline {subsection}{\numberline {6.4.1}Position reconstruction with a strip readout}{43}{subsection.139}%
-\contentsline {subsection}{\numberline {6.4.2}Definition of the resolution and its contributions}{43}{subsection.142}%
-\contentsline {subsection}{\numberline {6.4.3}Simulation procedure}{45}{subsection.148}%
-\contentsline {subsection}{\numberline {6.4.4}Results}{46}{subsection.155}%
-\contentsline {subsection}{\numberline {6.4.5}Discussion}{47}{subsection.157}%
-\contentsline {section}{\numberline {6.5}Radiation dose to the front-end electronics}{48}{section.158}%
-\contentsline {subsection}{\numberline {6.5.1}Electronics models and dose definition}{48}{subsection.159}%
-\contentsline {subsection}{\numberline {6.5.2}Simulation strategy and computing cost}{49}{subsection.161}%
-\contentsline {subsection}{\numberline {6.5.3}Dose distribution}{50}{subsection.164}%
-\contentsline {subsection}{\numberline {6.5.4}Origin of the dose}{51}{subsection.167}%
-\contentsline {paragraph}{Volumes of origin.}{51}{section*.168}%
-\contentsline {chapter}{\numberline {7}$\mu $-RWELL Beam Monitor Testing}{53}{chapter.171}%
-\contentsline {section}{\numberline {7.1}Introduction}{53}{section.172}%
-\contentsline {section}{\numberline {7.2}The VMM3a Front-End Electronics}{54}{section.173}%
-\contentsline {subsection}{\numberline {7.2.1}Overview}{54}{subsection.174}%
-\contentsline {subsection}{\numberline {7.2.2}Analogue front-end}{55}{subsection.175}%
-\contentsline {paragraph}{Discriminator and threshold.}{55}{section*.178}%
-\contentsline {subsection}{\numberline {7.2.3}Calibration and monitoring features}{56}{subsection.179}%
-\contentsline {subsection}{\numberline {7.2.4}The VMM3a hybrid}{56}{subsection.180}%
-\contentsline {section}{\numberline {7.3}Experimental Setup and Readout Chain}{57}{section.181}%
-\contentsline {subsection}{\numberline {7.3.1}Overview}{57}{subsection.182}%
-\contentsline {section}{\numberline {7.4}Detector Troubleshooting and Commissioning}{59}{section.186}%
-\contentsline {subsection}{\numberline {7.4.1}Problems}{59}{subsection.187}%
-\contentsline {subsection}{\numberline {7.4.2}Diagnosis}{59}{subsection.189}%
-\contentsline {subsection}{\numberline {7.4.3}Dusty Monitor}{60}{subsection.190}%
-\contentsline {subsection}{\numberline {7.4.4}Cleaning procedure}{61}{subsection.193}%
-\contentsline {section}{\numberline {7.5}Source Test Facility Measurements}{62}{section.199}%
-\contentsline {subsection}{\numberline {7.5.1}Facility}{62}{subsection.200}%
-\contentsline {subsection}{\numberline {7.5.2}Voltage scans}{63}{subsection.203}%
-\contentsline {subsection}{\numberline {7.5.3}Slit measurements}{65}{subsection.207}%
-\contentsline {paragraph}{Analysis.}{65}{section*.209}%
-\contentsline {paragraph}{Results.}{66}{section*.212}%
-\contentsline {paragraph}{Neighbour trigger.}{67}{section*.216}%
-\contentsline {chapter}{\numberline {8}Conclusions \& Future Work}{69}{chapter.217}%
+\contentsline {paragraph}{Minimum ionisation.}{7}{section*.35}%
+\contentsline {paragraph}{High energies.}{7}{section*.36}%
+\contentsline {section}{\numberline {2.3}Range of Heavy Charged Particles}{8}{section.38}%
+\contentsline {section}{\numberline {2.4}Interaction of Photons}{9}{section.41}%
+\contentsline {subsection}{\numberline {2.4.1}Dependence on photon energy and atomic number}{10}{subsection.42}%
+\contentsline {chapter}{\numberline {3}Principles of Gaseous Detectors}{11}{chapter.45}%
+\contentsline {section}{\numberline {3.1}Detection principle and detector types}{11}{section.46}%
+\contentsline {section}{\numberline {3.2}Ionisation in gases}{12}{section.48}%
+\contentsline {section}{\numberline {3.3}Charge transport and charge loss}{12}{section.50}%
+\contentsline {section}{\numberline {3.4}Gas Amplification}{13}{section.53}%
+\contentsline {subsection}{\numberline {3.4.1}Avalanche Multiplication}{13}{subsection.54}%
+\contentsline {section}{\numberline {3.5}Operating Regimes}{14}{section.58}%
+\contentsline {section}{\numberline {3.6}Choice of Gas}{16}{section.61}%
+\contentsline {section}{\numberline {3.7}Signal Formation}{16}{section.63}%
+\contentsline {subsection}{\numberline {3.7.1}Segmented electrodes}{17}{subsection.65}%
+\contentsline {chapter}{\numberline {4}Neutron Beam Monitors}{19}{chapter.67}%
+\contentsline {section}{\numberline {4.1}The Role of Beam Monitors at a Spallation Source}{19}{section.68}%
+\contentsline {section}{\numberline {4.2}Beam Monitor Technologies}{21}{section.71}%
+\contentsline {paragraph}{$^3$He-filled chambers.}{21}{section*.72}%
+\contentsline {paragraph}{$^{14}$N-filled chambers.}{21}{section*.73}%
+\contentsline {paragraph}{Fission chambers.}{21}{section*.74}%
+\contentsline {paragraph}{Scintillator monitors.}{21}{section*.75}%
+\contentsline {paragraph}{$^{10}$B-based gas detectors.}{21}{section*.76}%
+\contentsline {subsection}{\numberline {4.2.1}Neutron conversion}{22}{subsection.77}%
+\contentsline {section}{\numberline {4.3}Choosing a Monitor}{22}{section.79}%
+\contentsline {section}{\numberline {4.4}Beam Monitors Studied in this Thesis.}{23}{section.80}%
+\contentsline {chapter}{\numberline {5}Monte Carlo Simulation and Geant4}{25}{chapter.85}%
+\contentsline {section}{\numberline {5.1}The Monte Carlo method}{25}{section.86}%
+\contentsline {subsection}{\numberline {5.1.1}Random numbers and sampling}{26}{subsection.89}%
+\contentsline {subsection}{\numberline {5.1.2}Particle transport}{26}{subsection.91}%
+\contentsline {section}{\numberline {5.2}The Geant4 toolkit}{27}{section.92}%
+\contentsline {subsection}{\numberline {5.2.1}Physics lists and models}{28}{subsection.93}%
+\contentsline {subsection}{\numberline {5.2.2}Production cuts and step limits}{29}{subsection.94}%
+\contentsline {section}{\numberline {5.3}The Simulation}{29}{section.95}%
+\contentsline {subsection}{\numberline {5.3.1}Structure and execution}{29}{subsection.96}%
+\contentsline {subsection}{\numberline {5.3.2}Geometry and materials}{30}{subsection.97}%
+\contentsline {subsection}{\numberline {5.3.3}Primary particles}{30}{subsection.99}%
+\contentsline {subsection}{\numberline {5.3.4}Physics list}{31}{subsection.100}%
+\contentsline {subsection}{\numberline {5.3.5}Production cuts and step limits in the application}{32}{subsection.102}%
+\contentsline {section}{\numberline {5.4}Validity and limitations}{33}{section.103}%
+\contentsline {chapter}{\numberline {6}NFM Simulation}{34}{chapter.104}%
+\contentsline {section}{\numberline {6.1}Introduction}{34}{section.105}%
+\contentsline {section}{\numberline {6.2}Detector model}{35}{section.106}%
+\contentsline {subsection}{\numberline {6.2.1}Geometry}{35}{subsection.107}%
+\contentsline {section}{\numberline {6.3}Detector response}{36}{section.109}%
+\contentsline {subsection}{\numberline {6.3.1}Neutron capture efficiency}{36}{subsection.110}%
+\contentsline {subsection}{\numberline {6.3.2}Energy spectrum and converter thickness}{36}{subsection.111}%
+\contentsline {subsection}{\numberline {6.3.3}Drift-gap size}{36}{subsection.112}%
+\contentsline {section}{\numberline {6.4}Spatial resolution}{38}{section.114}%
+\contentsline {subsection}{\numberline {6.4.1}Position reconstruction with a strip readout}{38}{subsection.115}%
+\contentsline {subsection}{\numberline {6.4.2}Definition of the resolution and its contributions}{38}{subsection.118}%
+\contentsline {subsection}{\numberline {6.4.3}Simulation procedure}{40}{subsection.124}%
+\contentsline {subsection}{\numberline {6.4.4}Results}{41}{subsection.131}%
+\contentsline {subsection}{\numberline {6.4.5}Discussion}{42}{subsection.133}%
+\contentsline {section}{\numberline {6.5}Radiation dose to the front-end electronics}{43}{section.134}%
+\contentsline {subsection}{\numberline {6.5.1}Electronics models and dose definition}{43}{subsection.135}%
+\contentsline {subsection}{\numberline {6.5.2}Simulation strategy and computing cost}{44}{subsection.137}%
+\contentsline {subsection}{\numberline {6.5.3}Dose distribution}{45}{subsection.140}%
+\contentsline {subsection}{\numberline {6.5.4}Origin of the dose}{46}{subsection.143}%
+\contentsline {paragraph}{Volumes of origin.}{46}{section*.144}%
+\contentsline {chapter}{\numberline {7}$\mu $-RWELL Beam Monitor Testing}{48}{chapter.147}%
+\contentsline {section}{\numberline {7.1}Introduction}{48}{section.148}%
+\contentsline {section}{\numberline {7.2}The VMM3a Front-End Electronics}{49}{section.149}%
+\contentsline {subsection}{\numberline {7.2.1}Overview}{49}{subsection.150}%
+\contentsline {subsection}{\numberline {7.2.2}Analogue front-end}{50}{subsection.151}%
+\contentsline {paragraph}{Discriminator and threshold.}{50}{section*.154}%
+\contentsline {subsection}{\numberline {7.2.3}Calibration and monitoring features}{51}{subsection.155}%
+\contentsline {subsection}{\numberline {7.2.4}The VMM3a hybrid}{51}{subsection.156}%
+\contentsline {section}{\numberline {7.3}Experimental Setup and Readout Chain}{52}{section.157}%
+\contentsline {subsection}{\numberline {7.3.1}Overview}{52}{subsection.158}%
+\contentsline {section}{\numberline {7.4}Detector Troubleshooting and Commissioning}{54}{section.162}%
+\contentsline {subsection}{\numberline {7.4.1}Problems}{54}{subsection.163}%
+\contentsline {subsection}{\numberline {7.4.2}Diagnosis}{54}{subsection.165}%
+\contentsline {subsection}{\numberline {7.4.3}Dusty Monitor}{55}{subsection.166}%
+\contentsline {subsection}{\numberline {7.4.4}Cleaning Procedure}{56}{subsection.169}%
+\contentsline {section}{\numberline {7.5}Source Test Facility Measurements}{57}{section.175}%
+\contentsline {subsection}{\numberline {7.5.1}Facility}{57}{subsection.176}%
+\contentsline {subsection}{\numberline {7.5.2}Voltage scans}{58}{subsection.179}%
+\contentsline {subsection}{\numberline {7.5.3}Slit measurements}{60}{subsection.183}%
+\contentsline {paragraph}{Analysis.}{60}{section*.185}%
+\contentsline {paragraph}{Results.}{61}{section*.188}%
+\contentsline {paragraph}{Neighbour trigger.}{62}{section*.192}%
+\contentsline {chapter}{\numberline {8}Conclusions \& Future Work}{64}{chapter.193}%
 \vspace {2em}
 \vspace {2em}
-\contentsline {chapter}{Bibliography}{70}{dummy.218}%
+\contentsline {chapter}{Bibliography}{65}{dummy.194}%

@@ -1,11 +1,11 @@
 \chapter{Interaction of Radiation with Matter}
 \label{Ch:Matter}
 
-Every particle detector relies on the interaction of radiation with matter. A particle can only be observed if it transfers energy to the detector medium, and the kind of interaction determines how this energy is transferred, how it is distributed in space and how strongly it fluctuates. This chapter introduces the electromagnetic interactions of charged particles and photons. Unless stated otherwise, the presentation follows Chapter~3 of Kolanoski and Wermes~\cite{KolanoskiWermes2020}, and the relevant sections of the book are given in the citations.
+Every particle detector relies on the interaction of radiation with matter. A particle can only be observed if it transfers energy to the detector medium, and the kind of interaction determines how this energy is transferred. This chapter introduces the electromagnetic interactions of charged particles and photons. Unless stated otherwise, the presentation follows Chapter~3 of Kolanoski and Wermes~\cite{KolanoskiWermes2020}, and the relevant sections of the book are given in the citations.
 
 
 %==================================================================
-\section{Cross section and absorption}
+\section{Interaction Probability}
 \label{sec:mat_xsec}
 
 The probability that a particle interacts with a medium is described by the \emph{cross section} $\sigma$, which can be understood as the effective area that a target particle presents to the incoming particle. It is usually quoted in barn, $1\,\mathrm{b}=10^{-28}\,\mathrm{m}^2$. A medium of density $\rho$ and molar mass $A$ contains
@@ -28,7 +28,7 @@ The absorption coefficient $\mu$ is the interaction probability per unit path le
 The exponential law applies whenever a single interaction removes the particle from the beam, as for photons. Charged particles behave differently: they lose their energy in a large number of small steps, so they have a rather well-defined range, and the beam intensity stays constant up to the end of this range.
 
 %==================================================================
-\section{Ionisation energy loss of heavy charged particles}
+\section{Ionisation Energy Loss of Heavy Charged Particles}
 \label{sec:mat_heavy}
 
 \subsection{Energy transfer in single collisions}
@@ -64,9 +64,7 @@ Adding the contribution of large energy transfers (quasi-free electrons) to that
   \left[\frac12\ln\frac{2m_ec^2\beta^2\gamma^2\,T_\mathrm{max}}{I^2}-\beta^2-\frac{\delta(\beta\gamma)}{2}-\frac{C}{Z}\right].
   \label{eq:m_bb}
 \end{equation}
-Here $K=4\pi N_Ar_e^2m_ec^2=0.307$~MeV\,cm$^2$/mol, $Z$ and $A$ are the atomic number and molar mass of the medium, $z$ and $\beta$ the charge and velocity of the projectile, and $\delta$ and $C/Z$ are the density and shell corrections, which are important at high and low energies, respectively. The formula holds for all particles except electrons and positrons. The mean energy loss is also called the \emph{stopping power}. It is conveniently tabulated per unit density, in MeV\,cm$^2$/g, and the path length is then expressed as a mass per area, $x\to\rho x$ (the column density).
-
-The stopping power is not the same as the energy that a detector measures. The Bethe--Bloch formula describes the energy lost by the projectile, including atomic excitations that de-excite without producing detectable charge, whereas a thin detector layer registers only the energy deposited inside it, and energetic $\delta$ electrons can carry part of the energy out of the layer~\cite[Sec.~3.2.1.2]{KolanoskiWermes2020}.
+Here $K=4\pi N_Ar_e^2m_ec^2=0.307$~MeV\,cm$^2$/mol, $Z$ and $A$ are the atomic number and molar mass of the medium, $z$ and $\beta$ the charge and velocity of the projectile, and $\delta$ and $C/Z$ are the density and shell corrections, which are important at high and low energies, respectively. The formula holds for all charged particles except electrons and positrons. The mean energy loss is also called the \emph{stopping power}. It is conveniently tabulated per unit density, in MeV\,cm$^2$/g, and the path length is then expressed as a mass per area, $x\to\rho x$ (the column density).
 
 Collisions that are close to central transfer a large energy to a shell electron, which is then ejected as a high-energy knock-on electron, a $\delta$ electron. 
 
@@ -74,9 +72,9 @@ Collisions that are close to central transfer a large energy to a shell electron
 
 The behaviour of Eq.~\eqref{eq:m_bb} can be divided into three regions (Fig.~\ref{fig:mat_bb})~\cite[Sec.~3.2.1.3]{KolanoskiWermes2020}.
 
-\paragraph{Low energies.} The stopping power falls as $1/\beta^2$. A slower particle spends more time near an electron, so the momentum transfer $\Delta p$ grows with the interaction time, which is proportional to $1/(\gamma v)$, and the transferred energy $\Delta E=(\Delta p)^2/2m_e$ grows as $1/\beta^2$. The shell correction $C/Z$ becomes relevant below $\beta\approx0.3$. When the velocity of the projectile becomes comparable to the orbital velocities of the electrons, the formula is no longer valid. For protons below a kinetic energy of about 1~MeV, the stopping power passes a maximum and then falls steeply, and below some 100~eV energy is lost mainly in elastic collisions with nuclei. At low energies the loss is also slightly smaller for negatively than for positively charged particles (Barkas effect)~\cite[Secs.~3.2.1.3 and~3.3.4]{KolanoskiWermes2020}.
+\paragraph{Low energies.} The stopping power falls as $1/\beta^2$. A slower particle spends more time near an electron, so the momentum transfer $\Delta p$ grows with the interaction time, which is proportional to $1/(\gamma v)$, and the transferred energy $\Delta E=(\Delta p)^2/2m_e$ grows as $1/\beta^2$. The shell correction $C/Z$ becomes relevant below $\beta\approx0.3$. When the velocity of the projectile becomes comparable to the orbital velocities of the electrons, the formula is no longer valid. ~\cite[Secs.~3.2.1.3 and~3.3.4]{KolanoskiWermes2020}.
 
-\paragraph{Minimum ionisation.} Between the two regimes there is a broad minimum at $\beta\gamma\approx3$--$3.5$ ($\beta\approx0.95$). Particles near this minimum are called minimum-ionising particles (mips), and the term is commonly used for all particles above the minimum, since the further rise is slow. The minimum value is about 1--2~MeV\,cm$^2$/g for most materials (Table~\ref{tab:mat_bbpar}).
+\paragraph{Minimum ionisation.} Between the two regimes there is a broad minimum at $\beta\gamma\approx3$--$3.5$ ($\beta\approx0.95$). Particles near this minimum are called minimum-ionising particles (mips). The minimum value is about 1--2~MeV\,cm$^2$/g for most materials.
 
 \paragraph{High energies.} Above the minimum, the stopping power rises logarithmically with $\gamma$ for two reasons. The maximum energy transfer $T_\mathrm{max}$ grows with $\gamma$ (Eq.~\eqref{eq:m_Tmax}), and the transverse electric field of the relativistic particle extends to larger distances, so collisions with larger impact parameters contribute. The second effect is limited by the polarisation of the medium, which screens the field of the particle (the density effect, included through $\delta$). ~\cite[Sec.~3.2.1.3]{KolanoskiWermes2020}.
 
@@ -92,7 +90,7 @@ The behaviour of Eq.~\eqref{eq:m_bb} can be divided into three regions (Fig.~\re
 %==================================================================
 
 %==================================================================
-\section{Range of heavy charged particles}
+\section{Range of Heavy Charged Particles}
 \label{sec:mat_range}
 
 Because heavy charged particles lose energy continuously through ionisation, they have a well-defined range $R$. If other processes, in particular nuclear reactions, are neglected, the range is obtained by integrating the inverse stopping power, which must be evaluated at the instantaneous kinetic energy $T$ of the particle~\cite[Sec.~3.2.4]{KolanoskiWermes2020},
@@ -115,7 +113,7 @@ Since the stopping power grows as $1/\beta^2$ when the particle slows down, the 
 
 %==================================================================
 %==================================================================
-\section{Interaction of photons}
+\section{Interaction of Photons}
 \label{sec:mat_photons}
 
 For particle detection three processes dominate the interaction of photons with matter (Fig.~\ref{fig:mat_photon_diagrams})~\cite[Sec.~3.5]{KolanoskiWermes2020}:
@@ -126,112 +124,9 @@ For particle detection three processes dominate the interaction of photons with 
 \end{itemize}
 They dominate at photon energies above the ionisation threshold, where the contribution of each process to the total cross section depends on $E_\gamma$ and $Z$. At low energies, Thomson and Rayleigh scattering also contribute. In all three main processes the photon is either removed or scattered out of its original direction with a probability proportional to the path length, so a photon beam is attenuated according to the exponential law of Eq.~\eqref{eq:m_abs}, with $\mu$ given by the sum of the individual contributions~\cite[Sec.~3.5.1]{KolanoskiWermes2020}. The energy of a photon is transferred to the medium only indirectly, through the electrons and positrons that are set in motion in these processes, which then lose their energy as described in the previous sections.
 
-\subsection{Thomson and Rayleigh scattering}
-
-The scattering of a low-energy electromagnetic wave off a free charge is called Thomson scattering. For electrons, the differential and total cross sections are
-\begin{equation}
-  \frac{d\sigma_\mathrm{Th}}{d\Omega}=\frac{r_e^2}{2}\left(1+\cos^2\theta_\gamma\right),\qquad
-  \sigma_\mathrm{Th}=\frac{8\pi}{3}\,r_e^2=0.665\ \mathrm{b},
-  \label{eq:m_thomson}
-\end{equation}
-with $\theta_\gamma$ the scattering angle of the photon. This cross section is often used as a reference for the other photon cross sections. Coherent scattering from a whole atom, without excitation or ionisation of the atom, is called Rayleigh scattering. For photon energies above the atomic resonances but wavelengths still larger than the atom, all $Z$ electrons oscillate coherently, which gives $\sigma_R=Z^2\sigma_\mathrm{Th}$, and for shorter wavelengths the coherence is damped by a form factor. Both processes transfer almost no energy to the atom and are therefore of little importance for the detection of photons~\cite[Sec.~3.5.2]{KolanoskiWermes2020}.
-
-\subsection{Photoelectric effect}
-
-In the photoelectric effect the atom absorbs the photon and emits an electron into the continuum. The photon energy must exceed the binding energy $E_B$ of the electron, and the surplus is carried away by the electron as kinetic energy,
-\begin{equation}
-  T=E_\gamma-E_B ,
-  \label{eq:m_pe}
-\end{equation}
-while the recoil of the atom is negligible. The process is the dominant interaction of photons from about 1~keV upwards in the lower keV range. The probability is largest for the most strongly bound shell whose binding energy lies below $E_\gamma$, so the cross section shows jumps, the absorption edges, each time $E_\gamma$ reaches the binding energy of a further shell. For light elements such as carbon only the K-edge is visible, whereas for lead the K, L and M edges appear~\cite[Sec.~3.5.3]{KolanoskiWermes2020}.
-
-An exact calculation involves the whole atom, and for practical applications tabulated data (for example from NIST) are used. The K shell, which dominates above the K-edge, can be treated analytically. For $E_\gamma\ll m_ec^2$ the K-shell cross section per atom in the non-relativistic approximation is
-\begin{equation}
-  \sigma_K^\mathrm{NR}=\sqrt{32}\,\alpha^4\varepsilon^{-7/2}Z^5\,\sigma_\mathrm{Th}\,f(\xi),\qquad\varepsilon=\frac{E_\gamma}{m_ec^2},
-  \label{eq:m_pek}
-\end{equation}
-where $f(\xi)$ is a correction that depends on the ratio of the binding energy and the kinetic energy of the electron. It reduces the dependence on the atomic number to $Z^n$ with $n=4$--$5$ and the dependence on energy to $E_\gamma^{-m}$ with $m\lesssim3.5$. At very high energy the cross section falls only as $1/E_\gamma$,
-\begin{equation}
-  \sigma_\mathrm{ph}^\mathrm{HE}=\frac32\,\sigma_\mathrm{Th}\,\alpha^4\,\frac{Z^5}{\varepsilon},
-  \label{eq:m_pehe}
-\end{equation}
-but in this region the photoelectric effect is negligible compared with Compton scattering and pair production. The photoelectron is emitted preferentially perpendicular to the photon direction (dipole distribution $\propto\sin^2\theta$) at low energy, and more and more in the forward direction at higher energy~\cite[Sec.~3.5.3]{KolanoskiWermes2020}.
-
-The vacancy in the inner shell is filled by an electron from an outer shell, and the energy released is emitted either as a characteristic X-ray photon (fluorescence) or transferred to another electron, which is emitted as an Auger electron. The probability of fluorescence increases with $Z$, and that of Auger emission decreases. If the total energy of the photon is deposited in a detector, a \emph{photopeak} is seen in the measured spectrum. If, on the other hand, the fluorescence photon escapes the detector, a second peak appears below the photopeak by the energy of the escaping photon, the \emph{escape peak}~\cite[Sec.~3.5.3]{KolanoskiWermes2020}.
-
-\subsection{Compton effect}
-
-In Compton scattering the photon is scattered elastically off an electron that can be regarded as quasi-free, which is the case when $E_\gamma\gg E_B$. Energy and momentum conservation relate the energy of the scattered photon to its scattering angle $\theta_\gamma$,
-\begin{equation}
-  E'_\gamma=\frac{E_\gamma}{1+\varepsilon\,(1-\cos\theta_\gamma)},
-  \label{eq:m_compton}
-\end{equation}
-and the electron receives the kinetic energy $T=E_\gamma-E'_\gamma$. The differential cross section per free electron is given by the Klein--Nishina formula~\cite[Sec.~3.5.4]{KolanoskiWermes2020},
-\begin{equation}
-  \frac{d\sigma_C}{d\Omega_\gamma}=\frac{r_e^2}{2}\,\frac{1}{\left[1+\varepsilon(1-\cos\theta_\gamma)\right]^2}\left[1+\cos^2\theta_\gamma+\frac{\varepsilon^2(1-\cos\theta_\gamma)^2}{1+\varepsilon(1-\cos\theta_\gamma)}\right],
-  \label{eq:m_kn}
-\end{equation}
-which reduces to the Thomson cross section of Eq.~\eqref{eq:m_thomson} for $\varepsilon\to0$ and becomes more and more peaked in the forward direction with increasing energy (Fig.~\ref{fig:mat_klein}). Integrating over the solid angle gives the total cross section per electron,
-\begin{equation}
-  \sigma_C=2\pi r_e^2\left\{\frac{1+\varepsilon}{\varepsilon^2}\left[\frac{2(1+\varepsilon)}{1+2\varepsilon}-\frac{\ln(1+2\varepsilon)}{\varepsilon}\right]+\frac{\ln(1+2\varepsilon)}{2\varepsilon}-\frac{1+3\varepsilon}{(1+2\varepsilon)^2}\right\},
-  \label{eq:m_sigc}
-\end{equation}
-with the limiting cases
-\begin{equation}
-  \sigma_C\approx
-  \begin{cases}
-    \dfrac{8\pi r_e^2}{3}\,(1-2\varepsilon) & \varepsilon\ll1\ \ (\text{Thomson limit}),\\[2mm]
-    \dfrac{\pi r_e^2}{\varepsilon}\left(\ln2\varepsilon+\dfrac12\right) & \varepsilon\gg1 .
-  \end{cases}
-  \label{eq:m_sigclim}
-\end{equation}
-At high energy the cross section therefore falls roughly as $1/E_\gamma$. For an atom, the electrons act incoherently once $E_\gamma$ is well above their binding energies, so that $\sigma_C^\mathrm{atom}=Z\,\sigma_C$. At lower energies the Compton cross section drops, and coherent Rayleigh scattering takes over.
-
-The recoil electron carries the energy that a detector can register. Its maximum is reached for backscattering of the photon ($\theta_\gamma=180^\circ$), and it gives the \emph{Compton edge} in the measured spectrum, which always lies below the photopeak,
-\begin{equation}
-  T_\mathrm{max}=E_\gamma\,\frac{2\varepsilon}{1+2\varepsilon},\qquad E'_\gamma(\theta_\gamma=\pi)\to\frac{m_ec^2}{2}\quad(E_\gamma\gg m_ec^2).
-  \label{eq:m_edge}
-\end{equation}
-The energy difference between photopeak and Compton edge thus approaches $m_ec^2/2$ at high energy ~\cite[Sec.~3.5.4]{KolanoskiWermes2020}.
-
-The inverse process, the scattering of low-energy photons off high-energy electrons (inverse Compton effect), transfers energy to the photons. For small photon energies the maximum energy of the scattered photon is approximately $E'_{\gamma,\max}\approx4\gamma^2E_\gamma$, with $\gamma$ the Lorentz factor of the electron~\cite[Sec.~3.5.4]{KolanoskiWermes2020}.
-
-\subsection{Pair production}
-
-In the Coulomb field of a charge a photon can convert into an electron--positron pair. Except for very light elements this happens predominantly in the field of the nucleus, which takes up the recoil momentum with negligible energy, so the threshold is
-\begin{equation}
-  E_\gamma\approx2\,m_ec^2 .
-  \label{eq:m_thr}
-\end{equation}
-Pair production and bremsstrahlung are closely related: the two diagrams are transformed into each other by exchanging an outgoing photon and an incoming electron for an incoming photon and an outgoing positron (Bethe--Heitler processes). The cross section is therefore also affected by the screening of the nucleus by the atomic shell. In the limit of full screening, which applies at high energy, the total cross section becomes independent of the photon energy and proportional to the radiative energy loss, so that it can be expressed through the radiation length,
-\begin{equation}
-  \sigma_\mathrm{pair}\approx\frac79\,\frac{1}{X_0}\,\frac{A}{N_A\rho},\qquad
-  \lambda_\gamma=\frac{1}{n_\mathrm{atoms}\,\sigma_\mathrm{pair}}=\frac97\,X_0 .
-  \label{eq:m_pair}
-\end{equation}
-Over a path of one radiation length a photon thus converts with probability $1-e^{-7/9}=54\%$, comparable to the 63\% of the energy that an electron radiates over the same length. Pair production on atomic electrons is also possible, and it is only comparable to the nuclear process for light nuclei (both contribute about equally for hydrogen); its threshold is higher. Together, bremsstrahlung and pair production determine the development of electromagnetic showers at high energies~\cite[Sec.~3.5.5]{KolanoskiWermes2020}.
-
 \subsection{Dependence on photon energy and atomic number}
 
-The three processes depend differently on $E_\gamma$ and $Z$ (Table~\ref{tab:mat_photon_scaling}). The strong decrease of the photoelectric effect with energy means that Compton scattering takes over from a certain energy, and from the threshold of pair production on pair production dominates. Because the photoelectric effect and pair production both depend more strongly on $Z$ than Compton scattering, the region in which Compton scattering dominates becomes narrower with increasing $Z$ (Fig.~\ref{fig:mat_regions}). For silicon ($Z=14$) it extends roughly from 60~keV to 15~MeV, whereas for lead it is limited to about 0.6--4~MeV. In this region around 1~MeV the absorption of photons has a minimum, so radiation of this energy is difficult to shield~\cite[Sec.~3.5.6]{KolanoskiWermes2020}.
-
-\begin{table}[htbp]
-  \centering
-  \caption{Approximate dependence of the photon cross sections on the atomic number and the photon energy~\cite[Sec.~3.5.6]{KolanoskiWermes2020}. The first row is valid only in a limited region just above the K-edge.}
-  \label{tab:mat_photon_scaling}
-  \begin{tabular}{lcc}
-    \hline
-    Process & $Z$ dependence & $E_\gamma$ dependence\\
-    \hline
-    Photoelectric effect                        & $Z^n$, $n\approx4$--$5$ & $E_\gamma^{-k}$, $k\lesssim3.5$\\
-    Photoelectric effect, $E_\gamma\to\infty$   & $Z^5$                   & $E_\gamma^{-1}$\\
-    Compton effect                              & $Z$                     & $1/E_\gamma$ for $E_\gamma\gg m_ec^2$\\
-    Pair production                             & $Z^2$                   & approximately constant at high energy\\
-    \hline
-  \end{tabular}
-\end{table}
-
-\newpage
+The three processes depend differently on $E_\gamma$ and $Z$. The strong decrease of the photoelectric effect with energy means that Compton scattering takes over from a certain energy, and from the threshold of pair production on pair production dominates. Because the photoelectric effect and pair production both depend more strongly on $Z$ than Compton scattering, the region in which Compton scattering dominates becomes narrower with increasing $Z$ (Fig.~\ref{fig:mat_regions}). For silicon ($Z=14$) it extends roughly from 60~keV to 15~MeV, whereas for lead it is limited to about 0.6--4~MeV. In this region around 1~MeV the absorption of photons has a minimum, so radiation of this energy is difficult to shield~\cite[Sec.~3.5.6]{KolanoskiWermes2020}.
 
 \begin{figure}[htbp]
   \centering

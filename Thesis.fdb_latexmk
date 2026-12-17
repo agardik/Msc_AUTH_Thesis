@@ -1,18 +1,18 @@
 # Fdb version 4
-["bibtex Thesis"] 1797432858.82117 "Thesis.aux" "Thesis.bbl" "Thesis" 1797432886.72131 0
+["bibtex Thesis"] 1797517089.97869 "Thesis.aux" "Thesis.bbl" "Thesis" 1797517119.15847 0
   "./Bibliography.bib" 1797186710 19262 ba6f25fd1c55b62728af34a272610855 ""
   "/usr/local/texlive/2026/texmf-dist/bibtex/bst/acmart/ACM-Reference-Format.bst" 1748720794 93560 12e0ced1522ea2bfa9b2fb12855c7e9e ""
-  "Thesis.aux" 1797432861.00238 55101 418639c7f13e80212901233583873067 "xelatex"
+  "Thesis.aux" 1797517092.37349 51594 9767f81ea079e3bde6cde3e4e8b998fa "xelatex"
   (generated)
   "Thesis.bbl"
   "Thesis.blg"
   (rewritten before read)
-["xdvipdfmx"] 1797432861.4079 "Thesis.xdv" "Thesis.pdf" "Thesis" 1797432886.72361 0
-  "Thesis.xdv" 1797432861.00708 1772312 5aa8e238b997705ebbcbb2b45bcbee50 "xelatex"
+["xdvipdfmx"] 1797517092.91114 "Thesis.xdv" "Thesis.pdf" "Thesis" 1797517119.16146 0
+  "Thesis.xdv" 1797517092.37859 1645056 32ff726c3194474b7a33994a2e112de1 "xelatex"
   (generated)
   "Thesis.pdf"
   (rewritten before read)
-["xelatex"] 1797432858.94582 "Thesis.tex" "Thesis.xdv" "Thesis" 1797432886.72143 2
+["xelatex"] 1797517090.15392 "Thesis.tex" "Thesis.xdv" "Thesis" 1797517119.15859 2
   "/usr/local/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/symbol/psyr.tfm" 1136768653 1408 5937f58aa508ea2cea4901c07d10f5fe ""
   "/usr/local/texlive/2026/texmf-dist/fonts/tfm/adobe/zapfding/pzdr.tfm" 1136768653 1528 f853c4d1b4e0550255e02831fdc8496f ""
@@ -206,13 +206,13 @@
   "/usr/local/texlive/2026/texmf-dist/web2c/texmf.cnf" 1770478701 43630 e9fa012910491fe5ae08a72c3c2997a7 ""
   "/usr/local/texlive/2026/texmf-var/web2c/xetex/xelatex.fmt" 1797192461 5948559 5d42243900d56373107886bfe76228ae ""
   "/usr/local/texlive/2026/texmf.cnf" 1774209515 577 648cd9f92f9c0eac486f4c71c85cfbbe ""
-  "Chapters/1.Neutron Science and the European Spallation Source.tex" 1797432595.36715 9954 352851c3c356ea36e249c2489b4d399a ""
-  "Chapters/2.Interaction of Radiation with Matter.tex" 1797432640.81482 23159 ab6b68ba9e02cea70c0f40c00e25eb89 ""
-  "Chapters/3.Principles of Gaseous Detectors.tex" 1797432660.49511 18781 e1e4ecf2c46d103981cdf319a875dbb1 ""
-  "Chapters/4.MPGDs for Neutron Detection.tex" 1797432679.56288 20953 06151fe9a3f7709a9561807062e4ace9 ""
-  "Chapters/5.Monte Carlo Simulation and Geant4.tex" 1797432714.92916 25214 4a2aaee2737ae67f275a5050855cf086 ""
-  "Chapters/6.The Micromegas NFM Simulation Framework.tex" 1797432735.9488 40802 811297d4bc4bb39f926ae05cd56760e3 ""
-  "Chapters/7.Experimentation.tex" 1797432782.34929 47627 58a7fee26ff6b31d135700f854af687a ""
+  "Chapters/1.Neutron Science and the European Spallation Source.tex" 1797516904.8303 9773 1ff86ff7e9bc6493d94ff2010afc5e00 ""
+  "Chapters/2.Interaction of Radiation with Matter.tex" 1797516924.09296 12677 9ef418e22aaef6a16d0d74bc6fb754ff ""
+  "Chapters/3.Principles of Gaseous Detectors.tex" 1797516945.72642 16142 8ccdfb74f8cc290e9cff692b002ad378 ""
+  "Chapters/4.MPGDs for Neutron Detection.tex" 1797516965.80402 20965 7a5518bf77854ef91e999b525d13eec1 ""
+  "Chapters/5.Monte Carlo Simulation and Geant4.tex" 1797516991.70236 24911 8cb03bd451b080cbfdcafdfc97331d32 ""
+  "Chapters/6.The Micromegas NFM Simulation Framework.tex" 1797517011.51075 40807 7990503b398fadda273713ec1f4540ca ""
+  "Chapters/7.Experimentation.tex" 1797517038.36672 47603 d9c43c2e058d7b833cc4c97eef35ea00 ""
   "Chapters/8.Conclusions.tex" 1797186714 57 a97bf5790ff6b7e555be14cac088846a ""
   "Figures/4_strips_high_res_Dose_trans.png" 1797186712 195104 ad579184cd7a5eb9e856a22d36ecaec4 ""
   "Figures/Det23_trans.png" 1797186714 940975 62b36819f38c00e2a17d5fd5746934ba ""
@@ -259,14 +259,14 @@
   "Figures/urwell_cleanroom.jpg" 1797186712 389163 f3336e64e0aae3ccfa09ef85f4f5af79 ""
   "Figures/urwell_ultrasonic_panel.jpg" 1797186712 524174 dc050a613ef05c48972082a30fda772e ""
   "Figures/vmm_top.jpg" 1797186712 357387 dcd644ce62bbee94621eb8aec0f7d8f9 ""
-  "Thesis.aux" 1797432861.00238 55101 418639c7f13e80212901233583873067 "xelatex"
-  "Thesis.bbl" 1797432858.94154 20979 9042c00cbf1a38ec46d69d71b8cc1fcf "bibtex Thesis"
+  "Thesis.aux" 1797517092.37349 51594 9767f81ea079e3bde6cde3e4e8b998fa "xelatex"
+  "Thesis.bbl" 1797517090.149 20979 9042c00cbf1a38ec46d69d71b8cc1fcf "bibtex Thesis"
   "Thesis.cls" 1797186714 12171 9289c82cdabdd664932e9c9bd3d2c4d6 ""
-  "Thesis.lof" 1797432861.00677 8920 305fdcbefd7267aea926ea849327d7ef "xelatex"
-  "Thesis.lot" 1797432861.00703 3123 0cfae5597b6769c741aafc3b648928b4 "xelatex"
-  "Thesis.out" 1797432861.00613 19982 e47d1c2288ddcb8c38180b10a71b5071 "xelatex"
-  "Thesis.tex" 1797192734.10162 9396 22bf2387cbe5d2a6f7244528f170c961 ""
-  "Thesis.toc" 1797432861.00645 9519 3500d2de19a870faa4140923e25090de "xelatex"
+  "Thesis.lof" 1797517092.37842 8918 5f7d859f51abd57192e58f1af9dc3777 "xelatex"
+  "Thesis.lot" 1797517092.3785 2836 a357419db513c1d41505a7ba0ee2b10e "xelatex"
+  "Thesis.out" 1797517092.37784 18394 5a28f409399587f8bda4db1431e075bb "xelatex"
+  "Thesis.tex" 1797517068.8478 9309 b96716226fe7910239dde3238e138f8a ""
+  "Thesis.toc" 1797517092.37838 8656 443a2538f8f34fccfcde9c56bf3bfc2f "xelatex"
   "lstpatch.sty" 1797186714 13038 8661d088ac62bbb6c48610e50ea35872 ""
   (generated)
   "Thesis.aux"

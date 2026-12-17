@@ -5,9 +5,9 @@
 \section{Why Neutrons?}
 \label{sec:neutron-science}
 
-Neutron scattering is an established experimental technique for investigating the structure and dynamics of matter on microscopic length and time scales. It is used across many different fields, including condensed-matter physics, chemistry, biology, materials science, engineering, and geoscience. The usefulness of neutrons follows from a combination of its intrinsic properties. 
+To study matter at the atomic scale, conventional tools like X-rays and electrons can often fall short. They can either struggle to penetrate dense materials or be unable to distinguish important details about the material altogether. The use of neutrons can overcome such limitations. Neutron scattering is an established experimental technique for investigating the structure and dynamics of matter on microscopic length and time scales. It is used across many different fields, including condensed-matter physics, chemistry, biology, materials science, engineering, and geoscience. The usefulness of neutrons comes from a combination of their intrinsic properties. 
 
-Because neutrons carry no electric charge, they can penetrate comparatively deeply into many materials because they do not interact with the electron cloud surrounding the atoms of that material. This makes it possible to probe bulk samples. Neutron scattering also is sensitive to the nuclear species and isotopes, rather than simply on the number of electrons. Consequently, neutrons can distinguish isotopes, and can be especially useful for determining the positions of light elements such as hydrogen in the presence of heavier atoms. Their magnetic dipole moment additionally makes them sensitive to magnetic ordering and spin correlations in materials.
+Because neutrons carry no electric charge, they can penetrate comparatively deeply into many materials. This is because they do not interact with the electron cloud surrounding the atoms of that material. This makes it possible to probe bulk samples. Neutron scattering is also sensitive to the difference in nuclear isotopes, rather than simply on the number of electrons. Consequently, neutrons can distinguish isotopes, and can be especially useful for determining the positions of light elements such as hydrogen in the presence of heavier atoms. Their magnetic dipole moment additionally makes them sensitive to magnetic ordering and spin correlations in materials.
 
 Neutron energies used in scattering experiments are often comparable to characteristic energies of atomic motions and collective excitations in condensed matter. Their associated de Broglie wavelengths can also be comparable to interatomic spacings. For a non-relativistic neutron of mass $m_n$, kinetic energy $E_n$ and momentum $p$, the wavelength is
 \begin{equation}
@@ -15,20 +15,20 @@ Neutron energies used in scattering experiments are often comparable to characte
     = \frac{h}{\sqrt{2m_n E_n}},
     \label{eq:neutron-debroglie}
 \end{equation}
-where $h$ is Planck's constant. This relationship connects the neutron energy spectrum to the length scales accessible to an experiment.\cite{Dronskowski2024,TrouwPrice1999}.
+where $h$ is Planck's constant.\cite{Dronskowski2024,TrouwPrice1999}.
 
-The scientific value of a neutron experiment depends not only on the detector and sample, but also on the properties of the neutron beam delivered to the instrument. The beam intensity, wavelength distribution, time structure, and spatial profile must be characterised well enough for data to be interpreted reliably. Neutron beam monitors provide this information during commissioning and operation, and form the principal motivation for the work presented in this thesis.
+The scientific value of a neutron experiment depends not only on the detector and sample, but also on the properties of the neutron beam delivered to the instrument. The beam intensity, wavelength distribution, time structure, and spatial profile must be characterised very well. Neutron beam monitors provide this information during commissioning and operation, and form the principal motivation for the work presented in this thesis.
 
 \section{Accelerator-Driven Neutron Sources}
 \label{sec:spallation-sources}
 
-Intense neutron beams for scientific research are commonly produced using either nuclear reactors or accelerator-driven spallation sources. In a reactor source, neutrons are generated primarily through nuclear fission and are transported from the reactor core to the experimental instruments after moderation. In a spallation source, a high-energy proton beam strikes a heavy target material. The proton--nucleus interactions initiate nuclear cascades and release many neutrons from the target nuclei. The neutrons then undergo moderation, reflection, and transport before reaching the instruments \cite{ESS_TDR_2013,Dronskowski2024}.
+Intense neutron beams for scientific research are commonly produced using either nuclear reactors or accelerator-driven spallation sources. In a reactor source, neutrons are generated primarily through nuclear fission and are transported from the reactor core to the experimental instruments after moderation. In a spallation source, a high-energy proton beam strikes a heavy target material. The proton--nucleus interactions initiate nuclear cascades and release many neutrons from the target nuclei. The neutrons then are moderated by a suitable moderator and transported to the instruments by the beamline \cite{ESS_TDR_2013,Dronskowski2024}.
 
 In the ESS design, protons are accelerated by a linear accelerator and directed onto a rotating tungsten target. The target station is engineered to handle the thermal load associated with the high-power proton beam. Neutrons emerging from the target initially have energies much higher than those generally required for neutron-scattering experiments. A moderator--reflector assembly surrounding the target reduces their energies and helps direct useful neutron flux towards the beam ports. Water and cryogenic hydrogen systems are used to provide neutron spectra suitable for different experimental needs.
 
 The spallation target generates neutrons through high-energy nuclear interactions, whereas the moderator changes their energy distribution through scattering. The resulting neutron spectrum depends on the target, moderator materials and geometry, and the position and direction at which the beam is extracted. Instrument beamlines then use components such as neutron guides, apertures, and choppers to deliver a beam appropriate for a given experiment.
 
-A pulsed spallation source also provides a useful time reference. If the time at which a neutron pulse is produced is known, the neutron energy can be inferred from its time of flight over a known path length. For a flight path of length $L$ and a non-relativistic neutron with kinetic energy $E_n$, the flight time $t$ is
+A pulsed spallation source also provides a useful timing reference. If the time at which a neutron pulse is produced is known, the neutron energy can be inferred from its time of flight over a known path length. For a flight path of length $L$ and a non-relativistic neutron with kinetic energy $E_n$, the flight time $t$ is
 \begin{equation}
     t = \frac{L}{v}
       = L\sqrt{\frac{m_n}{2E_n}},
@@ -39,9 +39,9 @@ where $v$ is the neutron speed. Equivalently, a measured time of flight can be u
 \section{The European Spallation Source}
 \label{sec:ess-overview}
 
-The European Spallation Source (ESS) is an international research facility located in Lund, Sweden. Its data management and software centre is located in Denmark. The project is a collaboration involving 13 European member countries and research institutes across Europe and beyond. Its purpose is to provide an intense accelerator-based neutron source for experiments that investigate the structure and behaviour of matter at atomic and molecular scales.
+The European Spallation Source (ESS) is an international research facility located in Lund, Sweden. The project is a collaboration involving 13 European member countries and research institutes across Europe and beyond. Its purpose is to provide an intense accelerator-based neutron source for experiments that investigate the structure and behaviour of matter at atomic and molecular scales.
 
-ESS is designed around a high-power proton linear accelerator, a target station, a moderator--reflector system, and a suite of neutron instruments and supporting facilities. The accelerator produces proton pulses that are transported to the target, where spallation generates neutrons. The neutrons are moderated and extracted through beam ports into the instrument halls. Each instrument uses a beamline and a detector system suited to the measurement technique it supports.
+ESS is designed around a high-power proton linear accelerator, a target station, a moderator--reflector system, and a suite of neutron instruments and supporting facilities. 
 
 The principal design parameters relevant to neutron beam delivery are summarised in Table~\ref{tab:ess-baseline-parameters}. These values describe the intended operating configuration of the source.
 
@@ -74,7 +74,7 @@ The ESS instrument suite is intended to support broad and varied scientific work
 \section{Beam Monitors}
 \label{sec:neutron-beam-monitors}
 
-A neutron beam monitor is a detector designed to sample the neutron beam while perturbing it as little as reasonably possible. This requirement distinguishes a beam monitor from a detector intended to absorb or measure as large a fraction of the incident beam as possible. In many applications, most neutrons must continue downstream to the sample or to another instrument component. Beam monitors therefore commonly use a low detection efficiency and strive to be less 'bulky'.
+A neutron beam monitor is a detector designed to sample the neutron beam while perturbing it as little as reasonably possible. This requirement distinguishes a beam monitor from other types of detector that intend to absorb or measure as large a fraction of the incident beam as possible. In many applications, most neutrons must continue downstream to the sample or to another instrument component. Beam monitors therefore commonly use a low detection efficiency and strive to be less 'bulky'.
 
 Monitor measurements serve several complementary purposes. They can be used to normalise sample data to changes in incident intensity, measure transmission through a sample or component, characterise the source and moderator during commissioning, diagnose the operation of choppers, and establish time or wavelength references along a beamline. Depending on the use case, monitors may be positioned near the source, downstream of selected choppers, upstream of a sample, or after a sample to measure transmitted flux. A spatially resolving monitor can also provide information about the beam profile and its stability.
 

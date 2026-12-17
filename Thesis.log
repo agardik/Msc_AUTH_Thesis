@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.13)  16 DEC 2026 15:54
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.13)  17 DEC 2026 15:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1682,7 +1682,7 @@ Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \@float@everytoks=\toks55
 \@floatcapt=\box138
 )
-Package hyperref Info: Option `colorlinks' set `false' on input line 31.
+Package hyperref Info: Option `colorlinks' set `false' on input line 30.
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/enumitem/enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
@@ -1704,26 +1704,26 @@ LaTeX Warning: Label `fig:placeholder' multiply defined.
 )
 \openout1 = `Thesis.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 52.
-LaTeX Font Info:    ... okay on input line 52.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 51.
+LaTeX Font Info:    ... okay on input line 51.
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
@@ -1735,7 +1735,7 @@ Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 Package caption Info: rotating package is loaded.
 Package caption Info: End \AtBeginDocument code.
 \c@lstlisting=\count396
-Package hyperref Info: Link coloring OFF on input line 52.
+Package hyperref Info: Link coloring OFF on input line 51.
 
 (./Thesis.out) (./Thesis.out)
 \@outlinefile=\write4
@@ -1748,67 +1748,67 @@ Package fontspec Info:
 
 \symlegacymaths=\mathgroup6
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 52.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 52.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 52.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 52.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 52.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 52.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 52.
-LaTeX Font Info:    Redeclaring math accent \check on input line 52.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 52.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 52.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 52.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 52.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 52.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 51.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 51.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 51.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 51.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 51.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 51.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 51.
+LaTeX Font Info:    Redeclaring math accent \check on input line 51.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 51.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 51.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 51.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 51.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 51.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 52.
+(Font)              `operators' in the math version `normal' on input line 51.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/LinLibertine(0)/m/n on input line 52
+(Font)                  OT1/cmr/m/n --> TU/LinLibertine(0)/m/n on input line 51
 .
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 52.
+(Font)              `operators' in the math version `bold' on input line 51.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  OT1/cmr/bx/n --> TU/LinLibertine(0)/m/n on input line 5
-2.
+1.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  TU/LinLibertine(0)/m/n --> TU/LinLibertine(0)/m/n on in
-put line 52.
+put line 51.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
 (Font)                  OT1/cmr/m/it --> TU/LinLibertine(0)/m/it on input line 
-52.
+51.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
 (Font)                  OT1/cmr/bx/n --> TU/LinLibertine(0)/b/n on input line 5
-2.
+1.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/LinBiolinum(0)/m/n on input line 52
+(Font)                  OT1/cmss/m/n --> TU/LinBiolinum(0)/m/n on input line 51
 .
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
 (Font)                  OT1/cmtt/m/n --> TU/LinLibertine(5)/m/n on input line 5
-2.
+1.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
 (Font)                  TU/LinLibertine(0)/m/n --> TU/LinLibertine(0)/b/n on in
-put line 52.
+put line 51.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> TU/LinLibertine(0)/b/it on input line
- 52.
+ 51.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
 (Font)                  OT1/cmss/bx/n --> TU/LinBiolinum(0)/b/n on input line 5
-2.
+1.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 (Font)                  OT1/cmtt/m/n --> TU/LinLibertine(5)/b/n on input line 5
-2.
+1.
 
 ------------------------------------------------------------------------------
  Title Page
@@ -1816,17 +1816,17 @@ LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 File: Figures/Logo_AUTH.png Graphic file (type bmp)
 <Figures/Logo_AUTH.png>
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
+(Font)              scaled to size 12.0pt on input line 69.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/b/n' will be
-(Font)              scaled to size 12.0pt on input line 70.
+(Font)              scaled to size 12.0pt on input line 69.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 20.74pt on input line 70.
+(Font)              scaled to size 20.74pt on input line 69.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/b/n' will be
-(Font)              scaled to size 20.74pt on input line 70.
+(Font)              scaled to size 20.74pt on input line 69.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 17.28pt on input line 70.
+(Font)              scaled to size 17.28pt on input line 69.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 14.4pt on input line 70.
+(Font)              scaled to size 14.4pt on input line 69.
 [1
 
 
@@ -1836,39 +1836,36 @@ LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
  Declaration of Authorship
 ------------------------------------------------------------------------------
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/b/n' will be
-(Font)              scaled to size 10.95pt on input line 113.
+(Font)              scaled to size 10.95pt on input line 112.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 6.0pt on input line 113.
+(Font)              scaled to size 6.0pt on input line 112.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 5.0pt on input line 113.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 113
+(Font)              scaled to size 5.0pt on input line 112.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 112
 .
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 113
+LaTeX Font Info:    Trying to load font information for U+msb on input line 112
 .
 
 (/usr/local/texlive/2026/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Underfull \hbox (badness 10000) in paragraph at lines 113--113
+Underfull \hbox (badness 10000) in paragraph at lines 112--112
 
  []
 
 [1
 
-]
-LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/it' will be
-(Font)              scaled to size 10.95pt on input line 122.
- [2
+] [2
 
 ]
 ------------------------------------------------------------------------------
  Abstract Page
 ------------------------------------------------------------------------------
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/it' will be
-(Font)              scaled to size 20.74pt on input line 134.
+(Font)              scaled to size 20.74pt on input line 133.
 [3
 
 ]
@@ -1882,16 +1879,19 @@ LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/it' will be
  Table of Contents
 ------------------------------------------------------------------------------
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 24.88pt on input line 160.
+(Font)              scaled to size 24.88pt on input line 159.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/b/n' will be
-(Font)              scaled to size 24.88pt on input line 160.
+(Font)              scaled to size 24.88pt on input line 159.
 (./Thesis.toc
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
 (Font)              scaled to size 8.0pt on input line 12.
  [5
 
 
-] [6])
+]
+LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/it' will be
+(Font)              scaled to size 10.95pt on input line 86.
+ [6])
 \tf@toc=\write5
 \openout5 = `Thesis.toc'.
 
@@ -1938,9 +1938,9 @@ and the leakage current (dashed
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/sl' in size <14.4> not ava
 ilable
 (Font)              Font shape `TU/LinLibertine(0)/m/it' tried instead on input
- line 188.
+ line 187.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/it' will be
-(Font)              scaled to size 14.4pt on input line 188.
+(Font)              scaled to size 14.4pt on input line 187.
 [13
 
 ] (./Chapters/1.Neutron Science and the European Spallation Source.tex
@@ -1966,98 +1966,80 @@ Chapter 2.
 ------------------------------------------------------------------------------
 [5
 
-] [6] [7]
-
-LaTeX Warning: Reference `tab:mat_bbpar' on page 8 undefined on input line 79.
-
+] [6]
 File: Figures/mat_bb.png Graphic file (type bmp)
 <Figures/mat_bb.png>
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 86.
-[8]
+(Font)              scaled to size 7.0pt on input line 84.
+ [7] [8]
 File: Figures/mat_bragg.png Graphic file (type bmp)
 <Figures/mat_bragg.png>
 
-Overfull \hbox (15.75647pt too wide) in paragraph at lines 121--123
+Overfull \hbox (15.75647pt too wide) in paragraph at lines 119--121
 \TU/LinLibertine(0)/m/n/10.95 For particle detection three processes dominate t
 he interaction of photons with matter (Fig. []2.3[]) [[],
  []
 
-[9] [10]
-
-LaTeX Warning: Reference `fig:mat_klein' on page 11 undefined on input line 174
-.
-
-[11] [12] [13]
+[9]
 File: Figures/mat_photon_diagrams.png Graphic file (type bmp)
 <Figures/mat_photon_diagrams.png>
 File: Figures/mat_regions.png Graphic file (type bmp)
 <Figures/mat_regions.png>
-) (./Chapters/3.Principles of Gaseous Detectors.tex [14]
+) (./Chapters/3.Principles of Gaseous Detectors.tex [10]
 Chapter 3.
 ------------------------------------------------------------------------------
  3 Principles of Gaseous Detectors
 ------------------------------------------------------------------------------
 File: Figures/gd_principle.png Graphic file (type bmp)
 <Figures/gd_principle.png>
-[15
+[11
 
 ]
+Overfull \hbox (11.66357pt too wide) in paragraph at lines 65--66
+[]\TU/LinLibertine(0)/m/n/10.95 Besides this, the other phenomenon that contrib
+utes is Electron attachment. Atoms and molecules
+ []
 
-LaTeX Warning: Reference `fig:gd_countingtube' on page 16 undefined on input li
-ne 38.
-
-[16]
+[12]
 File: Figures/gd_attachment.png Graphic file (type bmp)
 <Figures/gd_attachment.png>
- [17]
-
-LaTeX Warning: Reference `fig:gd_townsend' on page 18 undefined on input line 9
-1.
-
+ [13]
 File: Figures/gd_avalance.png Graphic file (type bmp)
 <Figures/gd_avalance.png>
-[18]
 File: Figures/gd_regions.png Graphic file (type bmp)
 <Figures/gd_regions.png>
 
-Underfull \hbox (badness 4024) in paragraph at lines 130--130
+Underfull \hbox (badness 4024) in paragraph at lines 131--131
 []|\TU/LinLibertine(0)/m/n/10.95 Limited proportion-
  []
 
-[19]
+[14] [15]
 File: Figures/gd_micromegas.png Graphic file (type bmp)
 <Figures/gd_micromegas.png>
- [20] [21]
-Overfull \hbox (1.17838pt too wide) in paragraph at lines 188--189
-\TU/LinLibertine(0)/m/n/10.95 In a wire chamber with gas amplification, the sig
-nal formation differs strongly from the parallel-
- []
-
-[22]
+ [16]
 File: Figures/gd_wpot.png Graphic file (type bmp)
 <Figures/gd_wpot.png>
-) (./Chapters/4.MPGDs for Neutron Detection.tex [23]
+) (./Chapters/4.MPGDs for Neutron Detection.tex [17] [18]
 Chapter 4.
 ------------------------------------------------------------------------------
  4 Neutron Beam Monitors
 ------------------------------------------------------------------------------
-[24
+[19
 
-] [25] [26]
+] [20] [21]
 Overfull \hbox (2.8647pt too wide) in paragraph at lines 85--87
 \TU/LinLibertine(0)/m/n/10.95 For the thermal neutrons considered here, with a 
 characteristic kinetic energy of about 25.3 meV,
  []
 
-[27] [28]) (./Chapters/5.Monte Carlo Simulation and Geant4.tex [29]
+[22] [23]) (./Chapters/5.Monte Carlo Simulation and Geant4.tex [24]
 Chapter 5.
 ------------------------------------------------------------------------------
  5 Monte Carlo Simulation and Geant4
 ------------------------------------------------------------------------------
-[30
+[25
 
-] [31] [32] [33]
+] [26] [27] [28]
 LaTeX Font Info:    Font shape `TU/LinLibertine(5)/m/n' will be
 (Font)              scaled to size 10.95pt on input line 76.
 
@@ -2073,7 +2055,7 @@ Overfull \hbox (43.12416pt too wide) in paragraph at lines 80--81
 List
  []
 
-[34] [35]
+[29] [30]
 ! Undefined control sequence.
 l.130     Hadron elastic    & \textt
                                     {HadronElasticPhysicsHP} (local)
@@ -2164,7 +2146,7 @@ misspelled it (e.g., `\hobx'), type `I' and the correct
 spelling (e.g., `I\hbox'). Otherwise just continue,
 and I'll forget about whatever was undefined.
 
-[36] [37]) (./Chapters/6.The Micromegas NFM Simulation Framework.tex [38]
+[31] [32]) (./Chapters/6.The Micromegas NFM Simulation Framework.tex [33]
 Chapter 6.
 ------------------------------------------------------------------------------
  6 NFM Simulation
@@ -2175,12 +2157,12 @@ Overfull \hbox (10.67566pt too wide) in paragraph at lines 13--14
 e Neutron Flux Monitor (NFM), the Micromegas-
  []
 
-[39
+[34
 
 ]
 File: Figures/Det23_trans.png Graphic file (type bmp)
 <Figures/Det23_trans.png>
- [40] [41]
+ [35] [36]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2236,10 +2218,10 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/drift_gap.png Graphic file (type bmp)
 <Figures/drift_gap.png>
-[42] [43
+[37] [38
 
 
-] [44] [45]
+] [39] [40]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2274,7 +2256,7 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/Drift_trans.png Graphic file (type bmp)
 <Figures/Drift_trans.png>
-[46] [47] [48]
+[41] [42] [43]
 Overfull \hbox (27.69319pt too wide) in paragraph at lines 351--361
  [][] 
  []
@@ -2284,7 +2266,7 @@ Overfull \hbox (7.81738pt too wide) in paragraph at lines 372--381
  [][] 
  []
 
-[49]
+[44]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2336,7 +2318,7 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/4_strips_high_res_Dose_trans.png Graphic file (type bmp)
 <Figures/4_strips_high_res_Dose_trans.png>
-[50]
+[45]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2390,7 +2372,7 @@ File: Figures/edep_vs_x.png Graphic file (type bmp)
 <Figures/edep_vs_x.png>
 File: Figures/gamma_spectra_by_volume_log.png Graphic file (type bmp)
 <Figures/gamma_spectra_by_volume_log.png>
-[51]) (./Chapters/7.Experimentation.tex [52]
+[46]) (./Chapters/7.Experimentation.tex [47]
 Chapter 7.
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
@@ -2407,12 +2389,12 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 ------------------------------------------------------------------------------
  7 $\mu $-RWELL Beam Monitor Testing
 ------------------------------------------------------------------------------
-[53
+[48
 
-] [54] [55] [56]
+] [49] [50] [51]
 LaTeX Font Info:    Font shape `TU/LinLibertine(5)/m/n' will be
 (Font)              scaled to size 10.0pt on input line 130.
- [57]
+ [52]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2500,9 +2482,9 @@ File: Figures/RMM.jpg Graphic file (type bmp)
 <Figures/RMM.jpg>
 File: Figures/IMG20260720160503.jpg Graphic file (type bmp)
 <Figures/IMG20260720160503.jpg>
-[58
+[53
 
-] [59
+] [54
 
 ]
 
@@ -2562,7 +2544,7 @@ l.326     \end{tikzpicture}}
                             
 (That was another \errmessage.)
 
-[60]
+[55]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2614,7 +2596,7 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/urwell_ultrasonic_panel.jpg Graphic file (type bmp)
 <Figures/urwell_ultrasonic_panel.jpg>
-[61] [62]
+[56] [57]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2718,7 +2700,7 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/Run_31_mult.png Graphic file (type bmp)
 <Figures/Run_31_mult.png>
-[63] [64]
+[58] [59]
 Underfull \hbox (badness 10000) in paragraph at lines 528--529
 []|\TU/LinLibertine(0)/m/n/10 neighbour
  []
@@ -2728,10 +2710,10 @@ Underfull \hbox (badness 10000) in paragraph at lines 529--530
 []|\TU/LinLibertine(0)/m/n/10 neighbour
  []
 
-[65]
+[60]
 File: Figures/sigma_obs_vs_slit_width.png Graphic file (type bmp)
 <Figures/sigma_obs_vs_slit_width.png>
- [66]
+ [61]
 
 ! Package caption Error: `scriptsize' undefined in families `caption'.
 
@@ -2800,18 +2782,18 @@ If that doesn't work, type  X <return>  to quit.
 
 File: Figures/Run_34_CoG_impr.png Graphic file (type bmp)
 <Figures/Run_34_CoG_impr.png>
-) (./Chapters/8.Conclusions.tex [67] [68]
+) (./Chapters/8.Conclusions.tex [62] [63]
 Chapter 8.
 ------------------------------------------------------------------------------
  8 Conclusions \& Future Work
 ------------------------------------------------------------------------------
-) [69
+) [64
 
 ]
 ------------------------------------------------------------------------------
  Bibliography
 ------------------------------------------------------------------------------
-(./Thesis.bbl [70
+(./Thesis.bbl [65
 
 
 ]
@@ -2823,28 +2805,25 @@ Underfull \hbox (badness 2781) in paragraph at lines 276--285
 ][][][] [] [][][] [] [][][][][][][][][][][] [] [][][][][][][][][][][][] []
  []
 
-[71] [72]) [73] (./Thesis.aux)
+[66] [67]) [68] (./Thesis.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
 
 
-LaTeX Warning: There were undefined references.
-
-
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `Thesis.out' has not changed.
-(rerunfilecheck)             Checksum: E47D1C2288DDCB8C38180B10A71B5071;19982.
+(rerunfilecheck)             Checksum: 5A28F409399587F8BDA4DB1431E075BB;18394.
  ) 
 Here is how much of TeX's memory you used:
- 41165 strings out of 468168
- 859104 string characters out of 5432814
- 1205517 words of memory out of 5000000
- 69226 multiletter control sequences out of 15000+600000
+ 41142 strings out of 468168
+ 858705 string characters out of 5432814
+ 1202945 words of memory out of 5000000
+ 69203 multiletter control sequences out of 15000+600000
  644271 words of font info for 156 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  98i,12n,108p,13210b,982s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on Thesis.xdv (87 pages, 1772312 bytes).
+Output written on Thesis.xdv (82 pages, 1645056 bytes).

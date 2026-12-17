@@ -1,10 +1,10 @@
 \chapter{Neutron Beam Monitors}
 \label{methodology}
 
-Neutron scattering experiments measure how many neutrons reach the detector as a function of the scattering angle and the neutron wavelength. To interpret such a measurement, the number of neutrons that arrive at the sample must be known. This is the task of neutron beam monitors: detectors that are placed in the neutron beam and measure its intensity, and in some cases its position, profile and timing, without disturbing the experiment. This chapter explains why such monitors are needed at the European Spallation Source (ESS)~\cite{Garoby2018}, which requirements they must fulfil, and which detector technologies are used or developed for them. It ends with the two monitors studied in this thesis.
+Neutron scattering experiments measure how many neutrons reach the detector as a function of the scattering angle and the neutron wavelength. To interpret such a measurement, the nature of neutron beam that arrives at the sample must be known. This is the task of neutron beam monitors: detectors that are placed in the neutron beam and measure its intensity, and in some cases its position, profile and timing, without disturbing the experiment. This chapter explains why such monitors are needed at the European Spallation Source (ESS)~\cite{Garoby2018}, which requirements they must fulfil, and which detector technologies are used or developed for them. It ends with the two monitors studied in this thesis.
 
 %==================================================================
-\section{The role of beam monitors at a spallation source}
+\section{The Role of Beam Monitors at a Spallation Source}
 \label{sec:bm_role}
 
 ESS is a long-pulse spallation source. The proton accelerator delivers pulses of 2.86~ms length at a repetition rate of 14~Hz~\cite{Issa2017}, which strike a tungsten target and produce neutrons that are moderated and guided to the instruments. Most instruments are time-of-flight instruments: the neutron wavelength is deduced from the time $t$ a neutron needs to travel a flight path $L$ from the source to the detector,
@@ -12,7 +12,7 @@ ESS is a long-pulse spallation source. The proton accelerator delivers pulses of
   \lambda=\frac{h\,t}{m_nL},
   \label{eq:bm_tof}
 \end{equation}
-with $h$ the Planck constant and $m_n$ the neutron mass. A beam monitor therefore has to resolve the time structure of the pulse, not only count neutrons.
+with $h$ the Planck constant and $m_n$ the neutron mass. A beam monitor therefore has to have the ability to resolve the time structure of the pulse.
 
 Beam monitors can serve several purposes along the beamline.
 % \begin{itemize}
@@ -52,16 +52,16 @@ The beam monitor also often times resides in a harsh environment. Thus it must b
 In practice there doesn't exist one beam monitor apparatus that can fulfill all these stringent requirements simultaneously to a satisfactory level. Thus usually a combination of beam monitors is used in a real beam line, to characterize the real beam.
 
 %==================================================================
-\section{Beam monitor technologies}
+\section{Beam Monitor Technologies}
 \label{sec:bm_tech}
 
-Neutrons carry no charge and must be converted into charged particles through a nuclear reaction before they can be detected (Chapter~\ref{Ch:Matter} treats the interaction of the resulting charged particles with matter). The monitor technologies differ in the conversion reaction and in the way the charged particles are read out. A systematic comparison of commercially available and prototype thermal neutron monitors was made by Issa et al.~\cite{Issa2017}, who measured efficiency, attenuation and gamma sensitivity for each, and the following overview is based on it.
+Neutrons carry no charge and must be converted into charged particles through a nuclear reaction before they can be detected (Chapter~\ref{Ch:Matter} treats the interaction of the resulting charged particles with matter). The monitor technologies differ in the conversion reaction and in the way the charged particles are read out. A systematic comparison of commercially available and prototype thermal neutron monitors was made by Issa et al.~\cite{Issa2017}, who measured efficiency, attenuation and gamma sensitivity for each, and the following brief overview is based on it.
 
-\paragraph{$^3$He-filled chambers.} Thermal neutrons are captured in $^3$He through $^3$He(n,p)$^3$H, and the charged products are detected in a multi-wire proportional chamber (MWPC). A quencher gas such as CF$_4$ is added to limit the range of the particles. The pulse-height spectrum has a clear valley between the gamma and the neutron signals, which allows gamma discrimination. Variants with delay-line readout can provide two-dimensional position information.
+\paragraph{$^3$He-filled chambers.} Thermal neutrons are captured in $^3$He through $^3$He(n,p)$^3$H, and the charged products are detected in a multi-wire proportional chamber (MWPC). A quencher gas such as CF$_4$ is added to limit the range of the particles. The pulse-height spectrum has a clear valley between the gamma and the neutron signals, which allows gamma discrimination. Variants with delay-line readout can provide additionally, two-dimensional position information.
 
 \paragraph{$^{14}$N-filled chambers.} The reaction $^{14}$N(n,p)$^{14}$C has a very small cross section, which makes such chambers useful when an extremely low efficiency is required, for example in a very intense beam.
 
-\paragraph{Fission chambers.} A fission chamber contains a layer of $^{235}$U in a gas ionisation chamber. The large energy released in fission gives strong gamma rejection, and the alpha particle background from the uranium decay is removed by a pulse-height threshold. Their efficiency is very low, but so is their sensitivity to gamma rays.
+\paragraph{Fission chambers.} A fission chamber contains a layer of $^{235}$U in a gas ionisation chamber. The large energy released in fission allows for easier gamma event rejection, and the alpha particle background from the uranium decay is removed by a pulse-height threshold. Their efficiency typically is very low, but so is their sensitivity to gamma rays.
 
 \paragraph{Scintillator monitors.} In a scintillator monitor, neutrons are captured on $^6$Li in a lithium glass, and the emitted light is detected with a photomultiplier. They have the lowest attenuation among the tested monitors, because the active volume is thin and contains little material, and the neutron signal is well separated from the gamma signal.
 
@@ -83,10 +83,10 @@ Since this work deals with beam monitors utilizing Boron Carbide as their neutro
 \end{aligned}
 \label{eq:nfm_bn}
 \end{equation}
-For the thermal neutrons considered here, with a characteristic kinetic energy of about 25.3~meV, the neutron energy is negligible compared with the $Q$-value of the reaction, so the products are emitted back to back. The $\alpha$ particle carries 1.47~MeV (or 1.78~MeV in the ground-state branch) and the $^7$Li ion 0.84~MeV (or 1.01~MeV). At most one of the two particles can therefore leave the converter towards the gas. Since the range of $\alpha$ particles in Boron Carbide is only about 2--3~$\mu$m, the energy of the emerging particle depends on the depth at which the reaction took place (Chapter~\ref{Ch:Matter}). The particle ionises the gas of the drift gap, the primary electrons drift to the micromesh and are amplified in the amplification region, and the motion of the avalanche charge induces signals on the segmented anode strips.
+For the thermal neutrons considered here, with a characteristic kinetic energy of about 25.3~meV, the neutron energy is negligible compared with the $Q$-value of the reaction, so the products are emitted back to back. The $\alpha$ particle carries 1.47~MeV (or 1.78~MeV in the ground-state branch) and the $^7$Li ion 0.84~MeV (or 1.01~MeV). At most one of the two particles can therefore leave the converter towards the gas. Since the range of $\alpha$ particles in Boron Carbide is only about 2--3~$\mu$m, the energy of the emerging particle depends on the depth at which the reaction took place (Chapter~\ref{Ch:Matter}). The particle ionises the gas of the drift gap, the primary electrons drift and then are amplified in the amplification region, and the motion of the avalanche charge induces signals on the segmented anode strips.
 
 %==================================================================
-\section{Choice of monitor for an instrument}
+\section{Choosing a Monitor}
 \label{sec:bm_choice}
 
 No monitor is optimal for every purpose, and the choice follows from the instrument. For high-rate, pulse-by-pulse measurements and beam profiling, detectors with a thin solid converter and a gas amplification stage are well suited~\cite{Issa2017}, whereas gas-filled chambers with a low conversion probability are used where the flux is moderate or where very low efficiency is needed. Position-sensitive monitors usually attenuate the beam more strongly than simple flux monitors, so they can be withdrawn from the beam when they are not needed for diagnostics~\cite{Issa2017}. Some monitors are developed or adapted specifically for the requirements of individual ESS instruments.
@@ -95,7 +95,7 @@ The shortage of $^3$He and the high cost of the gas have been a strong motivatio
 
 %==================================================================
 %==================================================================
-\section{Beam monitors studied in this thesis.}
+\section{Beam Monitors Studied in this Thesis.}
 \label{sec:bm_mpgd}
 
 Both monitors studied in this thesis are micro-pattern gaseous detectors (MPGDs). In both, a $^{10}$B$_4$C-coated cathode converts neutrons, and the $\alpha$ particle or $^7$Li ion that leaves the converter ionises the gas of a drift gap. The primary electrons drift towards an amplification structure, where the avalanche of Section~\ref{sec:gd_amp} takes place, and the signal is read out on strips. The two detectors differ only in the structure that provides the amplification.
