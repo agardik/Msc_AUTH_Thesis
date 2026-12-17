@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.13)  17 DEC 2026 15:18
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.12.13)  17 DEC 2026 15:31
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1927,21 +1927,31 @@ and the leakage current (dashed
 ------------------------------------------------------------------------------
  Abbreviations
 ------------------------------------------------------------------------------
-[12
+LaTeX Font Info:    Font shape `TU/LinLibertine(0)/b/n' will be
+(Font)              scaled to size 8.0pt on input line 229.
+LaTeX Font Info:    Font shape `TU/LinLibertine(0)/b/n' will be
+(Font)              scaled to size 6.0pt on input line 229.
+
+Overfull \hbox (8.7423pt too wide) in alignment at lines 229--229
+ [] [] 
+ []
+
+
+ignored: Infinite glue shrinkage found in box being split [12
 
 
 
-]
+] [13]
 ------------------------------------------------------------------------------
  Dedicatory
 ------------------------------------------------------------------------------
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/sl' in size <14.4> not ava
 ilable
 (Font)              Font shape `TU/LinLibertine(0)/m/it' tried instead on input
- line 187.
+ line 239.
 LaTeX Font Info:    Font shape `TU/LinLibertine(0)/m/it' will be
-(Font)              scaled to size 14.4pt on input line 187.
-[13
+(Font)              scaled to size 14.4pt on input line 239.
+[14
 
 ] (./Chapters/1.Neutron Science and the European Spallation Source.tex
 Chapter 1.
@@ -2818,12 +2828,12 @@ Package rerunfilecheck Info: File `Thesis.out' has not changed.
 (rerunfilecheck)             Checksum: 5A28F409399587F8BDA4DB1431E075BB;18394.
  ) 
 Here is how much of TeX's memory you used:
- 41142 strings out of 468168
- 858705 string characters out of 5432814
- 1202945 words of memory out of 5000000
- 69203 multiletter control sequences out of 15000+600000
- 644271 words of font info for 156 fonts, out of 8000000 for 9000
+ 41164 strings out of 468168
+ 859105 string characters out of 5432814
+ 1202946 words of memory out of 5000000
+ 69214 multiletter control sequences out of 15000+600000
+ 647057 words of font info for 167 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  98i,12n,108p,13210b,982s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on Thesis.xdv (82 pages, 1645056 bytes).
+Output written on Thesis.xdv (83 pages, 1665120 bytes).
